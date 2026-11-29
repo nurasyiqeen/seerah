@@ -286,6 +286,15 @@
   ]
  },
  {
+  "translit": "Al-Alaq",
+  "arabic": "الْعَلَق",
+  "category": "term",
+  "meaning": "The Clot; the 96th chapter of the Quran, the first five verses of which were the first revealed.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "al-As ibn Wa'il",
   "arabic": "العَاص بن وَائِل",
   "category": "person",
@@ -398,6 +407,15 @@
   ]
  },
  {
+  "translit": "al-Isra wal-Mi'raj",
+  "arabic": "الإسراء والمعراج",
+  "category": "event",
+  "meaning": "The Miraculous Night Journey and Ascension of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "al-Lat",
   "arabic": "اللات",
   "category": "other",
@@ -445,6 +463,15 @@
   ]
  },
  {
+  "translit": "al-namus al-akbar",
+  "arabic": "النَّامُوس الْأَكْبَر",
+  "category": "term",
+  "meaning": "The Greatest Secret/Law; a term used by Waraqah to refer to the Angel Jibril.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "al-Qasim",
   "arabic": "القاسم",
   "category": "person",
@@ -478,7 +505,8 @@
   "meaning": "Title given to Muhammad ﷺ meaning 'The Truthful, The Trustworthy'.",
   "episodes": [
    12,
-   13
+   13,
+   14
   ]
  },
  {
@@ -676,6 +704,15 @@
   ]
  },
  {
+  "translit": "as-salamu alayka ya Rasulullah",
+  "arabic": "السلام عليك يا رسول الله",
+  "category": "phrase",
+  "meaning": "Peace be upon you, O Messenger of Allah; the greeting given to the Prophet ﷺ by stones and trees.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "asbab al-nuzul",
   "arabic": "أَسْبَاب النُّزُول",
   "category": "term",
@@ -865,6 +902,15 @@
   ]
  },
  {
+  "translit": "Dathiruni",
+  "arabic": "دَثِّرُونِي",
+  "category": "phrase",
+  "meaning": "Cover me; the words spoken by the Prophet ﷺ to Khadijah upon his terrified return from the cave.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "dawah",
   "arabic": "دَعْوَة",
   "category": "term",
@@ -953,6 +999,15 @@
   "episodes": [
    4,
    7
+  ]
+ },
+ {
+  "translit": "din al-Hanif",
+  "arabic": "دِين الْحَنِيف",
+  "category": "term",
+  "meaning": "The pure monotheistic religion of the Prophet Ibrahim alayhis-salam.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -1297,6 +1352,15 @@
   ]
  },
  {
+  "translit": "Hira",
+  "arabic": "حِرَاء",
+  "category": "place",
+  "meaning": "The cave in which the Prophet ﷺ received the first revelation.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "Hirah",
   "arabic": "حيرة",
   "category": "place",
@@ -1431,6 +1495,15 @@
   ]
  },
  {
+  "translit": "Iqra",
+  "arabic": "اقْرَأْ",
+  "category": "term",
+  "meaning": "Read or Recite; the first word of the Quran revealed to the Prophet ﷺ.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "Isa",
   "arabic": "عِيسَى",
   "category": "person",
@@ -1484,6 +1557,15 @@
   ]
  },
  {
+  "translit": "Jabal al-Nur",
+  "arabic": "جَبَل النُّور",
+  "category": "place",
+  "meaning": "The Mountain of Light; the mountain in Makkah where the Cave of Hira is located.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "Jahiliyyah",
   "arabic": "جاهلية",
   "category": "term",
@@ -1513,6 +1595,15 @@
    6,
    7,
    9
+  ]
+ },
+ {
+  "translit": "Jibril",
+  "arabic": "جِبْرِيل",
+  "category": "person",
+  "meaning": "The Archangel Gabriel, the angel responsible for delivering revelation.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -1578,6 +1669,15 @@
   "meaning": "Perfection, complete spiritual refinement.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Khadijah",
+  "arabic": "خَدِيجَة",
+  "category": "person",
+  "meaning": "The first wife of the Prophet Muhammad ﷺ and the first person to believe in his message.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -1751,6 +1851,24 @@
   "meaning": "A usurper who temporarily took control of the Yemeni kingdom during a period of civil war.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Laylatul-Qadr",
+  "arabic": "لَيْلَةُ الْقَدْرِ",
+  "category": "event",
+  "meaning": "The Night of Power/Decree; the night the Quran was first revealed during Ramadan.",
+  "episodes": [
+   14
+  ]
+ },
+ {
+  "translit": "Ma ana bi-qari",
+  "arabic": "مَا أَنَا بِقَارِئٍ",
+  "category": "phrase",
+  "meaning": "I am not a reader / I cannot read; the Prophet's ﷺ response to Jibril.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -1942,7 +2060,8 @@
   "meaning": "The Prophet Moses.",
   "episodes": [
    2,
-   9
+   9,
+   14
   ]
  },
  {
@@ -2200,6 +2319,15 @@
   ]
  },
  {
+  "translit": "Ramadan",
+  "arabic": "رَمَضَان",
+  "category": "event",
+  "meaning": "The ninth month of the Islamic calendar, during which the first revelation occurred.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "Rasulullah",
   "arabic": "رسول الله",
   "category": "phrase",
@@ -2211,6 +2339,15 @@
    10,
    11,
    13
+  ]
+ },
+ {
+  "translit": "ruku",
+  "arabic": "رُكُوع",
+  "category": "term",
+  "meaning": "The act of bowing in prayer.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -2583,7 +2720,8 @@
   "meaning": "The global community of Muslim believers.",
   "episodes": [
    1,
-   10
+   10,
+   14
   ]
  },
  {
@@ -2593,6 +2731,15 @@
   "meaning": "'Mothers of the Believers', title bestowed upon the wives of Prophet Muhammad ⌨.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "ummatan wahdah",
+  "arabic": "أُمَّةً وَحْدَةً",
+  "category": "phrase",
+  "meaning": "A nation in and of himself.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -2620,6 +2767,15 @@
   "meaning": "Knot, agreement, or a complex/problematic situation.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Uthman ibn al-Huwayrith",
+  "arabic": "عُثْمَان بن الحُوَيْرِث",
+  "category": "person",
+  "meaning": "One of the four monotheistic seekers in Makkah who eventually became a Christian.",
+  "episodes": [
+   14
   ]
  },
  {
@@ -2695,6 +2851,15 @@
   ]
  },
  {
+  "translit": "Waraqah ibn Nawfal",
+  "arabic": "وَرَقَة بن نَوْفَل",
+  "category": "person",
+  "meaning": "The Christian cousin of Khadijah who confirmed the Prophet's ﷺ first revelation.",
+  "episodes": [
+   14
+  ]
+ },
+ {
   "translit": "Ya",
   "arabic": "يَا",
   "category": "term",
@@ -2758,7 +2923,8 @@
   "category": "event",
   "meaning": "The Day of Resurrection.",
   "episodes": [
-   1
+   1,
+   14
   ]
  },
  {
@@ -2787,6 +2953,15 @@
    7,
    8,
    10
+  ]
+ },
+ {
+  "translit": "Zayd ibn Amr ibn Nufayl",
+  "arabic": "زَيْد بن عَمْرو بن نُفَيْل",
+  "category": "person",
+  "meaning": "A monotheist in pre-Islamic Makkah who followed the religion of Ibrahim and rejected idols.",
+  "episodes": [
+   14
   ]
  },
  {
