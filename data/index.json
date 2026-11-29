@@ -229,11 +229,19 @@
  {
   "n": 14,
   "id": "Zwe7i-krtpY",
-  "title": "The Descent of Revelation",
-  "duration": 2252,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The First Revelation in Cave Hira",
+  "duration": 2251,
+  "overview": "This episode details the Prophet Muhammad's ﷺ final five years before prophethood, focusing on his habit of isolation in the Cave of Hira on Jabal al-Nur. It recounts the momentous first encounter with Jibril, the revelation of the initial five verses of Surah Al-Alaq, and the critical roles played by Khadijah and Waraqah ibn Nawfal in confirming his messengership.",
+  "chapters": [
+   "Isolation and Precursors to Prophethood",
+   "The First Revelation: Iqra!",
+   "Seeing Jibril in His Actual Form",
+   "Khadijah’s Support and Character Testimony",
+   "The Seekers of the Hanif Religion",
+   "The Testimony of Waraqah ibn Nawfal"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 15,
