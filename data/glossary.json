@@ -87,7 +87,8 @@
    9,
    10,
    11,
-   15
+   15,
+   16
   ]
  },
  {
@@ -121,6 +122,15 @@
    9,
    10,
    11
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Mas'ud",
+  "arabic": "عبد الله بن مسعود",
+  "category": "person",
+  "meaning": "An early convert to Islam and one of the most knowledgeable companions of the Prophet ﷺ.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -183,12 +193,22 @@
   ]
  },
  {
+  "translit": "Abu al-Walid",
+  "arabic": "أبو الوليد",
+  "category": "person",
+  "meaning": "Kunyah of Utbah ibn Rabi'ah, a prominent chieftain of Quraysh.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Abu Bakr",
   "arabic": "أَبُو بَكْر",
   "category": "person",
   "meaning": "Close companion of the Prophet Muhammad ﷺ and first Caliph of Islam.",
   "episodes": [
-   10
+   10,
+   16
   ]
  },
  {
@@ -216,7 +236,8 @@
   "meaning": "An uncle of the Prophet ﷺ who became a fierce enemy of Islam.",
   "episodes": [
    8,
-   15
+   15,
+   16
   ]
  },
  {
@@ -248,7 +269,8 @@
    10,
    11,
    12,
-   15
+   15,
+   16
   ]
  },
  {
@@ -261,12 +283,30 @@
   ]
  },
  {
+  "translit": "Ad",
+  "arabic": "عَاد",
+  "category": "tribe",
+  "meaning": "An ancient powerful Arab tribe destroyed by Allah after rejecting Prophet Hud.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "ad-Din al-Hanif",
   "arabic": "الدِّين الْحَنِيف",
   "category": "term",
   "meaning": "The pure monotheistic religion of Ibrahim alayhis-salam.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "adab",
+  "arabic": "أدب",
+  "category": "term",
+  "meaning": "Etiquette, good manners, and refined behavior.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -659,7 +699,8 @@
   "category": "person",
   "meaning": "A prominent chief of Quraysh, father of Khalid ibn al-Walid, who struck the first axe blow in demolishing the old Ka'bah.",
   "episodes": [
-   13
+   13,
+   16
   ]
  },
  {
@@ -687,6 +728,15 @@
   ]
  },
  {
+  "translit": "Alhamdulillah",
+  "arabic": "الْحَمْدُ لِلَّهِ",
+  "category": "phrase",
+  "meaning": "Praise be to Allah.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Ali 'Imran",
   "arabic": "آل عِمْرَان",
   "category": "other",
@@ -701,7 +751,8 @@
   "category": "person",
   "meaning": "Cousin and son-in-law of Prophet Muhammad ﷺ, raised in his household.",
   "episodes": [
-   15
+   15,
+   16
   ]
  },
  {
@@ -742,6 +793,15 @@
   ]
  },
  {
+  "translit": "Amarah ibn al-Walid",
+  "arabic": "عمارة بن الوليد",
+  "category": "person",
+  "meaning": "A handsome and influential youth of Quraysh whom they offered to exchange for Muhammad ﷺ.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Aminah bint Wahb",
   "arabic": "آمنة بنت وهب",
   "category": "person",
@@ -751,6 +811,15 @@
    9,
    10,
    11
+  ]
+ },
+ {
+  "translit": "Ammar ibn Yasir",
+  "arabic": "عمار بن ياسر",
+  "category": "person",
+  "meaning": "An early companion who suffered severe persecution in Makkah.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -840,13 +909,23 @@
   ]
  },
  {
+  "translit": "ayah",
+  "arabic": "آيَة",
+  "category": "term",
+  "meaning": "A verse of the Qur'an.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "ayat",
   "arabic": "آيَات",
   "category": "term",
   "meaning": "Verses of the Quran (plural of ayah).",
   "episodes": [
    1,
-   2
+   2,
+   16
   ]
  },
  {
@@ -873,7 +952,8 @@
   "category": "tribe",
   "meaning": "The clan of Quraysh to which Prophet Muhammad ﷺ belonged.",
   "episodes": [
-   15
+   15,
+   16
   ]
  },
  {
@@ -901,7 +981,8 @@
   "category": "tribe",
   "meaning": "A prominent sub-tribe of Quraysh.",
   "episodes": [
-   15
+   15,
+   16
   ]
  },
  {
@@ -961,6 +1042,15 @@
    3,
    8,
    9
+  ]
+ },
+ {
+  "translit": "Bilal",
+  "arabic": "بلال",
+  "category": "person",
+  "meaning": "An early Abyssinian companion who endured severe persecution for his faith.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -1047,7 +1137,8 @@
    2,
    3,
    4,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1126,7 +1217,8 @@
   "meaning": "Religion, creed, or way of life.",
   "episodes": [
    4,
-   7
+   7,
+   16
   ]
  },
  {
@@ -1360,7 +1452,8 @@
   "meaning": "The sacred sanctuary surrounding the Ka'bah in Makkah.",
   "episodes": [
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1530,7 +1623,8 @@
    7,
    8,
    10,
-   11
+   11,
+   16
   ]
  },
  {
@@ -1550,6 +1644,15 @@
   "episodes": [
    3,
    15
+  ]
+ },
+ {
+  "translit": "Ibn Umm Abd",
+  "arabic": "ابن أم عبد",
+  "category": "person",
+  "meaning": "Kunyah/matronymic nickname for Abdullah ibn Mas'ud.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -1594,7 +1697,8 @@
    1,
    4,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1638,7 +1742,8 @@
    10,
    11,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1687,7 +1792,8 @@
   "category": "term",
   "meaning": "The religion of submission to Allah.",
   "episodes": [
-   15
+   15,
+   16
   ]
  },
  {
@@ -1788,7 +1894,8 @@
   "meaning": "Unseen creation made of smokeless fire possessing free will.",
   "episodes": [
    9,
-   10
+   10,
+   16
   ]
  },
  {
@@ -1817,7 +1924,8 @@
    10,
    11,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1836,6 +1944,15 @@
   "meaning": "Perfection, complete spiritual refinement.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Khabbab ibn al-Aratt",
+  "arabic": "خباب بن الأرت",
+  "category": "person",
+  "meaning": "An early Muslim companion who suffered severe torture for converting.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -1973,7 +2090,8 @@
   "category": "term",
   "meaning": "Disbelievers or those who reject the message of Islam.",
   "episodes": [
-   2
+   2,
+   16
   ]
  },
  {
@@ -1983,7 +2101,8 @@
   "meaning": "Disbelief.",
   "episodes": [
    8,
-   15
+   15,
+   16
   ]
  },
  {
@@ -1992,7 +2111,8 @@
   "category": "term",
   "meaning": "An Arabic honorific teknonym, typically formed using Abu (father of) or Umm (mother of).",
   "episodes": [
-   13
+   13,
+   16
   ]
  },
  {
@@ -2051,7 +2171,8 @@
    7,
    9,
    12,
-   13
+   13,
+   16
   ]
  },
  {
@@ -2071,6 +2192,15 @@
   "episodes": [
    3,
    6
+  ]
+ },
+ {
+  "translit": "majnun",
+  "arabic": "مجنون",
+  "category": "term",
+  "meaning": "Insane or possessed.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -2098,7 +2228,8 @@
    11,
    12,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -2192,6 +2323,24 @@
   ]
  },
  {
+  "translit": "miswak",
+  "arabic": "مسواك",
+  "category": "term",
+  "meaning": "A teeth-cleaning twig.",
+  "episodes": [
+   16
+  ]
+ },
+ {
+  "translit": "mizan",
+  "arabic": "ميزان",
+  "category": "term",
+  "meaning": "The scale of deeds on the Day of Judgment.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Mu'awiyah",
   "arabic": "مُعَاوِيَة",
   "category": "person",
@@ -2219,7 +2368,8 @@
    10,
    11,
    12,
-   13
+   13,
+   16
   ]
  },
  {
@@ -2381,6 +2531,15 @@
   ]
  },
  {
+  "translit": "Qur'an",
+  "arabic": "القرآن",
+  "category": "term",
+  "meaning": "The holy book of Islam, the literal word of Allah.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Quraysh",
   "arabic": "قُرَيْش",
   "category": "tribe",
@@ -2396,7 +2555,8 @@
    11,
    12,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -2461,7 +2621,17 @@
   "episodes": [
    7,
    10,
-   15
+   15,
+   16
+  ]
+ },
+ {
+  "translit": "radiyallahu 'anhuma",
+  "arabic": "رضي الله عنهما",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with them both.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -2541,7 +2711,8 @@
    10,
    11,
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -2560,7 +2731,8 @@
   "meaning": "A daughter of Prophet Muhammad ⌨ and Khadijah رنها who married Uthman ibn Affan.",
   "episodes": [
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -2610,6 +2782,15 @@
   ]
  },
  {
+  "translit": "Safiyyah bint Abdul Muttalib",
+  "arabic": "صفية بنت عبد المطلب",
+  "category": "person",
+  "meaning": "Paternal aunt of the Prophet ﷺ who embraced Islam.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "sahabah",
   "arabic": "صحابة",
   "category": "person",
@@ -2617,7 +2798,17 @@
   "episodes": [
    1,
    10,
-   12
+   12,
+   16
+  ]
+ },
+ {
+  "translit": "sajdah",
+  "arabic": "سَجْدَة",
+  "category": "term",
+  "meaning": "Prostration of worship.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -2764,7 +2955,8 @@
    9,
    10,
    11,
-   13
+   13,
+   16
   ]
  },
  {
@@ -2779,12 +2971,39 @@
   ]
  },
  {
+  "translit": "Suhayb al-Rumi",
+  "arabic": "صهيب الرومي",
+  "category": "person",
+  "meaning": "An early Muslim companion of Roman heritage.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "sujood",
   "arabic": "سبوء",
   "category": "term",
   "meaning": "Prostration.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Sumayyah",
+  "arabic": "سمية",
+  "category": "person",
+  "meaning": "Mother of Ammar ibn Yasir and the first martyr of Islam.",
+  "episodes": [
+   16
+  ]
+ },
+ {
+  "translit": "surah",
+  "arabic": "سورة",
+  "category": "term",
+  "meaning": "A chapter of the Qur'an.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -2830,6 +3049,15 @@
   "meaning": "Chapter 73 of the Qur'an commanding night prayer.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Surah Fussilat",
+  "arabic": "سُورَة فُصِّلَت",
+  "category": "term",
+  "meaning": "The 41st chapter of the Qur'an.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -2934,6 +3162,15 @@
   ]
  },
  {
+  "translit": "Thamud",
+  "arabic": "ثَمُود",
+  "category": "tribe",
+  "meaning": "An ancient Arab tribe destroyed after rejecting Prophet Salih.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Thaqif",
   "arabic": "ثقيف",
   "category": "tribe",
@@ -2976,6 +3213,15 @@
   ]
  },
  {
+  "translit": "Uhud",
+  "arabic": "أحد",
+  "category": "place",
+  "meaning": "A mountain north of Madinah.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "ulama",
   "arabic": "علماء",
   "category": "term",
@@ -3000,7 +3246,8 @@
   "meaning": "A daughter of Prophet Muhammad ⌨ and Khadijah رنها who married Uthman ibn Affan after Ruqayyah's passing.",
   "episodes": [
    13,
-   15
+   15,
+   16
   ]
  },
  {
@@ -3058,6 +3305,33 @@
   "meaning": "Knot, agreement, or a complex/problematic situation.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Utaybah",
+  "arabic": "عتيبة",
+  "category": "person",
+  "meaning": "Son of Abu Lahab, married to Umm Kulthum before divorcing her.",
+  "episodes": [
+   16
+  ]
+ },
+ {
+  "translit": "Utbah",
+  "arabic": "عتبة",
+  "category": "person",
+  "meaning": "Son of Abu Lahab, married to Ruqayyah before divorcing her.",
+  "episodes": [
+   16
+  ]
+ },
+ {
+  "translit": "Utbah ibn Rabi'ah",
+  "arabic": "عتبة بن ربيعة",
+  "category": "person",
+  "meaning": "A wise chieftain of Quraysh who negotiated with the Prophet ﷺ on behalf of Quraysh.",
+  "episodes": [
+   16
   ]
  },
  {
@@ -3135,7 +3409,8 @@
    9,
    10,
    11,
-   12
+   12,
+   16
   ]
  },
  {
@@ -3208,6 +3483,15 @@
   ]
  },
  {
+  "translit": "Yasir",
+  "arabic": "ياسر",
+  "category": "person",
+  "meaning": "Father of Ammar ibn Yasir and early martyr of Islam.",
+  "episodes": [
+   16
+  ]
+ },
+ {
   "translit": "Yathrib",
   "arabic": "يثرب",
   "category": "place",
@@ -3235,7 +3519,8 @@
   "episodes": [
    1,
    14,
-   15
+   15,
+   16
   ]
  },
  {
