@@ -48,7 +48,7 @@ def fill_episode(ep):
             continue
         P.log(f"  gap after line {k}: transcribing {P.fmt(a)}-{P.fmt(b)}")
         try:
-            new, _ = P.transcribe_chunk(ep["id"], a, b, glossary)
+            new, _ = P._transcribe_chunk(ep["id"], a, b, glossary)  # one attempt; short gaps may really be quiet
         except P.QuotaExhausted:
             raise
         except Exception as e:  # leave the gap rather than fail the whole run
