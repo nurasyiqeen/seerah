@@ -9,6 +9,24 @@
   ]
  },
  {
+  "translit": "A-faraghta ya Aba al-Walid",
+  "arabic": "أَفَرَغْتَ يَا أَبَا الْوَلِيدِ",
+  "category": "phrase",
+  "meaning": "'Are you finished, O Abu al-Walid?' — Question asked by Prophet Muhammad ﷺ to Utbah ibn Rabi'ah after listening to his offers.",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "A-hum yaqsimuna rahmata Rabbik",
+  "arabic": "أَهُمْ يَقْسِمُونَ رَحْمَتَ رَبِّكَ",
+  "category": "phrase",
+  "meaning": "'Do they distribute the mercy of your Lord?' — Qur'anic verse from Surah al-Zukhruf (43:32).",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "ababil",
   "arabic": "أَبَابِيل",
   "category": "other",
@@ -198,7 +216,8 @@
   "category": "person",
   "meaning": "Kunyah of Utbah ibn Rabi'ah, a prominent chieftain of Quraysh.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -208,7 +227,8 @@
   "meaning": "Close companion of the Prophet Muhammad ﷺ and first Caliph of Islam.",
   "episodes": [
    10,
-   16
+   16,
+   17
   ]
  },
  {
@@ -226,7 +246,8 @@
   "category": "person",
   "meaning": "One of the fiercest opponents of Islam in Makkah.",
   "episodes": [
-   1
+   1,
+   17
   ]
  },
  {
@@ -270,7 +291,8 @@
    11,
    12,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -288,7 +310,8 @@
   "category": "tribe",
   "meaning": "An ancient powerful Arab tribe destroyed by Allah after rejecting Prophet Hud.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -555,6 +578,24 @@
   ]
  },
  {
+  "translit": "al-Muddaththir",
+  "arabic": "المدثر",
+  "category": "other",
+  "meaning": "Surah 74 of the Qur'an ('The Cloaked One'), which describes Al-Walid ibn al-Mughirah's plotting.",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Al-Mughirah",
+  "arabic": "المغيرة",
+  "category": "person",
+  "meaning": "Father of Al-Walid ibn al-Mughirah and a chieftain of Banu Makhzum.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "al-Muhyi",
   "arabic": "المحيي",
   "category": "term",
@@ -591,6 +632,15 @@
   ]
  },
  {
+  "translit": "al-Qalam",
+  "arabic": "القلم",
+  "category": "other",
+  "meaning": "Surah 68 of the Qur'an ('The Pen'), containing verses censuring Al-Walid ibn al-Mughirah.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "al-Qasim",
   "arabic": "القاسم",
   "category": "person",
@@ -598,6 +648,15 @@
   "episodes": [
    13,
    15
+  ]
+ },
+ {
+  "translit": "al-Qiyamah",
+  "arabic": "القيامة",
+  "category": "event",
+  "meaning": "The Day of Resurrection.",
+  "episodes": [
+   17
   ]
  },
  {
@@ -645,7 +704,8 @@
   "category": "place",
   "meaning": "A city near Makkah inhabited by the tribe of Thaqif.",
   "episodes": [
-   5
+   5,
+   17
   ]
  },
  {
@@ -690,7 +750,8 @@
   "category": "person",
   "meaning": "Umayyad governor of Madinah during the time of al-Husayn.",
   "episodes": [
-   12
+   12,
+   17
   ]
  },
  {
@@ -700,7 +761,8 @@
   "meaning": "A prominent chief of Quraysh, father of Khalid ibn al-Walid, who struck the first axe blow in demolishing the old Ka'bah.",
   "episodes": [
    13,
-   16
+   16,
+   17
   ]
  },
  {
@@ -710,6 +772,15 @@
   "meaning": "Early convert, cousin of the Prophet ﷺ, and one of the ten promised Paradise.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "al-Zukhruf",
+  "arabic": "الزخرف",
+  "category": "other",
+  "meaning": "Surah 43 of the Qur'an ('The Ornaments of Gold').",
+  "episodes": [
+   17
   ]
  },
  {
@@ -832,6 +903,15 @@
   ]
  },
  {
+  "translit": "Amr ibn Hisham",
+  "arabic": "عمرو بن هشام",
+  "category": "person",
+  "meaning": "The real name of Abu Jahl, a prominent Makkan leader of Banu Makhzum.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Amr ibn Luhayy",
   "arabic": "عمرو بن لحي",
   "category": "person",
@@ -909,12 +989,40 @@
   ]
  },
  {
+  "translit": "astaghfirullah",
+  "arabic": "أستغفر الله",
+  "category": "phrase",
+  "meaning": "'I seek forgiveness from Allah.'",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Ataqtuluna rajulan an yaqula Rabbiyallah",
+  "arabic": "أَتَقْتُلُونَ رَجُلًا أَنْ يَقُولَ رَبِّيَ اللَّهُ",
+  "category": "phrase",
+  "meaning": "'Will you kill a man just because he says, My Lord is Allah?' — Qur'anic phrase from Surah Ghafir (40:28).",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "athim",
+  "arabic": "أثيم",
+  "category": "term",
+  "meaning": "Sinful; a heavy sinner.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "ayah",
   "arabic": "آيَة",
   "category": "term",
   "meaning": "A verse of the Qur'an.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -925,7 +1033,8 @@
   "episodes": [
    1,
    2,
-   16
+   16,
+   17
   ]
  },
  {
@@ -953,7 +1062,8 @@
   "meaning": "The clan of Quraysh to which Prophet Muhammad ﷺ belonged.",
   "episodes": [
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1138,7 +1248,8 @@
    3,
    4,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1258,7 +1369,8 @@
   "episodes": [
    4,
    11,
-   15
+   15,
+   17
   ]
  },
  {
@@ -1314,7 +1426,8 @@
   "category": "person",
   "meaning": "Pharaoh, the tyrannical ruler of Egypt in the time of Prophet Musa عليه السلام.",
   "episodes": [
-   13
+   13,
+   17
   ]
  },
  {
@@ -1362,6 +1475,24 @@
   "episodes": [
    9,
    10
+  ]
+ },
+ {
+  "translit": "Fussilat",
+  "arabic": "فصلت",
+  "category": "other",
+  "meaning": "Surah 41 of the Qur'an ('Explained in Detail').",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Ghafir",
+  "arabic": "غافر",
+  "category": "other",
+  "meaning": "Surah 40 of the Qur'an ('The Forgiver').",
+  "episodes": [
+   17
   ]
  },
  {
@@ -1434,6 +1565,24 @@
    10,
    11,
    15
+  ]
+ },
+ {
+  "translit": "hallaf",
+  "arabic": "حلاف",
+  "category": "term",
+  "meaning": "One who swears habitual or careless oaths.",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "hammaz",
+  "arabic": "هماز",
+  "category": "term",
+  "meaning": "A slanderer or backbiter.",
+  "episodes": [
+   17
   ]
  },
  {
@@ -1624,7 +1773,8 @@
    8,
    10,
    11,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1698,7 +1848,8 @@
    4,
    13,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1729,6 +1880,15 @@
   ]
  },
  {
+  "translit": "Innallaha qawiyyun 'aziz",
+  "arabic": "إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ",
+  "category": "phrase",
+  "meaning": "'Indeed, Allah is Powerful and Exalted in Might' — Qur'anic statement.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "insha'Allah",
   "arabic": "إن شاء الله",
   "category": "phrase",
@@ -1743,7 +1903,8 @@
    11,
    13,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1793,7 +1954,8 @@
   "meaning": "The religion of submission to Allah.",
   "episodes": [
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1826,6 +1988,15 @@
   "meaning": "The Mountain of Light; the mountain in Makkah where the Cave of Hira is located.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Jahannam",
+  "arabic": "جهنم",
+  "category": "place",
+  "meaning": "Hellfire.",
+  "episodes": [
+   17
   ]
  },
  {
@@ -1895,7 +2066,8 @@
   "episodes": [
    9,
    10,
-   16
+   16,
+   17
   ]
  },
  {
@@ -1925,7 +2097,8 @@
    11,
    13,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2091,7 +2264,8 @@
   "meaning": "Disbelievers or those who reject the message of Islam.",
   "episodes": [
    2,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2102,7 +2276,8 @@
   "episodes": [
    8,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2176,6 +2351,15 @@
   ]
  },
  {
+  "translit": "mahin",
+  "arabic": "مهين",
+  "category": "term",
+  "meaning": "Despicable, worthless, or degraded.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Mahmud",
   "arabic": "محمود",
   "category": "other",
@@ -2229,7 +2413,8 @@
    12,
    13,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2239,6 +2424,15 @@
   "meaning": "The Arabic translation of Shahanshah (King of Kings).",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "manna'in lil-khayr",
+  "arabic": "مناع للخير",
+  "category": "term",
+  "meaning": "Preventer of good.",
+  "episodes": [
+   17
   ]
  },
  {
@@ -2284,6 +2478,15 @@
   "meaning": "The destitute and needy.",
   "episodes": [
    10
+  ]
+ },
+ {
+  "translit": "mashsha'in bi-namim",
+  "arabic": "مشاء بنميم",
+  "category": "term",
+  "meaning": "One who goes about spreading malicious gossip and tale-bearing.",
+  "episodes": [
+   17
   ]
  },
  {
@@ -2350,12 +2553,22 @@
   ]
  },
  {
+  "translit": "mu'tad",
+  "arabic": "معتد",
+  "category": "term",
+  "meaning": "A transgressor; one who exceeds proper bounds.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "mufassirin",
   "arabic": "مُفَسِّرِين",
   "category": "term",
   "meaning": "Scholars of Qur'anic exegesis and commentary.",
   "episodes": [
-   15
+   15,
+   17
   ]
  },
  {
@@ -2369,7 +2582,8 @@
    11,
    12,
    13,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2556,7 +2770,8 @@
    12,
    13,
    15,
-   16
+   16,
+   17
   ]
  },
  {
@@ -2668,7 +2883,8 @@
   "category": "term",
   "meaning": "Mercy.",
   "episodes": [
-   4
+   4,
+   17
   ]
  },
  {
@@ -2745,6 +2961,15 @@
   ]
  },
  {
+  "translit": "Sa-urhiquhu sa'uda",
+  "arabic": "سَأُرْهِقُهُ صَعُودًا",
+  "category": "phrase",
+  "meaning": "'I will cover him with arduous torment / make him climb a steep mountain in Hell' — Surah al-Muddaththir (74:17).",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Sadaqah",
   "arabic": "صَدَقَة",
   "category": "term",
@@ -2803,12 +3028,22 @@
   ]
  },
  {
+  "translit": "Saharaka Muhammad",
+  "arabic": "سَحَرَكَ مُحَمَّدٌ",
+  "category": "phrase",
+  "meaning": "'Muhammad has bewitched you!' — Accusation made by Quraysh to Utbah ibn Rabi'ah.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "sajdah",
   "arabic": "سَجْدَة",
   "category": "term",
   "meaning": "Prostration of worship.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -2938,7 +3173,8 @@
    2,
    7,
    11,
-   15
+   15,
+   17
   ]
  },
  {
@@ -3124,6 +3360,15 @@
   ]
  },
  {
+  "translit": "Tasma'una ya ma'shara Quraysh",
+  "arabic": "تَسْمَعُونَ يَا مَعْشَرَ قَرَيْشٍ",
+  "category": "phrase",
+  "meaning": "'Listen, O assembly of Quraysh!' — Warning issued by Prophet Muhammad ﷺ at the Ka'bah.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "tawaf",
   "arabic": "طواف",
   "category": "term",
@@ -3131,7 +3376,8 @@
   "episodes": [
    2,
    11,
-   13
+   13,
+   17
   ]
  },
  {
@@ -3167,7 +3413,8 @@
   "category": "tribe",
   "meaning": "An ancient Arab tribe destroyed after rejecting Prophet Salih.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -3308,6 +3555,15 @@
   ]
  },
  {
+  "translit": "Urwah ibn Mas'ud",
+  "arabic": "عروة بن مسعود",
+  "category": "person",
+  "meaning": "A highly respected chieftain of the Thaqif tribe in al-Ta'if who later accepted Islam.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Utaybah",
   "arabic": "عتيبة",
   "category": "person",
@@ -3322,7 +3578,8 @@
   "category": "person",
   "meaning": "Son of Abu Lahab, married to Ruqayyah before divorcing her.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -3331,7 +3588,8 @@
   "category": "person",
   "meaning": "A wise chieftain of Quraysh who negotiated with the Prophet ﷺ on behalf of Quraysh.",
   "episodes": [
-   16
+   16,
+   17
   ]
  },
  {
@@ -3362,6 +3620,15 @@
   ]
  },
  {
+  "translit": "utull",
+  "arabic": "عتل",
+  "category": "term",
+  "meaning": "Cruel, harsh, or coarse-natured.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "wa al-iyadhu billah",
   "arabic": "والعفاذ بالله",
   "category": "phrase",
@@ -3378,6 +3645,42 @@
   "meaning": "And the Giver of Death; an attribute of Allah.",
   "episodes": [
    4
+  ]
+ },
+ {
+  "translit": "Wa ma yaqulu hadha bashar",
+  "arabic": "وَمَا يَقُولُ هَٰذَا بَشَرٌ",
+  "category": "phrase",
+  "meaning": "'This is not the speech of a human being' — Al-Walid ibn al-Mughirah's initial statement about the Qur'an.",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Wa'i'adhu billah",
+  "arabic": "والعياذ بالله",
+  "category": "phrase",
+  "meaning": "'And refuge is sought in Allah.'",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Wa-la tuti' kulla hallafin mahin",
+  "arabic": "ولا تطع كل حلاف مهين",
+  "category": "phrase",
+  "meaning": "'And do not obey every worthless habitual mearer' — Surah al-Qalam (68:10).",
+  "episodes": [
+   17
+  ]
+ },
+ {
+  "translit": "Wa-qaddar",
+  "arabic": "وَقَدَّرَ",
+  "category": "phrase",
+  "meaning": "'And he plotted/calculated' — Surah al-Muddaththir (74:18).",
+  "episodes": [
+   17
   ]
  },
  {
@@ -3414,6 +3717,15 @@
   ]
  },
  {
+  "translit": "Wallahi laqad raja'a Utbah bi-wajhin ghayril-wajhilladhi dhahaba bih",
+  "arabic": "وَاللَّهِ لَقَدْ رَجَعَ عُتْبَةُ بِوَجْهٍ غَيْرِ الْوَجْهِ الَّذِي ذَهَبَ بِهِ",
+  "category": "phrase",
+  "meaning": "'By Allah, Utbah has returned with a face different from the one he went with.'",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Wallahi ma abdalanillahu khayran minha",
   "arabic": "والله ما أبدلني الله خيرا منها",
   "category": "phrase",
@@ -3431,7 +3743,8 @@
    10,
    11,
    12,
-   13
+   13,
+   17
   ]
  },
  {
@@ -3452,6 +3765,15 @@
   "episodes": [
    12,
    13
+  ]
+ },
+ {
+  "translit": "ya ummi",
+  "arabic": "يا أمي",
+  "category": "phrase",
+  "meaning": "'O my mother!'",
+  "episodes": [
+   17
   ]
  },
  {
@@ -3552,6 +3874,15 @@
   ]
  },
  {
+  "translit": "zanim",
+  "arabic": "زنيم",
+  "category": "term",
+  "meaning": "Of illegitimate birth; a bastard whose lineage is falsely attributed.",
+  "episodes": [
+   17
+  ]
+ },
+ {
   "translit": "Zayd ibn al-Harithah",
   "arabic": "زيد بن الحارثة",
   "category": "person",
@@ -3587,6 +3918,15 @@
   "episodes": [
    13,
    15
+  ]
+ },
+ {
+  "translit": "zina",
+  "arabic": "زِنَى",
+  "category": "term",
+  "meaning": "Unlawful sexual intercourse; adultery or fornication.",
+  "episodes": [
+   17
   ]
  }
 ]
