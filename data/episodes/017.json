@@ -1788,5 +1788,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "How did Prophet Muhammad ﷺ respond to [[Utbah ibn Rabi'ah|عتبة بن ربيعة]]'s offers of wealth and kingship?",
+   "a": "He listened patiently and then recited verses from [[Fussilat|فصلت]] up to the verse of prostration.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was [[Al-Walid ibn al-Mughirah|الوليد بن المغيرة]]'s prestigious counterpart in [[al-Ta'if|الطائف]]?",
+   "a": "[[Urwah ibn Mas'ud|عروة بن مسعود]] al-Thaqafi.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did [[Abu Jahl|أبو جهْل]] manipulate [[Al-Walid|الوليد]]'s pride after [[Al-Walid|الوليد]] praised the Qur'an?",
+   "a": "He panicked, fearing that people would accept Islam if they heard [[Al-Walid|الوليد]]'s positive testimony about the Qur'an.",
+   "chapter": 2
+  },
+  {
+   "q": "What claim did [[Al-Walid|الوليد]] reluctantly settle on calling the Qur'an after rejecting poetry and soothsaying?",
+   "a": "He decided to call it magic that separates husbands and wives.",
+   "chapter": 3
+  },
+  {
+   "q": "What does the term [[zanim|زنيم]] in [[al-Qalam|القلم]] reveal about [[Al-Walid|الوليد]]?",
+   "a": "It exposed his secret illegitimate birth after he threatened his mother for the truth.",
+   "chapter": 4
+  },
+  {
+   "q": "Who rushed in to defend Prophet Muhammad ﷺ when a pagan mob physically assaulted him at the [[Ka'bah|كعبة]]?",
+   "a": "[[Abu Bakr|أَبُو بَكْر]] al-Siddiq, who quoted [[Ghafir|غافر]].",
+   "chapter": 5
+  }
+ ]
 }
