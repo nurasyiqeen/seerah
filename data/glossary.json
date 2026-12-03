@@ -106,7 +106,8 @@
    10,
    11,
    15,
-   16
+   16,
+   18
   ]
  },
  {
@@ -202,6 +203,15 @@
   ]
  },
  {
+  "translit": "abtar",
+  "arabic": "أبتر",
+  "category": "term",
+  "meaning": "Cut off, lacking male progeny or legacy (used mockingly against the Prophet ﷺ)",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "Abu al-Qasim",
   "arabic": "أبو القاسم",
   "category": "term",
@@ -247,7 +257,8 @@
   "meaning": "One of the fiercest opponents of Islam in Makkah.",
   "episodes": [
    1,
-   17
+   17,
+   18
   ]
  },
  {
@@ -258,7 +269,8 @@
   "episodes": [
    8,
    15,
-   16
+   16,
+   18
   ]
  },
  {
@@ -432,7 +444,8 @@
   "category": "person",
   "meaning": "Wealthy Makkan chief who withheld payment from a Yemeni trader, triggering Hilf al-Fudul.",
   "episodes": [
-   12
+   12,
+   18
   ]
  },
  {
@@ -549,12 +562,22 @@
   ]
  },
  {
+  "translit": "al-Kawthar",
+  "arabic": "الكوثر",
+  "category": "term",
+  "meaning": "A river and fountain in Jannah specifically granted to the Prophet Muhammad ﷺ",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "al-Lat",
   "arabic": "اللات",
   "category": "other",
   "meaning": "Major idol worshipped by pagan Arabs in pre-Islamic Arabia.",
   "episodes": [
-   11
+   11,
+   18
   ]
  },
  {
@@ -741,7 +764,8 @@
   "category": "other",
   "meaning": "Major idol worshipped by pagan Arabs in pre-Islamic Arabia.",
   "episodes": [
-   11
+   11,
+   18
   ]
  },
  {
@@ -762,7 +786,8 @@
   "episodes": [
    13,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -824,6 +849,15 @@
   "episodes": [
    15,
    16
+  ]
+ },
+ {
+  "translit": "Allahus-Samad",
+  "arabic": "اللَّهُ الصَّمَدُ",
+  "category": "phrase",
+  "meaning": "Allah, the Eternal, Absolute, and Sustainer of all",
+  "episodes": [
+   18
   ]
  },
  {
@@ -908,7 +942,8 @@
   "category": "person",
   "meaning": "The real name of Abu Jahl, a prominent Makkan leader of Banu Makhzum.",
   "episodes": [
-   17
+   17,
+   18
   ]
  },
  {
@@ -994,7 +1029,8 @@
   "category": "phrase",
   "meaning": "'I seek forgiveness from Allah.'",
   "episodes": [
-   17
+   17,
+   18
   ]
  },
  {
@@ -1022,7 +1058,8 @@
   "meaning": "A verse of the Qur'an.",
   "episodes": [
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1034,7 +1071,8 @@
    1,
    2,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1249,7 +1287,8 @@
    4,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1329,7 +1368,8 @@
   "episodes": [
    4,
    7,
-   16
+   16,
+   18
   ]
  },
  {
@@ -1371,6 +1411,15 @@
    11,
    15,
    17
+  ]
+ },
+ {
+  "translit": "Fa-salli li-rabbika wan-har",
+  "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+  "category": "phrase",
+  "meaning": "So pray to your Lord and sacrifice [to Him alone]",
+  "episodes": [
+   18
   ]
  },
  {
@@ -1436,7 +1485,8 @@
   "category": "term",
   "meaning": "The title used for the ancient rulers of Egypt (Pharaoh).",
   "episodes": [
-   2
+   2,
+   18
   ]
  },
  {
@@ -1595,6 +1645,15 @@
   ]
  },
  {
+  "translit": "Hamzah ibn Abdul Muttalib",
+  "arabic": "حمزة بن عبد المطلب",
+  "category": "person",
+  "meaning": "The uncle of the Prophet ﷺ and prominent early Muslim companion",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "Haram",
   "arabic": "حرم",
   "category": "place",
@@ -1705,7 +1764,8 @@
   "meaning": "Wisdom.",
   "episodes": [
    10,
-   13
+   13,
+   18
   ]
  },
  {
@@ -1723,7 +1783,8 @@
   "category": "event",
   "meaning": "The Alliance of the Virtuous formed in Makkah to uphold justice for victims of oppression.",
   "episodes": [
-   12
+   12,
+   18
   ]
  },
  {
@@ -1862,6 +1923,15 @@
   ]
  },
  {
+  "translit": "Inna a'taynakal-Kawthar",
+  "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+  "category": "phrase",
+  "meaning": "Indeed, We have granted you Al-Kawthar",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "Inna li-hadha al-bayti rabban yahmih",
   "arabic": "إِنَّ لِلْهَذَا الْبَيْتِ رَبًّا يَحْمِيهِ",
   "category": "phrase",
@@ -1904,7 +1974,8 @@
    13,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1955,7 +2026,8 @@
   "episodes": [
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -1996,7 +2068,8 @@
   "category": "place",
   "meaning": "Hellfire.",
   "episodes": [
-   17
+   17,
+   18
   ]
  },
  {
@@ -2017,7 +2090,8 @@
   "category": "place",
   "meaning": "Paradise.",
   "episodes": [
-   15
+   15,
+   18
   ]
  },
  {
@@ -2098,7 +2172,17 @@
    13,
    15,
    16,
-   17
+   17,
+   18
+  ]
+ },
+ {
+  "translit": "kafir",
+  "arabic": "كافر",
+  "category": "term",
+  "meaning": "A disbeliever (plural: kuffar)",
+  "episodes": [
+   18
   ]
  },
  {
@@ -2265,7 +2349,8 @@
   "episodes": [
    2,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -2288,6 +2373,15 @@
   "episodes": [
    13,
    16
+  ]
+ },
+ {
+  "translit": "La",
+  "arabic": "لَا",
+  "category": "phrase",
+  "meaning": "No",
+  "episodes": [
+   18
   ]
  },
  {
@@ -2315,6 +2409,24 @@
   "meaning": "A usurper who temporarily took control of the Yemeni kingdom during a period of civil war.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Lam yalid wa-lam yulad",
+  "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+  "category": "phrase",
+  "meaning": " He neither begets nor is born",
+  "episodes": [
+   18
+  ]
+ },
+ {
+  "translit": "Layaqulunnallah",
+  "arabic": "لَيَقُولُنَّ اللَّهُ",
+  "category": "phrase",
+  "meaning": "They would certainly say Allah",
+  "episodes": [
+   18
   ]
  },
  {
@@ -2375,7 +2487,8 @@
   "meaning": "A gathering or assembly of people.",
   "episodes": [
    3,
-   6
+   6,
+   18
   ]
  },
  {
@@ -2620,6 +2733,15 @@
   ]
  },
  {
+  "translit": "Muslim",
+  "arabic": "مُسْلِم",
+  "category": "term",
+  "meaning": "A follower of Islam",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "musta'rab",
   "arabic": "مستعرب",
   "category": "term",
@@ -2771,7 +2893,8 @@
    13,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -3091,7 +3214,8 @@
    1,
    2,
    3,
-   9
+   9,
+   18
   ]
  },
  {
@@ -3160,7 +3284,8 @@
   "category": "term",
   "meaning": "Satan / Devil.",
   "episodes": [
-   10
+   10,
+   18
   ]
  },
  {
@@ -3174,7 +3299,8 @@
    7,
    11,
    15,
-   17
+   17,
+   18
   ]
  },
  {
@@ -3222,6 +3348,15 @@
   "meaning": "Prostration.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "sujūd",
+  "arabic": "سجود",
+  "category": "term",
+  "meaning": "Prostration in prayer",
+  "episodes": [
+   18
   ]
  },
  {
@@ -3297,12 +3432,39 @@
   ]
  },
  {
+  "translit": "Surat al-Ikhlas",
+  "arabic": "سُورَة الإِخْلَاص",
+  "category": "term",
+  "meaning": "Chapter 112 of the Qur'an, detailing the oneness of Allah",
+  "episodes": [
+   18
+  ]
+ },
+ {
+  "translit": "Surat al-Kafirun",
+  "arabic": "سورة الكافرون",
+  "category": "term",
+  "meaning": "Chapter 109 of the Qur'an, addressing the disbelievers",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "Suratul-Buruj",
   "arabic": "سُورَة الْبُرُوج",
   "category": "term",
   "meaning": "The 85th chapter of the Qur'an, which discusses the People of the Trench.",
   "episodes": [
    4
+  ]
+ },
+ {
+  "translit": "Sūrat al-ʿAlaq",
+  "arabic": "سُورَة الْعَلَق",
+  "category": "term",
+  "meaning": "Chapter 96 of the Qur'an",
+  "episodes": [
+   18
   ]
  },
  {
@@ -3392,7 +3554,8 @@
    7,
    8,
    12,
-   15
+   15,
+   18
   ]
  },
  {
@@ -3506,7 +3669,8 @@
    1,
    10,
    14,
-   15
+   15,
+   18
   ]
  },
  {
@@ -3543,6 +3707,15 @@
   "meaning": "The trainer in charge of Abrahah's lead elephant.",
   "episodes": [
    5
+  ]
+ },
+ {
+  "translit": "Uqbah ibn Abi Mu'ayt",
+  "arabic": "عقبة بن أبي معيط",
+  "category": "person",
+  "meaning": "A notorious oppressor and enemy of the Prophet ﷺ from Quraysh",
+  "episodes": [
+   18
   ]
  },
  {
@@ -3589,7 +3762,8 @@
   "meaning": "A wise chieftain of Quraysh who negotiated with the Prophet ﷺ on behalf of Quraysh.",
   "episodes": [
    16,
-   17
+   17,
+   18
   ]
  },
  {
@@ -3675,6 +3849,15 @@
   ]
  },
  {
+  "translit": "Wa-lam yakun lahu kufuwan ahad",
+  "arabic": "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+  "category": "phrase",
+  "meaning": "And there is none co-equal or comparable unto Him",
+  "episodes": [
+   18
+  ]
+ },
+ {
   "translit": "Wa-qaddar",
   "arabic": "وَقَدَّرَ",
   "category": "phrase",
@@ -3700,6 +3883,15 @@
   "episodes": [
    6,
    13
+  ]
+ },
+ {
+  "translit": "wal-iyadhu billah",
+  "arabic": "وَالْعِيَاذُ بِاللَّهِ",
+  "category": "phrase",
+  "meaning": "And we seek refuge in Allah",
+  "episodes": [
+   18
   ]
  },
  {
@@ -3927,6 +4119,15 @@
   "meaning": "Unlawful sexual intercourse; adultery or fornication.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Ḥirā'",
+  "arabic": "حِرَاء",
+  "category": "place",
+  "meaning": "The mountain cave where the Prophet ﷺ received the first revelation",
+  "episodes": [
+   18
   ]
  }
 ]
