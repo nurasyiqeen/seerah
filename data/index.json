@@ -315,11 +315,19 @@
  {
   "n": 19,
   "id": "Pk9Js4BWWvU",
-  "title": "Conversion of Hamzah Ibn Abdul-Muttalib",
+  "title": "The Conversions of Hamzah and Abu Dharr al-Ghifari",
   "duration": 2159,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details two major milestones in the early Seerah: the conversion of Hamzah ibn Abdul Muttalib following Abu Jahl's public insult of the Prophet ﷺ, and the conversion of Abu Dharr al-Ghifari. It also highlights the shift in Quraysh tactics toward persecuting vulnerable believers, prompting the Prophet ﷺ to establish Dar al-Arqam as a safe hub for secret learning and spiritual growth.",
+  "chapters": [
+   "The Persistence of Abu Jahl in Disbelief",
+   "Hamzah Confronts Abu Jahl at the Ka'bah",
+   "The Conversion of Hamzah ibn Abdul Muttalib",
+   "Shift in Quraysh Strategy and Dar al-Arqam",
+   "Abu Dharr al-Ghifari's Journey to Makkah",
+   "Abu Dharr's Bold Proclamation and Dawah to Ghifar"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 20,
