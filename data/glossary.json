@@ -227,7 +227,8 @@
   "category": "term",
   "meaning": "Cut off, lacking male progeny or legacy (used mockingly against the Prophet ﷺ)",
   "episodes": [
-   18
+   18,
+   20
   ]
  },
  {
@@ -276,7 +277,8 @@
   "category": "person",
   "meaning": "Jundub ibn Junadah, an early companion of the Prophet ﷺ from the tribe of Ghifar.",
   "episodes": [
-   19
+   19,
+   20
   ]
  },
  {
@@ -288,7 +290,8 @@
    1,
    17,
    18,
-   19
+   19,
+   20
   ]
  },
  {
@@ -300,7 +303,8 @@
    8,
    15,
    16,
-   18
+   18,
+   20
   ]
  },
  {
@@ -335,7 +339,17 @@
    15,
    16,
    17,
-   19
+   19,
+   20
+  ]
+ },
+ {
+  "translit": "Abu Umarah",
+  "arabic": "أبو عمارة",
+  "category": "phrase",
+  "meaning": "The kunyah (honorific nickname) of Hamzah ibn Abdul Muttalib.",
+  "episodes": [
+   20
   ]
  },
  {
@@ -487,7 +501,8 @@
   "meaning": "Wealthy Makkan chief who withheld payment from a Yemeni trader, triggering Hilf al-Fudul.",
   "episodes": [
    12,
-   18
+   18,
+   20
   ]
  },
  {
@@ -618,7 +633,8 @@
   "category": "term",
   "meaning": "A river and fountain in Jannah specifically granted to the Prophet Muhammad ﷺ",
   "episodes": [
-   18
+   18,
+   20
   ]
  },
  {
@@ -769,7 +785,8 @@
   "category": "place",
   "meaning": "A prominent hill near the Ka'bah in Makkah.",
   "episodes": [
-   19
+   19,
+   20
   ]
  },
  {
@@ -909,7 +926,8 @@
   "meaning": "Cousin and son-in-law of Prophet Muhammad ﷺ, raised in his household.",
   "episodes": [
    15,
-   16
+   16,
+   20
   ]
  },
  {
@@ -1210,7 +1228,8 @@
   "episodes": [
    15,
    16,
-   17
+   17,
+   20
   ]
  },
  {
@@ -1240,7 +1259,8 @@
   "episodes": [
    15,
    16,
-   19
+   19,
+   20
   ]
  },
  {
@@ -1310,7 +1330,8 @@
   "meaning": "An early Abyssinian companion who endured severe persecution for his faith.",
   "episodes": [
    16,
-   19
+   19,
+   20
   ]
  },
  {
@@ -1410,7 +1431,8 @@
    16,
    17,
    18,
-   19
+   19,
+   20
   ]
  },
  {
@@ -1566,6 +1588,15 @@
   ]
  },
  {
+  "translit": "Fatimah bint al-Khattab",
+  "arabic": "فاطمة بنت الخطاب",
+  "category": "person",
+  "meaning": "The sister of Umar ibn al-Khattab whose conversion led to his own.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Faymiyun",
   "arabic": "فَيْمِيُون",
   "category": "person",
@@ -1689,6 +1720,15 @@
   ]
  },
  {
+  "translit": "ghusl",
+  "arabic": "غسل",
+  "category": "term",
+  "meaning": "Full ritual purification of the body.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Habashah",
   "arabic": "حباشة",
   "category": "place",
@@ -1786,7 +1826,8 @@
   "meaning": "The uncle of the Prophet ﷺ and prominent early Muslim companion",
   "episodes": [
    18,
-   19
+   19,
+   20
   ]
  },
  {
@@ -2136,7 +2177,8 @@
    3,
    4,
    5,
-   15
+   15,
+   20
   ]
  },
  {
@@ -2262,7 +2304,8 @@
   "category": "person",
   "meaning": "The Archangel Gabriel, the angel responsible for delivering revelation.",
   "episodes": [
-   14
+   14,
+   20
   ]
  },
  {
@@ -2283,7 +2326,8 @@
    9,
    10,
    16,
-   17
+   17,
+   20
   ]
  },
  {
@@ -2352,7 +2396,8 @@
   "category": "person",
   "meaning": "An early Muslim companion who suffered severe torture for converting.",
   "episodes": [
-   16
+   16,
+   20
   ]
  },
  {
@@ -2457,7 +2502,8 @@
   "episodes": [
    1,
    7,
-   8
+   8,
+   20
   ]
  },
  {
@@ -2875,7 +2921,8 @@
    9,
    14,
    15,
-   19
+   19,
+   20
   ]
  },
  {
@@ -2970,6 +3017,15 @@
   ]
  },
  {
+  "translit": "Nu'aym ibn Abdullah",
+  "arabic": "نعيم بن عبد الله",
+  "category": "person",
+  "meaning": "A secret convert from the tribe of Bani Zuhrah who diverted Umar during his journey to kill the Prophet ﷺ.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Nufayl al-Khuth'umi",
   "arabic": "نُفَيْل الخُثْعَمِي",
   "category": "person",
@@ -3055,7 +3111,8 @@
    16,
    17,
    18,
-   19
+   19,
+   20
   ]
  },
  {
@@ -3067,7 +3124,8 @@
    7,
    8,
    9,
-   12
+   12,
+   20
   ]
  },
  {
@@ -3190,6 +3248,15 @@
   ]
  },
  {
+  "translit": "rahmatan lil-alamin",
+  "arabic": "رَحْمَةً لِلْعَالَمِين",
+  "category": "phrase",
+  "meaning": "A mercy to the worlds; a title of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Rajab",
   "arabic": "رجب",
   "category": "term",
@@ -3261,6 +3328,15 @@
   "meaning": "Early convert, maternal uncle of the Prophet ﷺ, and one of the ten promised Paradise.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Sa'id ibn Zayd",
+  "arabic": "سعيد بن زيد",
+  "category": "person",
+  "meaning": "The husband of Fatimah bint al-Khattab and an early convert to Islam.",
+  "episodes": [
+   20
   ]
  },
  {
@@ -3368,6 +3444,15 @@
   ]
  },
  {
+  "translit": "Salih",
+  "arabic": "صالح",
+  "category": "person",
+  "meaning": "The Prophet sent to the people of Thamud with the miracle of the she-camel.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Sawah",
   "arabic": "ساوة",
   "category": "place",
@@ -3424,6 +3509,15 @@
   "meaning": "A Persian title meaning 'King of Kings'.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "shahid",
+  "arabic": "شَهِيد",
+  "category": "term",
+  "meaning": "A martyr; one who dies in the cause of Allah.",
+  "episodes": [
+   20
   ]
  },
  {
@@ -3566,7 +3660,8 @@
   "category": "person",
   "meaning": "Mother of Ammar ibn Yasir and the first martyr of Islam.",
   "episodes": [
-   16
+   16,
+   20
   ]
  },
  {
@@ -3575,7 +3670,8 @@
   "category": "term",
   "meaning": "A chapter of the Qur'an.",
   "episodes": [
-   16
+   16,
+   20
   ]
  },
  {
@@ -3779,7 +3875,8 @@
   "meaning": "An ancient Arab tribe destroyed after rejecting Prophet Salih.",
   "episodes": [
    16,
-   17
+   17,
+   20
   ]
  },
  {
@@ -3843,6 +3940,15 @@
   ]
  },
  {
+  "translit": "Umar ibn al-Khattab",
+  "arabic": "عمر بن الخطاب",
+  "category": "person",
+  "meaning": "A powerful leader of the Quraysh whose conversion brought great strength to the Muslims.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Umm Jamil",
   "arabic": "أم جميل",
   "category": "person",
@@ -3873,7 +3979,8 @@
    14,
    15,
    18,
-   19
+   19,
+   20
   ]
  },
  {
@@ -4163,6 +4270,15 @@
   ]
  },
  {
+  "translit": "wan-har",
+  "arabic": "وَانْحَرْ",
+  "category": "term",
+  "meaning": "The command to 'sacrifice' found in Surat al-Kawthar.",
+  "episodes": [
+   20
+  ]
+ },
+ {
   "translit": "Waraqah ibn Nawfal",
   "arabic": "وَرَقَة بن نَوْفَل",
   "category": "person",
@@ -4234,7 +4350,8 @@
   "category": "person",
   "meaning": "Father of Ammar ibn Yasir and early martyr of Islam.",
   "episodes": [
-   16
+   16,
+   20
   ]
  },
  {
@@ -4352,6 +4469,15 @@
   "meaning": "Unlawful sexual intercourse; adultery or fornication.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "zulm",
+  "arabic": "ظُلْم",
+  "category": "term",
+  "meaning": "Oppression, injustice, or wrongdoing.",
+  "episodes": [
+   20
   ]
  },
  {
