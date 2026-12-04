@@ -1,5 +1,14 @@
 [
  {
+  "translit": "'ayb",
+  "arabic": "عيب",
+  "category": "term",
+  "meaning": "Shame, fault, or social disgrace.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "A'ishah",
   "arabic": "عائشة",
   "category": "person",
@@ -24,6 +33,15 @@
   "meaning": "'Do they distribute the mercy of your Lord?' — Qur'anic verse from Surah al-Zukhruf (43:32).",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "A-tasubbu-hu wa-ana 'ala dinih?",
+  "arabic": "أَتَسُبُّهُ وَأَنَا عَلَى دِينِهِ؟",
+  "category": "phrase",
+  "meaning": "Do you dare insult him when I am upon his religion?",
+  "episodes": [
+   19
   ]
  },
  {
@@ -107,7 +125,8 @@
    11,
    15,
    16,
-   18
+   18,
+   19
   ]
  },
  {
@@ -238,7 +257,8 @@
   "episodes": [
    10,
    16,
-   17
+   17,
+   19
   ]
  },
  {
@@ -251,6 +271,15 @@
   ]
  },
  {
+  "translit": "Abu Dharr al-Ghifari",
+  "arabic": "أبو ذر الغفاري",
+  "category": "person",
+  "meaning": "Jundub ibn Junadah, an early companion of the Prophet ﷺ from the tribe of Ghifar.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "Abu Jahl",
   "arabic": "أَبُو جَهْل",
   "category": "person",
@@ -258,7 +287,8 @@
   "episodes": [
    1,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -304,7 +334,8 @@
    12,
    15,
    16,
-   17
+   17,
+   19
   ]
  },
  {
@@ -407,7 +438,8 @@
   "episodes": [
    11,
    12,
-   15
+   15,
+   19
   ]
  },
  {
@@ -426,7 +458,8 @@
   "category": "person",
   "meaning": "Paternal uncle of Prophet Muhammad ﷺ.",
   "episodes": [
-   15
+   15,
+   19
   ]
  },
  {
@@ -436,6 +469,15 @@
   "meaning": "The Clot; the 96th chapter of the Quran, the first five verses of which were the first revealed.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Al-Arqam",
+  "arabic": "الأرقم",
+  "category": "person",
+  "meaning": "Al-Arqam ibn Abi al-Arqam al-Makhzumi, an early convert who offered his home for the Muslims to gather.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -550,6 +592,15 @@
   "meaning": "Grandson of Prophet Muhammad ﷺ, son of Ali and Fatimah.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "Al-Islam",
+  "arabic": "الإسلام",
+  "category": "term",
+  "meaning": "The religion of Islam.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -713,6 +764,15 @@
   ]
  },
  {
+  "translit": "Al-Safa",
+  "arabic": "الصفا",
+  "category": "place",
+  "meaning": "A prominent hill near the Ka'bah in Makkah.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "al-Sharifayn",
   "arabic": "الشريفين",
   "category": "term",
@@ -820,7 +880,8 @@
    7,
    8,
    13,
-   15
+   15,
+   19
   ]
  },
  {
@@ -943,7 +1004,8 @@
   "meaning": "The real name of Abu Jahl, a prominent Makkan leader of Banu Makhzum.",
   "episodes": [
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -956,7 +1018,8 @@
    2,
    7,
    8,
-   12
+   12,
+   19
   ]
  },
  {
@@ -966,6 +1029,15 @@
   "meaning": "Hadith statement: 'I am the son of the two who were sacrificed' (referring to Ismail and Abdullah).",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "aqidah",
+  "arabic": "عقيدة",
+  "category": "term",
+  "meaning": "Creed or theology.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -1006,12 +1078,39 @@
   ]
  },
  {
+  "translit": "as-Sayf",
+  "arabic": "الصيف",
+  "category": "term",
+  "meaning": "Summer season.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "asbab al-nuzul",
   "arabic": "أَسْبَاب النُّزُول",
   "category": "term",
   "meaning": "The historical circumstances and reasons for the revelation of Quranic verses.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "ash-Shita'",
+  "arabic": "الشتاء",
+  "category": "term",
+  "meaning": "Winter season.",
+  "episodes": [
+   19
+  ]
+ },
+ {
+  "translit": "Ashhadu an la ilaha illa Allah wa-ashhadu anna Muhammadan Rasulullah",
+  "arabic": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ",
+  "category": "phrase",
+  "meaning": "I bear witness that there is no deity worthy of worship except Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -1059,7 +1158,8 @@
   "episodes": [
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -1091,6 +1191,15 @@
   "meaning": "The last Persian governor of Yemen who converted to Islam.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Bani Abdul Muttalib",
+  "arabic": "بني عبد المطلب",
+  "category": "tribe",
+  "meaning": "The clan of the Hashimite branch of Quraysh descended from Abdul Muttalib.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -1130,7 +1239,8 @@
   "meaning": "A prominent sub-tribe of Quraysh.",
   "episodes": [
    15,
-   16
+   16,
+   19
   ]
  },
  {
@@ -1189,7 +1299,8 @@
   "episodes": [
    3,
    8,
-   9
+   9,
+   19
   ]
  },
  {
@@ -1198,7 +1309,8 @@
   "category": "person",
   "meaning": "An early Abyssinian companion who endured severe persecution for his faith.",
   "episodes": [
-   16
+   16,
+   19
   ]
  },
  {
@@ -1257,6 +1369,15 @@
   ]
  },
  {
+  "translit": "Dar al-Arqam",
+  "arabic": "دَار الأرقم",
+  "category": "place",
+  "meaning": "The house of Al-Arqam near Mount al-Safa, used as the secret learning hub for early Muslims.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "Dar al-Nadwah",
   "arabic": "دَار الندوة",
   "category": "place",
@@ -1288,7 +1409,8 @@
    15,
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -1369,7 +1491,8 @@
    4,
    7,
    16,
-   18
+   18,
+   19
   ]
  },
  {
@@ -1398,7 +1521,8 @@
   "episodes": [
    3,
    4,
-   10
+   10,
+   19
   ]
  },
  {
@@ -1476,7 +1600,8 @@
   "meaning": "Pharaoh, the tyrannical ruler of Egypt in the time of Prophet Musa عليه السلام.",
   "episodes": [
    13,
-   17
+   17,
+   19
   ]
  },
  {
@@ -1546,6 +1671,15 @@
   ]
  },
  {
+  "translit": "Ghifar",
+  "arabic": "غفار",
+  "category": "tribe",
+  "meaning": "An Arab tribe living along the northern trade route to Syria.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "Ghulam",
   "arabic": "غُلَام",
   "category": "term",
@@ -1584,7 +1718,8 @@
    9,
    10,
    12,
-   13
+   13,
+   19
   ]
  },
  {
@@ -1650,7 +1785,8 @@
   "category": "person",
   "meaning": "The uncle of the Prophet ﷺ and prominent early Muslim companion",
   "episodes": [
-   18
+   18,
+   19
   ]
  },
  {
@@ -1854,7 +1990,8 @@
   "meaning": "Acts of worship.",
   "episodes": [
    3,
-   15
+   15,
+   19
   ]
  },
  {
@@ -1878,7 +2015,8 @@
    8,
    12,
    13,
-   15
+   15,
+   19
   ]
  },
  {
@@ -1910,7 +2048,8 @@
    13,
    15,
    16,
-   17
+   17,
+   19
   ]
  },
  {
@@ -1975,7 +2114,8 @@
    15,
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -2015,7 +2155,8 @@
   "meaning": "A man turned to stone for immorality in the Ka'bah, later worshipped as an idol.",
   "episodes": [
    1,
-   8
+   8,
+   19
   ]
  },
  {
@@ -2069,7 +2210,8 @@
   "meaning": "Hellfire.",
   "episodes": [
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -2173,7 +2315,8 @@
    15,
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -2350,7 +2493,8 @@
    2,
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -2459,7 +2603,17 @@
    9,
    12,
    13,
-   16
+   16,
+   19
+  ]
+ },
+ {
+  "translit": "madrasah",
+  "arabic": "مدرسة",
+  "category": "term",
+  "meaning": "School or educational institution.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -2527,7 +2681,8 @@
    13,
    15,
    16,
-   17
+   17,
+   19
   ]
  },
  {
@@ -2696,7 +2851,8 @@
    12,
    13,
    16,
-   17
+   17,
+   19
   ]
  },
  {
@@ -2718,7 +2874,8 @@
    2,
    9,
    14,
-   15
+   15,
+   19
   ]
  },
  {
@@ -2729,7 +2886,8 @@
   "episodes": [
    2,
    3,
-   9
+   9,
+   19
   ]
  },
  {
@@ -2766,7 +2924,8 @@
   "meaning": "A woman turned to stone for immorality in the Ka'bah, later worshipped as an idol.",
   "episodes": [
    1,
-   8
+   8,
+   19
   ]
  },
  {
@@ -2872,7 +3031,8 @@
   "category": "term",
   "meaning": "The holy book of Islam, the literal word of Allah.",
   "episodes": [
-   16
+   16,
+   19
   ]
  },
  {
@@ -2894,7 +3054,8 @@
    15,
    16,
    17,
-   18
+   18,
+   19
   ]
  },
  {
@@ -2929,6 +3090,15 @@
    3,
    4,
    6
+  ]
+ },
+ {
+  "translit": "radiallahu 'anhu",
+  "arabic": "رضي الله عنه",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -3051,7 +3221,17 @@
    11,
    13,
    15,
-   16
+   16,
+   19
+  ]
+ },
+ {
+  "translit": "rihlah",
+  "arabic": "رحلة",
+  "category": "term",
+  "meaning": "Journey or trade expedition.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -3179,6 +3359,15 @@
   ]
  },
  {
+  "translit": "salam",
+  "arabic": "سلام",
+  "category": "term",
+  "meaning": "Greeting of peace.",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "Sawah",
   "arabic": "ساوة",
   "category": "place",
@@ -3202,7 +3391,17 @@
   "category": "term",
   "meaning": "A chief, master, or leader",
   "episodes": [
-   7
+   7,
+   19
+  ]
+ },
+ {
+  "translit": "Sayyid al-Usud",
+  "arabic": "صياد الأسود",
+  "category": "term",
+  "meaning": "The hunter of lions, a nickname given to Hamzah ibn Abdul Muttalib.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -3318,7 +3517,8 @@
    10,
    11,
    13,
-   16
+   16,
+   19
   ]
  },
  {
@@ -3338,7 +3538,8 @@
   "category": "person",
   "meaning": "An early Muslim companion of Roman heritage.",
   "episodes": [
-   16
+   16,
+   19
   ]
  },
  {
@@ -3555,7 +3756,8 @@
    8,
    12,
    15,
-   18
+   18,
+   19
   ]
  },
  {
@@ -3670,7 +3872,8 @@
    10,
    14,
    15,
-   18
+   18,
+   19
   ]
  },
  {
@@ -3706,7 +3909,8 @@
   "category": "person",
   "meaning": "The trainer in charge of Abrahah's lead elephant.",
   "episodes": [
-   5
+   5,
+   19
   ]
  },
  {
@@ -3858,6 +4062,15 @@
   ]
  },
  {
+  "translit": "Wa-ma radda 'alayhi ahad",
+  "arabic": "وَمَا رَدَّ عَلَيْهِ أَحَدٌ",
+  "category": "phrase",
+  "meaning": "And nobody responded to him?",
+  "episodes": [
+   19
+  ]
+ },
+ {
   "translit": "Wa-qaddar",
   "arabic": "وَقَدَّرَ",
   "category": "phrase",
@@ -3883,6 +4096,15 @@
   "episodes": [
    6,
    13
+  ]
+ },
+ {
+  "translit": "wal-'iyadhu billah",
+  "arabic": "والعياذ بالله",
+  "category": "phrase",
+  "meaning": "We seek refuge in Allah.",
+  "episodes": [
+   19
   ]
  },
  {
@@ -3936,7 +4158,8 @@
    11,
    12,
    13,
-   17
+   17,
+   19
   ]
  },
  {
@@ -3957,6 +4180,15 @@
   "episodes": [
    12,
    13
+  ]
+ },
+ {
+  "translit": "ya Hamzah",
+  "arabic": "يا حمزة",
+  "category": "phrase",
+  "meaning": "O Hamzah!",
+  "episodes": [
+   19
   ]
  },
  {
@@ -4062,7 +4294,8 @@
    1,
    7,
    8,
-   10
+   10,
+   19
   ]
  },
  {
