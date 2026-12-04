@@ -2190,5 +2190,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (96% of lines)"
+ "timing_source": "youtube-captions (96% of lines)",
+ "review": [
+  {
+   "q": "Who was [[Abu Jahl|أبو جهل]] compared to in terms of his stubborn disbelief despite witnessing clear signs?",
+   "a": "He was compared to [[Fir'awn|فرعون]], who ignored nine clear signs sent to [[Musa|موسى]] alayhis-salam.",
+   "chapter": 0
+  },
+  {
+   "q": "What nickname was given to [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]] due to his hunting prowess?",
+   "a": "He was known as Sayyid al-Usud ([[Sayyid al-Usud|صياد الأسود]]), meaning the hunter of lions.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]] initially declare that he was upon the religion of Muhammad ﷺ?",
+   "a": "He made the declaration impulsively out of protective anger and tribal honor after learning [[Abu Jahl|أبو جهل]] insulted his nephew.",
+   "chapter": 2
+  },
+  {
+   "q": "Why did the Prophet ﷺ establish a secret gathering place at [[Dar al-Arqam|دَار الأرقم]]?",
+   "a": "It was established to protect, educate, and shelter vulnerable and poor Muslims who lacked strong tribal protection from [[Quraysh|قريش]] hostility.",
+   "chapter": 3
+  },
+  {
+   "q": "What did [[Abu Dharr al-Ghifari|أبو ذر الغفاري]] survive on for thirty days while secretly searching for the Prophet ﷺ in [[Makkah|مكة]]?",
+   "a": "He survived entirely on [[Zamzam|زمزم]] water while living near the [[Ka'bah|كعبة]].",
+   "chapter": 4
+  },
+  {
+   "q": "Who intervened to save [[Abu Dharr al-Ghifari|أبو ذر الغفاري]] after he was beaten for publicly proclaiming his [[Shahadah|أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ]] at the [[Ka'bah|كعبة]]?",
+   "a": "[[al-Abbas ibn Abdul Muttalib|العباس بن عبد المطلب]] intervened by reminding [[Quraysh|قريش]] of their economic reliance on the trade route through [[Ghifar|غفار]].",
+   "chapter": 5
+  },
+  {
+   "q": "What lesson does the speaker draw from the conversion of [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]]?",
+   "a": "[[Allah|اللّه]] can transform the malicious actions of enemies into major victories for Islam.",
+   "chapter": 2
+  }
+ ]
 }
