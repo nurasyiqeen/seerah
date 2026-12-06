@@ -259,7 +259,8 @@
    10,
    16,
    17,
-   19
+   19,
+   21
   ]
  },
  {
@@ -291,7 +292,8 @@
    17,
    18,
    19,
-   20
+   20,
+   21
   ]
  },
  {
@@ -314,6 +316,15 @@
   "meaning": "Prominent mountain overlooking Makkah near the Ka'bah.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Abu Quhafah",
+  "arabic": "أبو قحافة",
+  "category": "person",
+  "meaning": "Uthman ibn Amir, father of Abu Bakr al-Siddiq",
+  "episodes": [
+   21
   ]
  },
  {
@@ -400,6 +411,15 @@
   ]
  },
  {
+  "translit": "Ahad",
+  "arabic": "أحد",
+  "category": "term",
+  "meaning": "The One; attribute of Allah denoting absolute oneness",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "Ahl al-Kitab",
   "arabic": "أهل الكتاب",
   "category": "term",
@@ -474,6 +494,15 @@
   "episodes": [
    15,
    19
+  ]
+ },
+ {
+  "translit": "al-Alamin",
+  "arabic": "العالمين",
+  "category": "term",
+  "meaning": "All creation; the worlds",
+  "episodes": [
+   21
   ]
  },
  {
@@ -653,7 +682,8 @@
   "category": "place",
   "meaning": "City to which Prophet Muhammad ﷺ migrated.",
   "episodes": [
-   15
+   15,
+   21
   ]
  },
  {
@@ -710,6 +740,24 @@
   "meaning": "The uncle of Shaybah who brought him back to Makkah",
   "episodes": [
    7
+  ]
+ },
+ {
+  "translit": "al-Nadr ibn al-Harith",
+  "arabic": "النضر بن الحارث",
+  "category": "person",
+  "meaning": "A Meccan explorer and storyteller who opposed the Prophet ﷺ",
+  "episodes": [
+   21
+  ]
+ },
+ {
+  "translit": "al-Nahdiyah",
+  "arabic": "النهدية",
+  "category": "person",
+  "meaning": "An early female Muslim slave bought and freed by Abu Bakr",
+  "episodes": [
+   21
   ]
  },
  {
@@ -805,7 +853,8 @@
   "meaning": "A city near Makkah inhabited by the tribe of Thaqif.",
   "episodes": [
    5,
-   17
+   17,
+   21
   ]
  },
  {
@@ -898,7 +947,8 @@
    8,
    13,
    15,
-   19
+   19,
+   21
   ]
  },
  {
@@ -937,6 +987,15 @@
   "meaning": "Allah, the Eternal, Absolute, and Sustainer of all",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "alā inna naṣrallāhi qarīb",
+  "arabic": "أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ",
+  "category": "phrase",
+  "meaning": "Unquestionably, the help of Allah is near",
+  "episodes": [
+   21
   ]
  },
  {
@@ -1003,7 +1062,8 @@
   "category": "person",
   "meaning": "An early companion who suffered severe persecution in Makkah.",
   "episodes": [
-   16
+   16,
+   21
   ]
  },
  {
@@ -1105,6 +1165,15 @@
   ]
  },
  {
+  "translit": "as-Sham",
+  "arabic": "الشام",
+  "category": "place",
+  "meaning": "Greater Syria / the Levant region",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "asbab al-nuzul",
   "arabic": "أَسْبَاب النُّزُول",
   "category": "term",
@@ -1177,7 +1246,8 @@
    16,
    17,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -1209,6 +1279,24 @@
   "meaning": "The last Persian governor of Yemen who converted to Islam.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Bal asbir",
+  "arabic": "بَلْ أَصْبِرُ",
+  "category": "phrase",
+  "meaning": "Rather I will be patient",
+  "episodes": [
+   21
+  ]
+ },
+ {
+  "translit": "Bal asbir, la'allallaha yukhriju min aslabihim man yu'minu billah",
+  "arabic": "بَلْ أَصْبِرُ لَعَلَّ اللَّهَ يُخْرِجُ مِنْ أَصْلَابِهِمْ مَنْ يُؤْمِنُ بِاللَّهِ",
+  "category": "phrase",
+  "meaning": "Rather I will be patient; perhaps Allah will bring forth from their descendants those who believe in Allah",
+  "episodes": [
+   21
   ]
  },
  {
@@ -1261,6 +1349,15 @@
    16,
    19,
    20
+  ]
+ },
+ {
+  "translit": "Bani Mu'ammil",
+  "arabic": "بني مؤمل",
+  "category": "tribe",
+  "meaning": "A clan of Quraysh",
+  "episodes": [
+   21
   ]
  },
  {
@@ -1332,6 +1429,15 @@
    16,
    19,
    20
+  ]
+ },
+ {
+  "translit": "Bilal ibn Rabah",
+  "arabic": "بلال بن رباح",
+  "category": "person",
+  "meaning": "An Abyssinian companion, tortured for his faith and later the first muezzin of Islam",
+  "episodes": [
+   21
   ]
  },
  {
@@ -1432,7 +1538,8 @@
    17,
    18,
    19,
-   20
+   20,
+   21
   ]
  },
  {
@@ -1514,7 +1621,8 @@
    7,
    16,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -1544,7 +1652,8 @@
    3,
    4,
    10,
-   19
+   19,
+   21
   ]
  },
  {
@@ -1642,7 +1751,8 @@
   "meaning": "The title used for the ancient rulers of Egypt (Pharaoh).",
   "episodes": [
    2,
-   18
+   18,
+   21
   ]
  },
  {
@@ -1734,7 +1844,17 @@
   "category": "place",
   "meaning": "Abyssinia (modern-day Ethiopia).",
   "episodes": [
-   5
+   5,
+   21
+  ]
+ },
+ {
+  "translit": "Hadramawt",
+  "arabic": "حضرموت",
+  "category": "place",
+  "meaning": "A region in southern Arabia / Yemen",
+  "episodes": [
+   21
   ]
  },
  {
@@ -1922,7 +2042,8 @@
   "episodes": [
    7,
    9,
-   15
+   15,
+   21
   ]
  },
  {
@@ -2090,7 +2211,17 @@
    15,
    16,
    17,
-   19
+   19,
+   21
+  ]
+ },
+ {
+  "translit": "In shi'ta sabart",
+  "arabic": "إِنْ شِئْتَ صَبَرْتَ",
+  "category": "phrase",
+  "meaning": "If you wish, you may be patient",
+  "episodes": [
+   21
   ]
  },
  {
@@ -2139,6 +2270,15 @@
   ]
  },
  {
+  "translit": "Innallaha yukhayyiruk",
+  "arabic": "إِنَّ اللَّهَ يُخَيِّرُكَ",
+  "category": "phrase",
+  "meaning": "Indeed, Allah gives you a choice",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "insha'Allah",
   "arabic": "إن شاء الله",
   "category": "phrase",
@@ -2156,7 +2296,8 @@
    16,
    17,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -2210,7 +2351,8 @@
    15,
    16,
    17,
-   18
+   18,
+   21
   ]
  },
  {
@@ -2253,7 +2395,8 @@
   "episodes": [
    17,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -2275,7 +2418,8 @@
   "meaning": "Paradise.",
   "episodes": [
    15,
-   18
+   18,
+   21
   ]
  },
  {
@@ -2305,7 +2449,8 @@
   "meaning": "The Archangel Gabriel, the angel responsible for delivering revelation.",
   "episodes": [
    14,
-   20
+   20,
+   21
   ]
  },
  {
@@ -2360,7 +2505,8 @@
    16,
    17,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -2397,7 +2543,8 @@
   "meaning": "An early Muslim companion who suffered severe torture for converting.",
   "episodes": [
    16,
-   20
+   20,
+   21
   ]
  },
  {
@@ -2407,7 +2554,8 @@
   "meaning": "The first wife of the Prophet Muhammad ﷺ and the first person to believe in his message.",
   "episodes": [
    14,
-   15
+   15,
+   21
   ]
  },
  {
@@ -2435,7 +2583,8 @@
   "category": "term",
   "meaning": "Caliph, the supreme political ruler of the Muslim Ummah.",
   "episodes": [
-   13
+   13,
+   21
   ]
  },
  {
@@ -2465,6 +2614,15 @@
   "meaning": "Good things, riches, or natural resources.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "khilafah",
+  "arabic": "خلافة",
+  "category": "term",
+  "meaning": "Caliphate; Islamic governance following the Prophet ﷺ",
+  "episodes": [
+   21
   ]
  },
  {
@@ -2540,7 +2698,8 @@
    16,
    17,
    18,
-   19
+   19,
+   21
   ]
  },
  {
@@ -2552,7 +2711,8 @@
    8,
    15,
    16,
-   17
+   17,
+   21
   ]
  },
  {
@@ -2580,7 +2740,8 @@
   "category": "phrase",
   "meaning": "There is no god but Allah; the testimony of faith.",
   "episodes": [
-   1
+   1,
+   21
   ]
  },
  {
@@ -2728,7 +2889,8 @@
    15,
    16,
    17,
-   19
+   19,
+   21
   ]
  },
  {
@@ -2831,6 +2993,15 @@
   ]
  },
  {
+  "translit": "matā naṣrullāh",
+  "arabic": "مَتَىٰ نَصْرُ اللَّهِ",
+  "category": "phrase",
+  "meaning": "When is the help of Allah coming?",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "Maysarah",
   "arabic": "مَيْسَرَة",
   "category": "person",
@@ -2899,6 +3070,15 @@
    16,
    17,
    19
+  ]
+ },
+ {
+  "translit": "Muhammadur Rasulullah",
+  "arabic": "محمد رسول الله",
+  "category": "phrase",
+  "meaning": "Muhammad is the Messenger of Allah",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3112,7 +3292,8 @@
    17,
    18,
    19,
-   20
+   20,
+   21
   ]
  },
  {
@@ -3189,6 +3370,15 @@
    10,
    15,
    16
+  ]
+ },
+ {
+  "translit": "radiyallahu 'anhum ajma'in",
+  "arabic": "رضي الله عنهم أجمعين",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with them all",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3289,7 +3479,8 @@
    13,
    15,
    16,
-   19
+   19,
+   21
   ]
  },
  {
@@ -3403,7 +3594,8 @@
    1,
    10,
    12,
-   16
+   16,
+   21
   ]
  },
  {
@@ -3449,7 +3641,17 @@
   "category": "person",
   "meaning": "The Prophet sent to the people of Thamud with the miracle of the she-camel.",
   "episodes": [
-   20
+   20,
+   21
+  ]
+ },
+ {
+  "translit": "San'a",
+  "arabic": "صنعاء",
+  "category": "place",
+  "meaning": "Historic capital city in Yemen",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3490,6 +3692,15 @@
   ]
  },
  {
+  "translit": "sayyiduna",
+  "arabic": "سيدنا",
+  "category": "term",
+  "meaning": "Our leader / master",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "Seerah",
   "arabic": "سيرة",
   "category": "term",
@@ -3499,7 +3710,8 @@
    2,
    3,
    9,
-   18
+   18,
+   21
   ]
  },
  {
@@ -3518,6 +3730,15 @@
   "meaning": "A martyr; one who dies in the cause of Allah.",
   "episodes": [
    20
+  ]
+ },
+ {
+  "translit": "shahidah",
+  "arabic": "شهيدة",
+  "category": "term",
+  "meaning": "Female martyr in Islam",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3550,6 +3771,15 @@
   "meaning": "The miraculous event of the splitting and cleansing of the Prophet's ﷺ chest by angels.",
   "episodes": [
    10
+  ]
+ },
+ {
+  "translit": "sharaf",
+  "arabic": "شرف",
+  "category": "term",
+  "meaning": "Honor, noble distinction",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3612,7 +3842,8 @@
    11,
    13,
    16,
-   19
+   19,
+   21
   ]
  },
  {
@@ -3623,7 +3854,8 @@
   "episodes": [
    4,
    11,
-   15
+   15,
+   21
   ]
  },
  {
@@ -3661,7 +3893,8 @@
   "meaning": "Mother of Ammar ibn Yasir and the first martyr of Islam.",
   "episodes": [
    16,
-   20
+   20,
+   21
   ]
  },
  {
@@ -3747,6 +3980,15 @@
   ]
  },
  {
+  "translit": "Surat al-Layl",
+  "arabic": "سورة الليل",
+  "category": "term",
+  "meaning": "The 92nd chapter of the Quran ('The Night')",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "Suratul-Buruj",
   "arabic": "سُورَة الْبُرُوج",
   "category": "term",
@@ -3801,12 +4043,22 @@
   ]
  },
  {
+  "translit": "Tamatta'u fi darikum thalathata ayyam, dhalika wa'dun ghayru makdhub",
+  "arabic": "تَمَتَّعُوا فِي دَارِكُمْ ثَلَاثَةَ أَيَّامٍ ۖ ذَٰلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ",
+  "category": "phrase",
+  "meaning": "Quranic phrase (Surat Hud 11:65): 'Enjoy yourselves in your homes for three days; that is a promise not to be denied'",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "taqwa",
   "arabic": "تَقْوَى",
   "category": "term",
   "meaning": "God-consciousness or piety",
   "episodes": [
-   7
+   7,
+   21
   ]
  },
  {
@@ -3876,7 +4128,8 @@
   "episodes": [
    16,
    17,
-   20
+   20,
+   21
   ]
  },
  {
@@ -3945,7 +4198,17 @@
   "category": "person",
   "meaning": "A powerful leader of the Quraysh whose conversion brought great strength to the Muslims.",
   "episodes": [
-   20
+   20,
+   21
+  ]
+ },
+ {
+  "translit": "Umayyah ibn Khalaf",
+  "arabic": "أمية بن خلف",
+  "category": "person",
+  "meaning": "A chief of Quraysh who tortured Bilal ibn Rabah",
+  "episodes": [
+   21
   ]
  },
  {
@@ -3980,7 +4243,8 @@
    15,
    18,
    19,
-   20
+   20,
+   21
   ]
  },
  {
@@ -4151,12 +4415,48 @@
   ]
  },
  {
+  "translit": "wa-a'taqa",
+  "arabic": "وأعتق",
+  "category": "phrase",
+  "meaning": "And he freed",
+  "episodes": [
+   21
+  ]
+ },
+ {
+  "translit": "Wa-Allahu a'lam",
+  "arabic": "وَاللَّهُ أَعْلَمُ",
+  "category": "phrase",
+  "meaning": "And Allah knows best",
+  "episodes": [
+   21
+  ]
+ },
+ {
+  "translit": "Wa-in shi'ta ja'ahum ma yatlubun",
+  "arabic": "وَإِنْ شِئْتَ جَاءَهُمْ مَا يَطْلُبُونَ",
+  "category": "phrase",
+  "meaning": "And if you wish, what they ask for will come to them",
+  "episodes": [
+   21
+  ]
+ },
+ {
   "translit": "Wa-la tuti' kulla hallafin mahin",
   "arabic": "ولا تطع كل حلاف مهين",
   "category": "phrase",
   "meaning": "'And do not obey every worthless habitual mearer' — Surah al-Qalam (68:10).",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "wa-lakinnakum tasta'jilūn",
+  "arabic": "وَلَٰكِنَّكُمْ تَسْتَعْجِلُونَ",
+  "category": "phrase",
+  "meaning": "But you are a people who act hastily",
+  "episodes": [
+   21
   ]
  },
  {
@@ -4351,7 +4651,8 @@
   "meaning": "Father of Ammar ibn Yasir and early martyr of Islam.",
   "episodes": [
    16,
-   20
+   20,
+   21
   ]
  },
  {
@@ -4478,6 +4779,15 @@
   "meaning": "Oppression, injustice, or wrongdoing.",
   "episodes": [
    20
+  ]
+ },
+ {
+  "translit": "āthat-nā",
+  "arabic": "آذَتْنَا",
+  "category": "phrase",
+  "meaning": "They have harmed us / persecuted us",
+  "episodes": [
+   21
   ]
  },
  {
