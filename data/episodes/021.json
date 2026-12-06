@@ -2481,5 +2481,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What choice did Allah offer the Prophet ﷺ regarding Quraysh's demands for miracles?",
+   "a": "Allah offered to grant their destructive demands like Thamud or let the Prophet ﷺ remain patient in hope that believers would emerge from their progeny.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was [[al-Nadr ibn al-Harith|النَّضْر بن الْحَارِث]] and why was he recruited by Quraysh?",
+   "a": "He was a storyteller from [[al-Ta'if|الطَّائِف]] recruited to distract audiences from the Qur'an by recounting tales of Persia and [[as-Sham|الشَّام]].",
+   "chapter": 1
+  },
+  {
+   "q": "How did [[Bilal ibn Rabah|بِلَال بن رَبَاح]] respond to the torture inflicted by [[Umayyah ibn Khalaf|أُمَيَّة بن خَلَف]]?",
+   "a": "He endured a heavy, hot boulder placed on his chest upon scorching sand and famously chanted only '[[Ahad|أَحَد]], [[Ahad|أَحَد]].'",
+   "chapter": 2
+  },
+  {
+   "q": "Who was the first martyr in Islam?",
+   "a": "[[Sumayyah|سُمَيَّة]] bint Khayyat became the first martyr after being fatally struck by [[Abu Jahl|أَبُو جَهْل]] for defending the Prophet ﷺ.",
+   "chapter": 3
+  },
+  {
+   "q": "Which [[ayah|آيَة]] was revealed concerning [[Ammar ibn Yasir|عَمَّار بن يَاسِر]] after he uttered words of disbelief under extreme duress?",
+   "a": "Verses in Surah an-Nahl were revealed confirming that coercion does not compromise faith when the heart remains tranquil in [[iman|إِيمَان]].",
+   "chapter": 3
+  },
+  {
+   "q": "What did [[Abu Bakr al-Siddiq|أَبُو بَكْر الصِّدِّيق]] do when he witnessed the suffering of enslaved Muslims like [[al-Nahdiyah|النَّهْدِيَّة]]?",
+   "a": "He used his personal wealth to purchase and emancipate them solely for Allah's sake.",
+   "chapter": 4
+  },
+  {
+   "q": "What did [[Umar ibn al-Khattab|عُمَر بن الْخَطَّاب]] say after [[Abu Bakr|أَبُو بَكْر]] purchased [[Bilal|بِلَال]]?",
+   "a": "He praised [[Abu Bakr|أَبُو بَكْر]] by saying, '[[Abu Bakr|أَبُو بَكْر]] [[sayyiduna|سَيِّدُنَا]] wa-a'taqa [[sayyiduna|سَيِّدُنَا]].'",
+   "chapter": 5
+  }
+ ]
 }

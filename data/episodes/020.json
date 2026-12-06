@@ -2819,5 +2819,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What supreme miracle did the Prophet ﷺ offer to the chieftains of [[Quraysh|قريش]] when they demanded physical signs?",
+   "a": "He clarified that his supreme miracle was the [[Quran|قرآن]], which remains accessible to the [[ummah|أُمَّة]] forever.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did Allah withhold the physical miracles requested by [[Quraysh|قريش]] according to [[Surat al-Isra|سورة الإسراء]] 17:59?",
+   "a": "Because previous nations who disbelieved after seeing tangible signs suffered immediate divine annihilation, and the Prophet ﷺ chose patience instead.",
+   "chapter": 2
+  },
+  {
+   "q": "Who was [[Sumayyah|سمية]] and what distinction does she hold in early Islamic history?",
+   "a": "She was the wife of [[Yasir|ياسر]] and mother of [[Ammar|عمار]], and she became the first [[shahidah|شَهِيدَة]] (martyr) in Islam.",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson does the speaker draw regarding the miracle of the [[Quran|قرآن]] compared to earlier physical miracles?",
+   "a": "The [[Quran|قرآن]] is eternal and accessible to all generations, whereas physical miracles were only witnessed by contemporary nations.",
+   "chapter": 1
+  },
+  {
+   "q": "What event prompted [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]] to openly declare his acceptance of [[Islam|إسلام]]?",
+   "a": "He learned that Abu Jahl had insulted the Prophet ﷺ, so he struck Abu Jahl with his bow at the [[Ka'bah|كعبة]] in anger.",
+   "chapter": 5
+  },
+  {
+   "q": "Whose home was [[Umar ibn al-Khattab|عمر بن الخطاب]] directed to by [[Nu'aym ibn Abdullah|نعيم بن عبد الله]] when setting out with his sword?",
+   "a": "He was directed to his sister [[Fatimah bint al-Khattab|فاطمة بنت الخطاب]] and brother-in-law [[Sa'id ibn Zayd|سعيد بن زيد]].",
+   "chapter": 5
+  }
+ ]
 }

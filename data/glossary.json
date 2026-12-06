@@ -36,6 +36,33 @@
   ]
  },
  {
+  "translit": "A-lasna 'ala al-haqqi wa-hum 'ala al-batil?",
+  "arabic": "أَلَسْنَا عَلَى الحَقِّ وَهُمْ عَلَى البَاطِلِ؟",
+  "category": "phrase",
+  "meaning": "'Are we not upon the truth and they upon falsehood?' asked by Umar to the Prophet ﷺ.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "A-lasna bil-mu'minin?",
+  "arabic": "أَلَسْنَا بِالمُؤْمِنِينَ؟",
+  "category": "phrase",
+  "meaning": "'Are we not the believers?' asked by Umar to the Prophet ﷺ.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "A-laysu bil-kafirin?",
+  "arabic": "أَلَيْسُوا بِالكَافِرِينَ؟",
+  "category": "phrase",
+  "meaning": "'Are they not the disbelievers?' asked by Umar to the Prophet ﷺ.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "A-tasubbu-hu wa-ana 'ala dinih?",
   "arabic": "أَتَسُبُّهُ وَأَنَا عَلَى دِينِهِ؟",
   "category": "phrase",
@@ -146,7 +173,8 @@
   "meaning": "The second son of Prophet Muhammad ⌨ and Khadijah رنها, also known as al-Tayyib and al-Tahir.",
   "episodes": [
    13,
-   15
+   15,
+   22
   ]
  },
  {
@@ -169,6 +197,15 @@
   "meaning": "An early convert to Islam and one of the most knowledgeable companions of the Prophet ﷺ.",
   "episodes": [
    16
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Umar",
+  "arabic": "عَبْد الله بن عُمَر",
+  "category": "person",
+  "meaning": "The son of Umar ibn al-Khattab, who became a leading jurist and prolific narrator of Hadith.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -232,6 +269,15 @@
   ]
  },
  {
+  "translit": "Abu al-Hakam",
+  "arabic": "أَبُو الحَكَم",
+  "category": "person",
+  "meaning": "'Father of Wisdom', the respectful title by which Quraysh addressed Amr ibn Hisham (Abu Jahl).",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Abu al-Qasim",
   "arabic": "أبو القاسم",
   "category": "term",
@@ -260,7 +306,8 @@
    16,
    17,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -283,6 +330,15 @@
   ]
  },
  {
+  "translit": "Abu Hudhayfah",
+  "arabic": "أَبُو حُذَيْفَة",
+  "category": "person",
+  "meaning": "Abu Hudhayfah ibn Utbah, an early Companion who migrated to Abyssinia despite his father being a staunch pagan leader.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Abu Jahl",
   "arabic": "أَبُو جَهْل",
   "category": "person",
@@ -293,7 +349,8 @@
    18,
    19,
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -334,6 +391,15 @@
   "meaning": "The man from Thaqif who guided Abrahah to Makkah.",
   "episodes": [
    5
+  ]
+ },
+ {
+  "translit": "Abu Salamah",
+  "arabic": "أَبُو سَلَمَة",
+  "category": "person",
+  "meaning": "Abdullah ibn Abd al-Asad, early convert, foster brother and cousin of the Prophet ﷺ.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -408,6 +474,15 @@
   "episodes": [
    5,
    6
+  ]
+ },
+ {
+  "translit": "Ahabish",
+  "arabic": "أَحَابِيش",
+  "category": "tribe",
+  "meaning": "A confederation of Arab tribes allied with Quraysh, headed by Ibn al-Dughunnah.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -590,6 +665,15 @@
   ]
  },
  {
+  "translit": "al-Habashah",
+  "arabic": "الحَبَشَة",
+  "category": "place",
+  "meaning": "Abyssinia (historical Ethiopia), the Christian realm across the Red Sea where early Muslims sought refuge.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "al-Hajar al-Aswad",
   "arabic": "الحجر الأسود",
   "category": "term",
@@ -644,7 +728,8 @@
   "category": "term",
   "meaning": "The religion of Islam.",
   "episodes": [
-   19
+   19,
+   22
   ]
  },
  {
@@ -922,7 +1007,8 @@
   "category": "person",
   "meaning": "Early convert, cousin of the Prophet ﷺ, and one of the ten promised Paradise.",
   "episodes": [
-   15
+   15,
+   22
   ]
  },
  {
@@ -948,7 +1034,8 @@
    13,
    15,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -981,6 +1068,24 @@
   ]
  },
  {
+  "translit": "Allahu Akbar",
+  "arabic": "اللَّهُ أَكْبَر",
+  "category": "phrase",
+  "meaning": "'Allah is the Greatest'.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "Allahumma a'izza al-Islama bi-ahadi al-Umarayn",
+  "arabic": "اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَدِ العُمَرَيْن",
+  "category": "phrase",
+  "meaning": "Prophetic supplication: 'O Allah, strengthen Islam with either of the two Umars: Umar ibn al-Khattab or Amr ibn Hisham.'",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Allahus-Samad",
   "arabic": "اللَّهُ الصَّمَدُ",
   "category": "phrase",
@@ -1006,6 +1111,15 @@
   "episodes": [
    5,
    9
+  ]
+ },
+ {
+  "translit": "Ama ana laka ya-bna al-Khattab an tuslim?",
+  "arabic": "أَمَا آنَ لَكَ يَا بْنَ الخَطَّابِ أَنْ تُسْلِمَ؟",
+  "category": "phrase",
+  "meaning": "The Prophet's ﷺ inquiry to Umar: 'Has not the time come for you, O son of al-Khattab, to accept Islam?'",
+  "episodes": [
+   22
   ]
  },
  {
@@ -1083,7 +1197,8 @@
   "episodes": [
    17,
    18,
-   19
+   19,
+   22
   ]
  },
  {
@@ -1170,7 +1285,8 @@
   "category": "place",
   "meaning": "Greater Syria / the Levant region",
   "episodes": [
-   21
+   21,
+   22
   ]
  },
  {
@@ -1197,7 +1313,8 @@
   "category": "phrase",
   "meaning": "I bear witness that there is no deity worthy of worship except Allah, and I bear witness that Muhammad is the Messenger of Allah.",
   "episodes": [
-   19
+   19,
+   22
   ]
  },
  {
@@ -1297,6 +1414,24 @@
   "meaning": "Rather I will be patient; perhaps Allah will bring forth from their descendants those who believe in Allah",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Bala",
+  "arabic": "بَلَى",
+  "category": "phrase",
+  "meaning": "'Yes, indeed' or 'nay, of course'.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "Bani Abd al-Muttalib",
+  "arabic": "بَنِي عَبْد المُطَّلِب",
+  "category": "tribe",
+  "meaning": "The clan descended from Abd al-Muttalib within Quraysh, the immediate family of the Prophet ﷺ.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -1501,7 +1636,8 @@
   "category": "place",
   "meaning": "The house of Al-Arqam near Mount al-Safa, used as the secret learning hub for early Muslims.",
   "episodes": [
-   19
+   19,
+   22
   ]
  },
  {
@@ -1539,7 +1675,8 @@
    18,
    19,
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -1653,7 +1790,17 @@
    4,
    10,
    19,
-   21
+   21,
+   22
+  ]
+ },
+ {
+  "translit": "Dulluni 'ala Muhammad",
+  "arabic": "دُلُّونِي عَلَى مُحَمَّد",
+  "category": "phrase",
+  "meaning": "'Direct me to Muhammad', exclaimed by Umar after being moved by the Qur'an.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -1702,7 +1849,8 @@
   "category": "person",
   "meaning": "The sister of Umar ibn al-Khattab whose conversion led to his own.",
   "episodes": [
-   20
+   20,
+   22
   ]
  },
  {
@@ -1947,7 +2095,8 @@
   "episodes": [
    18,
    19,
-   20
+   20,
+   22
   ]
  },
  {
@@ -2043,7 +2192,8 @@
    7,
    9,
    15,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2157,6 +2307,15 @@
   ]
  },
  {
+  "translit": "Ibn al-Dughunnah",
+  "arabic": "ابْن الدُّغُنَّة",
+  "category": "person",
+  "meaning": "Al-Harith ibn al-Harith (or Duwayj), chieftain of the Ahabish who offered protection to Abu Bakr.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Ibn Umm Abd",
   "arabic": "ابن أم عبد",
   "category": "person",
@@ -2178,7 +2337,17 @@
    12,
    13,
    15,
-   19
+   19,
+   22
+  ]
+ },
+ {
+  "translit": "Idhhabu ilal-Habashah, fa-inna fiha malikan la yuzlamu 'indahu ahad",
+  "arabic": "اذْهَبُوا إِلَى الْحَبَشَةِ فَإِنَّ فِيهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ",
+  "category": "phrase",
+  "meaning": "The Prophet's ﷺ instruction: 'Go to Abyssinia, for in it is a king under whom no one is wronged.'",
+  "episodes": [
+   22
   ]
  },
  {
@@ -2212,7 +2381,8 @@
    16,
    17,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2297,7 +2467,8 @@
    17,
    18,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2412,6 +2583,15 @@
   ]
  },
  {
+  "translit": "Jamil ibn Ma'mar",
+  "arabic": "جَمِيل بن مَعْمَر",
+  "category": "person",
+  "meaning": "A member of Banu Jumah notorious throughout Makkah for inability to keep a secret.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Jannah",
   "arabic": "جَنَّة",
   "category": "place",
@@ -2419,7 +2599,8 @@
   "episodes": [
    15,
    18,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2506,7 +2687,8 @@
    17,
    18,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2544,7 +2726,8 @@
   "episodes": [
    16,
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2699,7 +2882,8 @@
    17,
    18,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2787,6 +2971,15 @@
   "meaning": "The Night of Power/Decree; the night the Quran was first revealed during Ramadan.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Lut",
+  "arabic": "لُوط",
+  "category": "person",
+  "meaning": "Lot, a prophet sent by Allah and nephew/contemporary of Prophet Ibrahim (AS).",
+  "episodes": [
+   22
   ]
  },
  {
@@ -2890,7 +3083,8 @@
    16,
    17,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -2918,6 +3112,15 @@
   "meaning": "The station of Ibrahim; the stone upon which Ibrahim (AS) stood while building the Ka'bah.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "Marhaban",
+  "arabic": "مَرْحَبًا",
+  "category": "phrase",
+  "meaning": "'Welcome', a traditional Arabic greeting.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -2953,7 +3156,8 @@
   "category": "term",
   "meaning": "The destitute and needy.",
   "episodes": [
-   10
+   10,
+   22
   ]
  },
  {
@@ -3057,6 +3261,15 @@
   ]
  },
  {
+  "translit": "muhajir",
+  "arabic": "مُهَاجِر",
+  "category": "term",
+  "meaning": "An emigrant; one who leaves his home for the sake of Allah and His religion.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Muhammad",
   "arabic": "مُحَمَّد",
   "category": "person",
@@ -3089,6 +3302,24 @@
   "episodes": [
    5,
    12
+  ]
+ },
+ {
+  "translit": "Muqallib al-Qulub",
+  "arabic": "مُقَلِّب القُلُوب",
+  "category": "term",
+  "meaning": "A divine attribute of Allah: 'The Turner of the Hearts'.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "Mus'ab ibn Umayr",
+  "arabic": "مُصْعَب بن عُمَيْر",
+  "category": "person",
+  "meaning": "An early Companion known for leaving luxury for Islam; later appointed the first ambassador of Islam to Madinah.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -3197,6 +3428,15 @@
   ]
  },
  {
+  "translit": "Nu'aym ibn Abdillah",
+  "arabic": "نُعَيْم بن عَبْدِ الله",
+  "category": "person",
+  "meaning": "Nu'aym ibn Abdillah al-Nahham, an early covert Muslim from Banu Adi who diverted Umar.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Nu'aym ibn Abdullah",
   "arabic": "نعيم بن عبد الله",
   "category": "person",
@@ -3293,7 +3533,8 @@
    18,
    19,
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -3307,6 +3548,15 @@
    9,
    12,
    20
+  ]
+ },
+ {
+  "translit": "Rabbul-Alamin",
+  "arabic": "رَبّ العَالَمِينَ",
+  "category": "phrase",
+  "meaning": "'Lord of all the worlds', a title of Allah.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -3369,7 +3619,8 @@
    7,
    10,
    15,
-   16
+   16,
+   22
   ]
  },
  {
@@ -3378,7 +3629,8 @@
   "category": "phrase",
   "meaning": "May Allah be pleased with them all",
   "episodes": [
-   21
+   21,
+   22
   ]
  },
  {
@@ -3480,7 +3732,8 @@
    15,
    16,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -3513,6 +3766,15 @@
   ]
  },
  {
+  "translit": "Ruqayyah bint Muhammad",
+  "arabic": "رُقَيَّة بِنْت مُحَمَّد",
+  "category": "person",
+  "meaning": "Daughter of the Prophet Muhammad ﷺ and Khadijah, and wife of Uthman ibn Affan.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Sa'd ibn Abi Waqqas",
   "arabic": "سَعْد بن أَبِي وَقَّاص",
   "category": "person",
@@ -3527,7 +3789,8 @@
   "category": "person",
   "meaning": "The husband of Fatimah bint al-Khattab and an early convert to Islam.",
   "episodes": [
-   20
+   20,
+   22
   ]
  },
  {
@@ -3595,7 +3858,8 @@
    10,
    12,
    16,
-   21
+   21,
+   22
   ]
  },
  {
@@ -3715,6 +3979,24 @@
   ]
  },
  {
+  "translit": "shahadah",
+  "arabic": "شَهَادَة",
+  "category": "term",
+  "meaning": "The declaration of faith in Islam.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "shahadatayn",
+  "arabic": "شَهَادَتَيْن",
+  "category": "term",
+  "meaning": "The two testimonies of faith in Islam.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "Shahanshah",
   "arabic": "شاهنشاه",
   "category": "term",
@@ -3823,7 +4105,17 @@
    11,
    15,
    17,
-   18
+   18,
+   22
+  ]
+ },
+ {
+  "translit": "Sirah",
+  "arabic": "سِيرَة",
+  "category": "term",
+  "meaning": "The prophetic biography and life history of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -3843,7 +4135,8 @@
    13,
    16,
    19,
-   21
+   21,
+   22
   ]
  },
  {
@@ -4007,6 +4300,24 @@
   ]
  },
  {
+  "translit": "Ta-Ha",
+  "arabic": "طه",
+  "category": "term",
+  "meaning": "The 20th Surah of the Holy Qur'an, whose opening verses led to Umar's conversion.",
+  "episodes": [
+   22
+  ]
+ },
+ {
+  "translit": "Tabban laka",
+  "arabic": "تَبًّا لَكَ",
+  "category": "phrase",
+  "meaning": "'May you perish / woe to you', an expression of condemnation.",
+  "episodes": [
+   22
+  ]
+ },
+ {
   "translit": "tafsir",
   "arabic": "تَفْسِير",
   "category": "term",
@@ -4022,6 +4333,15 @@
   "meaning": "Arrogance or pride.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "takbir",
+  "arabic": "تَكْبِير",
+  "category": "term",
+  "meaning": "The proclamation of 'Allahu Akbar'.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -4105,7 +4425,8 @@
    12,
    15,
    18,
-   19
+   19,
+   22
   ]
  },
  {
@@ -4118,6 +4439,15 @@
    3,
    9,
    11
+  ]
+ },
+ {
+  "translit": "thabat",
+  "arabic": "ثَبَات",
+  "category": "term",
+  "meaning": "Firmness, steadfastness, and perseverance on the truth.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -4199,7 +4529,8 @@
   "meaning": "A powerful leader of the Quraysh whose conversion brought great strength to the Muslims.",
   "episodes": [
    20,
-   21
+   21,
+   22
   ]
  },
  {
@@ -4209,6 +4540,15 @@
   "meaning": "A chief of Quraysh who tortured Bilal ibn Rabah",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Umm Abdillah",
+  "arabic": "أُمّ عَبْدِ اللهِ",
+  "category": "person",
+  "meaning": "Layla bint Abi Hathmah, an early female convert who migrated to Abyssinia with her family.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -4229,6 +4569,15 @@
    13,
    15,
    16
+  ]
+ },
+ {
+  "translit": "Umm Salamah",
+  "arabic": "أُمّ سَلَمَة",
+  "category": "person",
+  "meaning": "Hind bint Abi Umayyah, early migrant to Abyssinia and later a Mother of the Believers as wife of the Prophet ﷺ.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -4338,7 +4687,8 @@
   "episodes": [
    16,
    17,
-   18
+   18,
+   22
   ]
  },
  {
@@ -4347,7 +4697,8 @@
   "category": "person",
   "meaning": "Early convert, companion, and third Caliph of Islam.",
   "episodes": [
-   15
+   15,
+   22
   ]
  },
  {
@@ -4366,6 +4717,15 @@
   "meaning": "One of the four monotheistic seekers in Makkah who eventually became a Christian.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Uthman ibn Maz'un",
+  "arabic": "عُثْمَان بن مَظْعُون",
+  "category": "person",
+  "meaning": "An early devout Companion who migrated to Abyssinia and was the first person buried in al-Baqi'.",
+  "episodes": [
+   22
   ]
  },
  {
@@ -4511,7 +4871,8 @@
   "category": "phrase",
   "meaning": "We seek refuge in Allah.",
   "episodes": [
-   19
+   19,
+   22
   ]
  },
  {
@@ -4534,7 +4895,8 @@
    10,
    11,
    12,
-   16
+   16,
+   22
   ]
  },
  {
@@ -4566,7 +4928,8 @@
    12,
    13,
    17,
-   19
+   19,
+   22
   ]
  },
  {
@@ -4741,7 +5104,8 @@
   "meaning": "A monotheist in pre-Islamic Makkah who followed the religion of Ibrahim and rejected idols.",
   "episodes": [
    14,
-   15
+   15,
+   22
   ]
  },
  {
