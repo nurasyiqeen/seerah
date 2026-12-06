@@ -366,11 +366,21 @@
  {
   "n": 22,
   "id": "FZMGP-u7X0g",
-  "title": "Hijrah to Abyssinia and the Conversion of Umar",
+  "title": "The First Migration to Abyssinia and the Conversion of Umar ibn al-Khattab",
   "duration": 3128,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Facing intolerable persecution in Makkah, an initial group of early Muslims undertakes the first migration to Abyssinia, seeking sanctuary under its just Christian king. Meanwhile, tensions escalate in Makkah until Umar ibn al-Khattab sets out with the intention to assassinate the Prophet ﷺ, only to have his heart transformed upon hearing Surah Ta-Ha at his sister's house. Umar's dramatic acceptance of Islam at Dar al-Arqam emboldens the believers, prompting the first public march through Makkah and transitioning the call to Islam into an open, public phase.",
+  "chapters": [
+   "The First Migration to Abyssinia",
+   "Abu Bakr and the Protection of Ibn al-Dughunnah",
+   "Umm Abdillah's Departure and Encounter with Umar",
+   "Umar's Assassination Plot and Nu'aym's Diversion",
+   "Umar at the House of Fatimah and Surah Ta-Ha",
+   "The Conversion of Umar at Dar al-Arqam",
+   "Umar Proclaims His Faith to Quraysh",
+   "Stepping into the Open: The March of the Forty"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 23,
