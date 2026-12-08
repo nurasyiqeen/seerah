@@ -1363,5 +1363,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (96% of lines)"
+ "timing_source": "youtube-captions (96% of lines)",
+ "review": [
+  {
+   "q": "What is the tenth year of prophethood known as, and why?",
+   "a": "It is known as [[Am al-Huzn|عَام الحُزْن]] (the Year of Sorrow) because the Prophet ﷺ lost his primary protector [[Abu Talib]] and his beloved wife [[Khadijah]].",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the Prophet ﷺ travel to the city of Ta'if?",
+   "a": "He traveled to Ta'if to seek support for his [[dawah]] after the Quraysh remained unreceptive.",
+   "chapter": 1
+  },
+  {
+   "q": "Who was [[Addas|عَدَّاسٌ]]?",
+   "a": "He was a Christian slave owned by Utbah and Shaybah ibn Rabiah who served the Prophet ﷺ grapes and recognized his truthfulness.",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson did the speaker draw from the Prophet's encounter with the Angel of the Mountains?",
+   "a": "True patience in [[dawah]] involves enduring rejection while still desiring the best for one's tormentors.",
+   "chapter": 3
+  },
+  {
+   "q": "Who provided the Prophet ﷺ with protection so he could safely re-enter Makkah after returning from Ta'if?",
+   "a": "[[Mut'im ibn Adi|مُطْعِم بن عَدِيّ]], a non-Muslim Makkan leader, granted him protection.",
+   "chapter": 3
+  },
+  {
+   "q": "What does the death of [[Abu Talib]] without embracing Islam teach us about guidance?",
+   "a": "It serves as a reminder that guidance belongs solely to Allah, and no human can force belief upon another.",
+   "chapter": 0
+  }
+ ]
 }
