@@ -418,11 +418,17 @@
  {
   "n": 25,
   "id": "n1eHQsrXy7g",
-  "title": "The Messenger Goes to Taif",
-  "duration": 2034,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Year of Sorrow: Challenges and Consolations",
+  "duration": 2033,
+  "overview": "This episode covers the Prophet Muhammad's ﷺ tenth year of prophethood, often called the 'Year of Sorrow' (Am al-Huzn), following the loss of his uncle Abu Talib and his wife Khadijah. It explores his journey to Ta'if to seek support, the brutal rejection he faced, his encounter with Addas, and the eventual divine consolations that followed these immense personal and professional hardships.",
+  "chapters": [
+   "The Year of Sorrow Begins",
+   "The Journey to Ta'if",
+   "Hardship and the Encounter with Addas",
+   "Divine Comfort and Return to Makkah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 26,
