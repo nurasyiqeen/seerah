@@ -27,6 +27,15 @@
   ]
  },
  {
+  "translit": "A-hakadha al-jiwar?",
+  "arabic": "أَهَكَذَا الْجِوَارُ؟",
+  "category": "phrase",
+  "meaning": "Is this how a neighbor is treated? (Rhetorical question asked by the Prophet ﷺ when filth was left at his door)",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "A-hum yaqsimuna rahmata Rabbik",
   "arabic": "أَهُمْ يَقْسِمُونَ رَحْمَتَ رَبِّكَ",
   "category": "phrase",
@@ -68,7 +77,8 @@
   "category": "phrase",
   "meaning": "Do you dare insult him when I am upon his religion?",
   "episodes": [
-   19
+   19,
+   23
   ]
  },
  {
@@ -307,7 +317,8 @@
    17,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -350,7 +361,8 @@
    19,
    20,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -536,7 +548,8 @@
   "category": "term",
   "meaning": "The Hereafter; life after death.",
   "episodes": [
-   15
+   15,
+   23
   ]
  },
  {
@@ -670,7 +683,8 @@
   "category": "place",
   "meaning": "Abyssinia (historical Ethiopia), the Christian realm across the Red Sea where early Muslims sought refuge.",
   "episodes": [
-   22
+   22,
+   23
   ]
  },
  {
@@ -729,7 +743,8 @@
   "meaning": "The religion of Islam.",
   "episodes": [
    19,
-   22
+   22,
+   23
   ]
  },
  {
@@ -758,7 +773,8 @@
   "meaning": "Major idol worshipped by pagan Arabs in pre-Islamic Arabia.",
   "episodes": [
    11,
-   18
+   18,
+   23
   ]
  },
  {
@@ -768,7 +784,8 @@
   "meaning": "City to which Prophet Muhammad ﷺ migrated.",
   "episodes": [
    15,
-   21
+   21,
+   23
   ]
  },
  {
@@ -976,7 +993,8 @@
   "meaning": "Major idol worshipped by pagan Arabs in pre-Islamic Arabia.",
   "episodes": [
    11,
-   18
+   18,
+   23
   ]
  },
  {
@@ -1044,7 +1062,8 @@
   "category": "phrase",
   "meaning": "Praise be to Allah.",
   "episodes": [
-   16
+   16,
+   23
   ]
  },
  {
@@ -1314,7 +1333,8 @@
   "meaning": "I bear witness that there is no deity worthy of worship except Allah, and I bear witness that Muhammad is the Messenger of Allah.",
   "episodes": [
    19,
-   22
+   22,
+   23
   ]
  },
  {
@@ -1364,7 +1384,8 @@
    17,
    18,
    19,
-   21
+   21,
+   23
   ]
  },
  {
@@ -1377,7 +1398,8 @@
    2,
    16,
    17,
-   18
+   18,
+   23
   ]
  },
  {
@@ -1396,6 +1418,15 @@
   "meaning": "The last Persian governor of Yemen who converted to Islam.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Badr",
+  "arabic": "بدر",
+  "category": "event",
+  "meaning": "The first major battle between the Muslims and Quraysh (2 AH)",
+  "episodes": [
+   23
   ]
  },
  {
@@ -1676,7 +1707,8 @@
    19,
    20,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -1687,6 +1719,15 @@
   "episodes": [
    4,
    5
+  ]
+ },
+ {
+  "translit": "dhalim",
+  "arabic": "ظالم",
+  "category": "term",
+  "meaning": "Wrongdoer; oppressor; transgressor",
+  "episodes": [
+   23
   ]
  },
  {
@@ -1791,7 +1832,8 @@
    10,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -1840,7 +1882,8 @@
   "meaning": "The youngest daughter of Prophet Muhammad ⌨ and Khadijah رنها, listed among the four perfect women.",
   "episodes": [
    13,
-   15
+   15,
+   23
   ]
  },
  {
@@ -1889,7 +1932,8 @@
   "episodes": [
    13,
    17,
-   19
+   19,
+   23
   ]
  },
  {
@@ -2096,7 +2140,8 @@
    18,
    19,
    20,
-   22
+   22,
+   23
   ]
  },
  {
@@ -2193,7 +2238,8 @@
    9,
    15,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -2213,7 +2259,8 @@
   "episodes": [
    10,
    13,
-   18
+   18,
+   23
   ]
  },
  {
@@ -2261,6 +2308,15 @@
   "meaning": "An ancient city in south-central Iraq where Rabiah ibn Nasr sent his family.",
   "episodes": [
    2
+  ]
+ },
+ {
+  "translit": "Hubal",
+  "arabic": "هبل",
+  "category": "other",
+  "meaning": "A major idol worshipped at the Ka'bah during Jahiliyyah",
+  "episodes": [
+   23
   ]
  },
  {
@@ -2468,7 +2524,8 @@
    18,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -2579,7 +2636,8 @@
    1,
    8,
    12,
-   13
+   13,
+   23
   ]
  },
  {
@@ -2883,7 +2941,8 @@
    18,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -2953,6 +3012,15 @@
   "meaning": " He neither begets nor is born",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Laqad adallani 'an idh-dhikri ba'da idh ja'ani",
+  "arabic": "لَقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي",
+  "category": "phrase",
+  "meaning": "He led me away from the remembrance after it had come to me (Quran 25:29)",
+  "episodes": [
+   23
   ]
  },
  {
@@ -3084,7 +3152,8 @@
    17,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -3094,6 +3163,15 @@
   "meaning": "The Arabic translation of Shahanshah (King of Kings).",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Manat",
+  "arabic": "منات",
+  "category": "other",
+  "meaning": "An ancient idol goddess worshipped by pre-Islamic Arabs",
+  "episodes": [
+   23
   ]
  },
  {
@@ -3282,7 +3360,8 @@
    13,
    16,
    17,
-   19
+   19,
+   23
   ]
  },
  {
@@ -3534,7 +3613,8 @@
    19,
    20,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -3733,7 +3813,8 @@
    16,
    19,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -3887,7 +3968,8 @@
   "category": "term",
   "meaning": "Ritual prayer.",
   "episodes": [
-   15
+   15,
+   23
   ]
  },
  {
@@ -3897,6 +3979,15 @@
   "meaning": "Greeting of peace.",
   "episodes": [
    19
+  ]
+ },
+ {
+  "translit": "Salat al-Isha",
+  "arabic": "صلاة العشاء",
+  "category": "term",
+  "meaning": "The night ritual prayer",
+  "episodes": [
+   23
   ]
  },
  {
@@ -4084,13 +4175,23 @@
   ]
  },
  {
+  "translit": "Shaybah ibn Rabi'ah",
+  "arabic": "شيبة بن ربيعة",
+  "category": "person",
+  "meaning": "A chieftain of Quraysh killed at Badr",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "Shaytan",
   "arabic": "شيطان",
   "category": "term",
   "meaning": "Satan / Devil.",
   "episodes": [
    10,
-   18
+   18,
+   23
   ]
  },
  {
@@ -4148,7 +4249,8 @@
    4,
    11,
    15,
-   21
+   21,
+   23
   ]
  },
  {
@@ -4168,6 +4270,15 @@
   "meaning": "Prostration.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "sujud",
+  "arabic": "سجود",
+  "category": "term",
+  "meaning": "Prostration in prayer",
+  "episodes": [
+   23
   ]
  },
  {
@@ -4197,7 +4308,8 @@
   "meaning": "A chapter of the Qur'an.",
   "episodes": [
    16,
-   20
+   20,
+   23
   ]
  },
  {
@@ -4216,6 +4328,15 @@
   "meaning": "Chapter 96 of the Qur'an containing the first revelation.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Surah al-Furqan",
+  "arabic": "سورة الفرقان",
+  "category": "other",
+  "meaning": "Chapter 25 of the Quran ('The Criterion')",
+  "episodes": [
+   23
   ]
  },
  {
@@ -4246,12 +4367,30 @@
   ]
  },
  {
+  "translit": "Surah an-Najm",
+  "arabic": "سورة النجم",
+  "category": "other",
+  "meaning": "Chapter 53 of the Quran ('The Star')",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "Surah Fussilat",
   "arabic": "سُورَة فُصِّلَت",
   "category": "term",
   "meaning": "The 41st chapter of the Qur'an.",
   "episodes": [
    16
+  ]
+ },
+ {
+  "translit": "Surah Yasin",
+  "arabic": "سورة يس",
+  "category": "other",
+  "meaning": "Chapter 36 of the Quran ('Ya-Sin')",
+  "episodes": [
+   23
   ]
  },
  {
@@ -4505,6 +4644,15 @@
   ]
  },
  {
+  "translit": "Ubayy ibn Khalaf",
+  "arabic": "أُبَيّ بن خَلَف",
+  "category": "person",
+  "meaning": "A fierce enemy of Islam from Quraysh",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "Uhud",
   "arabic": "أحد",
   "category": "place",
@@ -4530,7 +4678,8 @@
   "episodes": [
    20,
    21,
-   22
+   22,
+   23
   ]
  },
  {
@@ -4593,7 +4742,8 @@
    18,
    19,
    20,
-   21
+   21,
+   23
   ]
  },
  {
@@ -4639,7 +4789,8 @@
   "category": "person",
   "meaning": "A notorious oppressor and enemy of the Prophet ﷺ from Quraysh",
   "episodes": [
-   18
+   18,
+   23
   ]
  },
  {
@@ -4688,7 +4839,8 @@
    16,
    17,
    18,
-   22
+   22,
+   23
   ]
  },
  {
@@ -4793,12 +4945,30 @@
   ]
  },
  {
+  "translit": "Wa-an-najmi idha hawa",
+  "arabic": "وَالنَّجْمِ إِذَا هَوَى",
+  "category": "phrase",
+  "meaning": "By the star when it descends (Quran 53:1)",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "Wa-in shi'ta ja'ahum ma yatlubun",
   "arabic": "وَإِنْ شِئْتَ جَاءَهُمْ مَا يَطْلُبُونَ",
   "category": "phrase",
   "meaning": "And if you wish, what they ask for will come to them",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Wa-kan ash-shaytanu lil-insani khadhula",
+  "arabic": "وَكَانَ الشَّيْطَانُ لِلْإِنْسَانِ خَذُولًا",
+  "category": "phrase",
+  "meaning": "And Satan is ever to man a deserter (Quran 25:29)",
+  "episodes": [
+   23
   ]
  },
  {
@@ -4896,7 +5066,8 @@
    11,
    12,
    16,
-   22
+   22,
+   23
   ]
  },
  {
@@ -4980,6 +5151,15 @@
   ]
  },
  {
+  "translit": "Ya waylata laytani lam attakhidh fulanan khalila",
+  "arabic": "يَا وَيْلَتَىٰ لَيْتَنِي لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا",
+  "category": "phrase",
+  "meaning": "Oh, woe to me! I wish I had not taken that one as a friend (Quran 25:28)",
+  "episodes": [
+   23
+  ]
+ },
+ {
   "translit": "Ya'mur ibn 'Awf",
   "arabic": "يَعْمُر بن عَوْف",
   "category": "person",
@@ -5047,7 +5227,8 @@
    1,
    14,
    15,
-   16
+   16,
+   23
   ]
  },
  {
