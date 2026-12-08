@@ -2399,17 +2399,17 @@
    "text": "So they looked to see who it was, and they saw, \"This is [[Umar ibn al-Khattab|عمر بن الخطاب]].\""
   },
   {
-   "t": 2349.0,
+   "t": 2348.3,
    "kind": "speech",
    "text": "So they said, \"It's [[Umar ibn al-Khattab|عمر]], [[Umar ibn al-Khattab|عمر]] is here!\" And they don't know what happened."
   },
   {
-   "t": 2353.2,
+   "t": 2350.9,
    "kind": "speech",
    "text": "They don't know what happened at the house of [[Sa'id ibn Zayd|سعيد]] and [[Fatimah bint al-Khattab|فاطمة]]."
   },
   {
-   "t": 2356.9,
+   "t": 2356.0,
    "kind": "speech",
    "text": "They don't know that [[Umar ibn al-Khattab|عمر]] is coming here now to accept Islam."
   },
@@ -3199,11 +3199,5 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini",
- "retime_regions": [
-  [
-   346,
-   348
-  ]
- ]
+ "timing_source": "gemini"
 }
