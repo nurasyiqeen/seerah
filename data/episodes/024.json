@@ -1692,5 +1692,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (98% of lines)"
+ "timing_source": "youtube-captions (98% of lines)",
+ "review": [
+  {
+   "q": "Who orchestrated the economic and social boycott against [[Bani Hashim|بَنِي هَاشِم]] and [[Bani Abdul Muttalib|بَنِي عَبْد المُطَّلِب]]?",
+   "a": "[[Abu Jahl|أَبُو جَهْل]] orchestrated the boycott after the collective prostration of the Quraysh during the recitation of [[Surat an-Najm|سورة النجم]].",
+   "chapter": 0
+  },
+  {
+   "q": "Where did [[Abu Talib|أَبُو طَالِب]] order the boycotted clans to relocate for collective security?",
+   "a": "They relocated to a valley near [[Abu Qubays|أبي قبيس]] known as [[Shi'b Abi Talib|شعب أبي طالب]].",
+   "chapter": 1
+  },
+  {
+   "q": "Who regularly smuggled food into the valley at night during the blockade?",
+   "a": "[[Hakim ibn Hizam|حَكِيم بن حِزَام]], who was not yet a Muslim, smuggled camel-loads of food to help his kin.",
+   "chapter": 2
+  },
+  {
+   "q": "How was the boycott document finally destroyed in the ninth year of [[Bi'thah|بِعْثَة]]?",
+   "a": "Five allied leaders went to the [[Ka'bah|كَعْبَة]] to tear it down and discovered insects had eaten everything except the name of Allah.",
+   "chapter": 3
+  },
+  {
+   "q": "Why is the tenth year after [[Bi'thah|بِعْثَة]] referred to as [[Am al-Huzn|عَام الحُزْن]]?",
+   "a": "It was marked by the tragic deaths of [[Abu Talib|أَبُو طَالِب]] and [[Khadijah|خَدِيجَة]], depriving the Prophet ﷺ of their crucial worldly protection.",
+   "chapter": 4
+  },
+  {
+   "q": "Where did the Prophet ﷺ travel on foot after the impasse in [[Makkah|مكّة]] to invite a new tribe to [[tawhid|تَوْحِيد]]?",
+   "a": "He traveled to [[al-Ta'if|الطَّائِف]] to present the message of Islam to the tribe of [[Thaqif|ثَقِيف]].",
+   "chapter": 5
+  }
+ ]
 }

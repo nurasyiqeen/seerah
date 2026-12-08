@@ -3199,5 +3199,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Why did the Prophet ﷺ instruct some Muslims to migrate to [[al-Habashah|الحَبَشَة]]?",
+   "a": "Because physical and psychological persecution by the [[Quraysh|قريش]] intensified in Makkah. He commended the ruler of Abyssinia as a just king under whom no one is oppressed.",
+   "chapter": 0
+  },
+  {
+   "q": "Who offered personal tribal protection to Abu Bakr al-Siddiq when he attempted to migrate to Abyssinia?",
+   "a": "[[Ibn al-Dughunnah|ابْن الدُّغُنَّة]], the leader of the [[Ahabish|أَحَابِيش]] tribe, offered him protection due to his noble character and service to the poor.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did Abu Bakr voluntarily surrender the tribal protection granted by [[Ibn al-Dughunnah|ابْن الدُّغُنَّة]]?",
+   "a": "Because the [[Quraysh|قريش]] demanded he stop reciting the Qur'an publicly near the [[Ka'bah|كعبة]], and he refused to compromise on his open worship.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson did the speaker draw regarding guidance from the encounter between Umm Abdillah and [[Umar ibn al-Khattab|عمر بن الخطاب]]?",
+   "a": "Guidance belongs solely to Allah as [[Muqallib al-Qulub|مقلب القلوب]] (the Turner of Hearts), reminding believers never to despair of anyone's spiritual transformation.",
+   "chapter": 2
+  },
+  {
+   "q": "Who intercepted [[Umar ibn al-Khattab|عمر بن الخطاب]] with a drawn sword and cleverly redirected him when Umar set out to assassinate the Prophet ﷺ?",
+   "a": "[[Nu'aym ibn Abdillah|نعيم بن عبد الله]], a Companion who had kept his conversion secret among the [[Quraysh|قريش]].",
+   "chapter": 3
+  },
+  {
+   "q": "What requirement did [[Fatimah bint al-Khattab|فاطمة بنت الخطاب]] give [[Umar ibn al-Khattab|عمر بن الخطاب]] before he was allowed to read the manuscript containing Surah Ta-Ha?",
+   "a": "She insisted that he first purify himself by taking a [[ghusl]] (purification bath) because he was [[kuffar|كفار]] and impure.",
+   "chapter": 4
+  },
+  {
+   "q": "What specific [[du'a|دُعَاء]] of the Prophet ﷺ was answered when [[Umar ibn al-Khattab|عمر بن الخطاب]] accepted Islam?",
+   "a": "The Prophet had prayed: 'O Allah, strengthen Islam by one of the two Umars ([[Umar ibn al-Khattab|عمر بن الخطاب]] or [[Amr ibn Hisham|عمرو بن هشام]])'.",
+   "chapter": 5
+  },
+  {
+   "q": "How did the [[Sahabah|صحابة]] at [[Dar al-Arqam|دَار الأرقم]] react when [[Umar ibn al-Khattab|عمر بن الخطاب]] pronounced the [[shahadah|شهادة]]?",
+   "a": "They erupted in a loud [[takbir|تكبير]] ([[Allahu Akbar|اللَّهُ أَكْبَر]]) that reverberated through the streets of Makkah.",
+   "chapter": 6
+  }
+ ]
 }

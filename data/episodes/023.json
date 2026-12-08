@@ -1754,5 +1754,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (98% of lines)"
+ "timing_source": "youtube-captions (98% of lines)",
+ "review": [
+  {
+   "q": "Who threatened to insult Allah if the Prophet ﷺ continued to speak against Quraysh idols?",
+   "a": "[[Abu Jahl|أَبُو Jَهْل]] made this public threat after the conversions of Hamzah and Umar.",
+   "chapter": 0
+  },
+  {
+   "q": "What verse was revealed to prohibit believers from insulting false deities?",
+   "a": "Surah al-An'am (6:108) was revealed so that pagans would not provoke ignorant abuse against Allah.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Uqbah ibn Abi Mu'ayt|عقبة بن أبي معيط]] publicly insult and spit in the Prophet's face?",
+   "a": "His close friend [[Ubayy ibn Khalaf|أُبَيّ بن خَلَف]] pressured him to do so to prove his loyalty to [[Quraysh|قريش]] after Uqbah had previously uttered the Shahadah.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson does the speaker draw regarding evil companionship from the story of [[Uqbah ibn Abi Mu'ayt|عقبة بن أبي معيط]]?",
+   "a": "Prioritizing loyalty to corrupt friends over truth leads to ruin in this life and eternal regret in the Hereafter.",
+   "chapter": 1
+  },
+  {
+   "q": "How did [[Ubayy ibn Khalaf|أُبَيّ بن خَلَف]] mock the concept of resurrection?",
+   "a": "He brought a decayed bone, crushed it to powder, and blew it into the Prophet's face.",
+   "chapter": 2
+  },
+  {
+   "q": "Who cleaned camel entrails off the Prophet's back when he was in [[sujud|سجود]] at the [[Ka'bah]]?",
+   "a": "His daughter [[Fatimah|فاطمة]] ran to remove the filth from her father's back.",
+   "chapter": 3
+  },
+  {
+   "q": "What happened when the Prophet ﷺ recited [[Surah an-Najm|سورة النجم]] aloud near the [[Ka'bah]]?",
+   "a": "Everyone present, including disbelieving leaders like [[Abu Jahl|أَبُو Jَهْل]], fell into prostration because they were overpowered by the Quran.",
+   "chapter": 4
+  },
+  {
+   "q": "What extreme measure did [[Abu Jahl|أَبُو Jَهْل]] propose to stop the [[dawah|دَعْوَة]] after realizing the Quran's impact?",
+   "a": "He convened Quraysh leaders to initiate a total social and economic boycott against [[Banu Hashim]] and [[Banu al-Muttalib]].",
+   "chapter": 5
+  }
+ ]
 }
