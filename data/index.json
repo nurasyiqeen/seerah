@@ -401,11 +401,19 @@
  {
   "n": 24,
   "id": "ZsRT_E_g-J0",
-  "title": "The Boycott",
+  "title": "The Boycott of Banu Hashim and the Year of Sorrow",
   "duration": 2221,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details the three-year economic and social boycott imposed by the Quraysh against Banu Hashim and Banu Abd al-Muttalib in Shi'b Abi Talib, highlighting the immense suffering endured by the Muslims and their defenders. It covers the strategic plan by five non-Muslim Quraysh leaders to annul the unjust document and end the boycott. Finally, the lecture discusses the tenth year of prophethood ('Am al-Huzn or the Year of Sorrow), marked by the deaths of Abu Talib and Khadijah (RA), leading the Prophet ﷺ to seek support outside Makkah in al-Ta'if.",
+  "chapters": [
+   "Decreeing the Boycott",
+   "Life and Hardship in Shi'b Abi Talib",
+   "Smuggling Supplies and Internal Resistance",
+   "The Nullification of the Boycott",
+   "Am al-Huzn: The Year of Sorrow",
+   "Seeking Support Beyond Makkah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 25,
