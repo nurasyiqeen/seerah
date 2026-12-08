@@ -493,6 +493,15 @@
   ]
  },
  {
+  "translit": "Addas",
+  "arabic": "عَدَّاسٌ",
+  "category": "person",
+  "meaning": "A Christian slave who served the Prophet ﷺ grapes in Ta'if and embraced his message.",
+  "episodes": [
+   25
+  ]
+ },
+ {
   "translit": "Ahabash",
   "arabic": "أحباش",
   "category": "tribe",
@@ -767,7 +776,8 @@
   "category": "event",
   "meaning": "The Miraculous Night Journey and Ascension of the Prophet Muhammad ﷺ.",
   "episodes": [
-   14
+   14,
+   25
   ]
  },
  {
@@ -1153,7 +1163,8 @@
   "category": "event",
   "meaning": "The Year of Sorrow (10th year of prophethood), marked by the deaths of Abu Talib and Khadijah (RA).",
   "episodes": [
-   24
+   24,
+   25
   ]
  },
  {
@@ -3521,6 +3532,15 @@
   ]
  },
  {
+  "translit": "Mut'im ibn Adi",
+  "arabic": "مُطْعِم بن عَدِيّ",
+  "category": "person",
+  "meaning": "A Makkan leader who, though a non-Muslim, granted the Prophet ﷺ protection to re-enter Makkah.",
+  "episodes": [
+   25
+  ]
+ },
+ {
   "translit": "Mut'im ibn Adiy",
   "arabic": "مطعم بن عدي",
   "category": "person",
@@ -5374,6 +5394,15 @@
    9,
    11,
    12
+  ]
+ },
+ {
+  "translit": "Yunus ibn Matta",
+  "arabic": "يُونُس بن مَتَّى",
+  "category": "person",
+  "meaning": "The Prophet Jonah, mentioned by the Prophet ﷺ to Addas.",
+  "episodes": [
+   25
   ]
  },
  {
