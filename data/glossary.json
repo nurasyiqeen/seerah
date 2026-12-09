@@ -340,7 +340,8 @@
    19,
    21,
    22,
-   23
+   23,
+   27
   ]
  },
  {
@@ -385,7 +386,8 @@
    21,
    22,
    23,
-   24
+   24,
+   27
   ]
  },
  {
@@ -455,7 +457,8 @@
    19,
    20,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -474,6 +477,15 @@
   "meaning": "An elder leader of Quraysh who proposed letting the next person entering the Haram arbitrate the Black Stone dispute.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Abu Yusuf",
+  "arabic": "أَبُو يُوسُف",
+  "category": "person",
+  "meaning": "A travel companion mentioned by the speaker",
+  "episodes": [
+   27
   ]
  },
  {
@@ -502,6 +514,15 @@
   "meaning": "Etiquette, good manners, and refined behavior.",
   "episodes": [
    16
+  ]
+ },
+ {
+  "translit": "Adam",
+  "arabic": "آدَم",
+  "category": "person",
+  "meaning": "The first human being and prophet ('alayhis-salam)",
+  "episodes": [
+   27
   ]
  },
  {
@@ -574,7 +595,8 @@
   "category": "term",
   "meaning": "Reward, especially spiritual reward from Allah.",
   "episodes": [
-   4
+   4,
+   27
   ]
  },
  {
@@ -638,6 +660,15 @@
   ]
  },
  {
+  "translit": "al-Ard al-Muqaddasah",
+  "arabic": "الأَرْض الْمُقَدَّسَة",
+  "category": "place",
+  "meaning": "The Holy Land (Jerusalem / Palestine)",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Al-Arqam",
   "arabic": "الأرقم",
   "category": "person",
@@ -674,6 +705,24 @@
   "meaning": "A false prophet in Yemen who rebelled against Islamic rule.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Al-Bayt al-Ma'mur",
+  "arabic": "الْبَيْت الْمَعْمُور",
+  "category": "place",
+  "meaning": "The Much-Frequented House of worship in the seventh heaven directly above the Ka'bah",
+  "episodes": [
+   27
+  ]
+ },
+ {
+  "translit": "al-Buraq",
+  "arabic": "الْبُرَاق",
+  "category": "term",
+  "meaning": "The miraculous heavenly riding beast used during the Night Journey",
+  "episodes": [
+   27
   ]
  },
  {
@@ -790,7 +839,8 @@
   "episodes": [
    14,
    25,
-   26
+   26,
+   27
   ]
  },
  {
@@ -834,6 +884,24 @@
    2,
    8,
    9
+  ]
+ },
+ {
+  "translit": "al-Masjid al-Aqsa",
+  "arabic": "الْمَسْجِد الْأَقْصَى",
+  "category": "place",
+  "meaning": "The Sacred Mosque in Jerusalem / al-Quds",
+  "episodes": [
+   27
+  ]
+ },
+ {
+  "translit": "al-Masjid al-Haram",
+  "arabic": "الْمَسْجِد الْحَرَام",
+  "category": "place",
+  "meaning": "The Sacred Mosque in Makkah surrounding the Ka'bah",
+  "episodes": [
+   27
   ]
  },
  {
@@ -937,6 +1005,15 @@
   ]
  },
  {
+  "translit": "al-Quds",
+  "arabic": "الْقُدْس",
+  "category": "place",
+  "meaning": "Jerusalem",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "al-Qulays",
   "arabic": "قليس",
   "category": "place",
@@ -983,6 +1060,15 @@
   "meaning": "The noble (sanctuaries).",
   "episodes": [
    8
+  ]
+ },
+ {
+  "translit": "al-Siddiq",
+  "arabic": "الصِّدِّيق",
+  "category": "term",
+  "meaning": "The Truthful One / Devout Affirming Believer; title of Abu Bakr",
+  "episodes": [
+   27
   ]
  },
  {
@@ -1102,7 +1188,8 @@
    19,
    21,
    22,
-   26
+   26,
+   27
   ]
  },
  {
@@ -1191,7 +1278,8 @@
   "episodes": [
    24,
    25,
-   26
+   26,
+   27
   ]
  },
  {
@@ -1437,6 +1525,15 @@
   ]
  },
  {
+  "translit": "at-Ta'if",
+  "arabic": "الطَّائِف",
+  "category": "place",
+  "meaning": "A city south-east of Makkah",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Ataqtuluna rajulan an yaqula Rabbiyallah",
   "arabic": "أَتَقْتُلُونَ رَجُلًا أَنْ يَقُولَ رَبِّيَ اللَّهُ",
   "category": "phrase",
@@ -1654,7 +1751,8 @@
   "episodes": [
    9,
    10,
-   12
+   12,
+   27
   ]
  },
  {
@@ -1686,7 +1784,8 @@
    8,
    9,
    19,
-   26
+   26,
+   27
   ]
  },
  {
@@ -1832,7 +1931,8 @@
    22,
    23,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -2007,6 +2107,15 @@
   "meaning": "Virtue, grace, preference, or excellence.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Fajr",
+  "arabic": "فَجْر",
+  "category": "term",
+  "meaning": "The dawn prayer / dawn time",
+  "episodes": [
+   27
   ]
  },
  {
@@ -2291,7 +2400,8 @@
   "episodes": [
    13,
    15,
-   16
+   16,
+   27
   ]
  },
  {
@@ -2310,6 +2420,15 @@
   "meaning": "The Sacrilegious War fought between Hawazin and Quraysh during sacred months.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "Harun",
+  "arabic": "هَارُون",
+  "category": "person",
+  "meaning": "The Prophet Aaron ('alayhis-salam), brother of Musa",
+  "episodes": [
+   27
   ]
  },
  {
@@ -2364,7 +2483,8 @@
   "category": "place",
   "meaning": "The semi-circular wall adjacent to the Ka'bah enclosing the original fourth wall.",
   "episodes": [
-   13
+   13,
+   27
   ]
  },
  {
@@ -2380,7 +2500,8 @@
    22,
    23,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -2553,7 +2674,8 @@
    13,
    15,
    19,
-   22
+   22,
+   27
   ]
  },
  {
@@ -2566,12 +2688,30 @@
   ]
  },
  {
+  "translit": "Idris",
+  "arabic": "إِدْرِيس",
+  "category": "person",
+  "meaning": "The Prophet Enoch ('alayhis-salam)",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "ikhtilaf",
   "arabic": "اختلاف",
   "category": "term",
   "meaning": "Scholarly disagreement or variation in opinions.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "imam",
+  "arabic": "إِمَام",
+  "category": "term",
+  "meaning": "Leader of congregational prayer",
+  "episodes": [
+   27
   ]
  },
  {
@@ -2597,7 +2737,8 @@
    17,
    19,
    21,
-   22
+   22,
+   27
   ]
  },
  {
@@ -2702,7 +2843,8 @@
    19,
    21,
    22,
-   23
+   23,
+   27
   ]
  },
  {
@@ -2725,7 +2867,8 @@
    5,
    15,
    20,
-   26
+   26,
+   27
   ]
  },
  {
@@ -2811,7 +2954,8 @@
    17,
    18,
    19,
-   21
+   21,
+   27
   ]
  },
  {
@@ -2845,7 +2989,8 @@
    15,
    18,
    21,
-   22
+   22,
+   27
   ]
  },
  {
@@ -2877,7 +3022,8 @@
    14,
    20,
    21,
-   26
+   26,
+   27
   ]
  },
  {
@@ -2936,7 +3082,8 @@
    19,
    21,
    22,
-   24
+   24,
+   27
   ]
  },
  {
@@ -2997,7 +3144,8 @@
    15,
    21,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -3145,7 +3293,8 @@
    22,
    23,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -3219,6 +3368,15 @@
   ]
  },
  {
+  "translit": "laqab",
+  "arabic": "لَقَب",
+  "category": "term",
+  "meaning": "Title or honorific epithet",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Laqad adallani 'an idh-dhikri ba'da idh ja'ani",
   "arabic": "لَقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي",
   "category": "phrase",
@@ -3277,7 +3435,8 @@
    13,
    16,
    19,
-   26
+   26,
+   27
   ]
  },
  {
@@ -3360,7 +3519,8 @@
    22,
    23,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -3469,7 +3629,8 @@
   "category": "term",
   "meaning": "A mosque; place of prostration.",
   "episodes": [
-   2
+   2,
+   27
   ]
  },
  {
@@ -3578,7 +3739,8 @@
    17,
    19,
    23,
-   24
+   24,
+   27
   ]
  },
  {
@@ -3629,7 +3791,8 @@
    14,
    15,
    19,
-   20
+   20,
+   27
   ]
  },
  {
@@ -3789,6 +3952,15 @@
   ]
  },
  {
+  "translit": "nur",
+  "arabic": "نُور",
+  "category": "term",
+  "meaning": "Divine light",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Nusaybin",
   "arabic": "نصيبين",
   "category": "place",
@@ -3880,7 +4052,8 @@
    22,
    23,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -3925,6 +4098,24 @@
    3,
    4,
    6
+  ]
+ },
+ {
+  "translit": "radhiAllahu 'anha",
+  "arabic": "رَضِيَ اللَّهُ عَنْهَا",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with her",
+  "episodes": [
+   27
+  ]
+ },
+ {
+  "translit": "radhiAllahu 'anhu",
+  "arabic": "رَضِيَ اللَّهُ عَنْهُ",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him",
+  "episodes": [
+   27
   ]
  },
  {
@@ -4063,7 +4254,8 @@
   "meaning": "The ninth month of the Islamic calendar, during which the first revelation occurred.",
   "episodes": [
    14,
-   26
+   26,
+   27
   ]
  },
  {
@@ -4084,7 +4276,8 @@
    21,
    22,
    23,
-   26
+   26,
+   27
   ]
  },
  {
@@ -4250,7 +4443,8 @@
   "meaning": "Ritual prayer.",
   "episodes": [
    15,
-   23
+   23,
+   27
   ]
  },
  {
@@ -4358,7 +4552,8 @@
    18,
    21,
    24,
-   26
+   26,
+   27
   ]
  },
  {
@@ -4514,6 +4709,15 @@
   ]
  },
  {
+  "translit": "Sidrat al-Muntaha",
+  "arabic": "سِدْرَة الْمُنْتَهَى",
+  "category": "place",
+  "meaning": "The Lote Tree of the Utmost Boundary above the seventh heaven",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Sirah",
   "arabic": "سِيرَة",
   "category": "term",
@@ -4541,7 +4745,8 @@
    19,
    21,
    22,
-   26
+   26,
+   27
   ]
  },
  {
@@ -4555,7 +4760,8 @@
    15,
    21,
    23,
-   26
+   26,
+   27
   ]
  },
  {
@@ -4654,6 +4860,15 @@
   ]
  },
  {
+  "translit": "Surah al-Isra",
+  "arabic": "سُورَة الإِسْرَاء",
+  "category": "term",
+  "meaning": "Chapter 17 of the Qur'an ('The Night Journey')",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Surah al-Masad",
   "arabic": "سورة المسد",
   "category": "term",
@@ -4690,6 +4905,15 @@
   ]
  },
  {
+  "translit": "Surah at-Tur",
+  "arabic": "سُورَة الطُّور",
+  "category": "term",
+  "meaning": "Chapter 52 of the Qur'an ('The Mount')",
+  "episodes": [
+   27
+  ]
+ },
+ {
   "translit": "Surah Fussilat",
   "arabic": "سُورَة فُصِّلَت",
   "category": "term",
@@ -4714,6 +4938,15 @@
   "meaning": "Chapter 36 of the Quran ('Ya-Sin')",
   "episodes": [
    23
+  ]
+ },
+ {
+  "translit": "Surah Yusuf",
+  "arabic": "سُورَة يُوسُف",
+  "category": "term",
+  "meaning": "Chapter 12 of the Qur'an ('Joseph')",
+  "episodes": [
+   27
   ]
  },
  {
@@ -4888,7 +5121,8 @@
    2,
    11,
    13,
-   17
+   17,
+   27
   ]
  },
  {
@@ -4951,6 +5185,15 @@
   "episodes": [
    5,
    24
+  ]
+ },
+ {
+  "translit": "thawab",
+  "arabic": "ثَوَاب",
+  "category": "term",
+  "meaning": "Divine merit or spiritual reward",
+  "episodes": [
+   27
   ]
  },
  {
@@ -5087,7 +5330,8 @@
    20,
    21,
    23,
-   24
+   24,
+   27
   ]
  },
  {
@@ -5510,7 +5754,8 @@
    17,
    19,
    22,
-   26
+   26,
+   27
   ]
  },
  {
@@ -5621,7 +5866,8 @@
   "category": "person",
   "meaning": "Prophet John the Baptist (peace be upon him).",
   "episodes": [
-   26
+   26,
+   27
   ]
  },
  {
@@ -5674,7 +5920,8 @@
    14,
    15,
    16,
-   23
+   23,
+   27
   ]
  },
  {
@@ -5700,6 +5947,15 @@
   "meaning": "The Prophet Jonah, mentioned by the Prophet ﷺ to Addas.",
   "episodes": [
    25
+  ]
+ },
+ {
+  "translit": "Yusuf",
+  "arabic": "يُوسُف",
+  "category": "person",
+  "meaning": "The Prophet Joseph ('alayhis-salam)",
+  "episodes": [
+   27
   ]
  },
  {
