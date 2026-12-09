@@ -186,7 +186,8 @@
   "episodes": [
    13,
    15,
-   22
+   22,
+   26
   ]
  },
  {
@@ -203,12 +204,22 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Abi Rabi'ah",
+  "arabic": "عبد الله بن أبي ربيعة",
+  "category": "person",
+  "meaning": "Qurayshi envoy sent alongside Amr ibn al-As to Abyssinia.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Abdullah ibn Mas'ud",
   "arabic": "عبد الله بن مسعود",
   "category": "person",
   "meaning": "An early convert to Islam and one of the most knowledgeable companions of the Prophet ﷺ.",
   "episodes": [
-   16
+   16,
+   26
   ]
  },
  {
@@ -443,7 +454,8 @@
    17,
    19,
    20,
-   24
+   24,
+   26
   ]
  },
  {
@@ -777,7 +789,8 @@
   "meaning": "The Miraculous Night Journey and Ascension of the Prophet Muhammad ﷺ.",
   "episodes": [
    14,
-   25
+   25,
+   26
   ]
  },
  {
@@ -981,7 +994,8 @@
    5,
    17,
    21,
-   24
+   24,
+   26
   ]
  },
  {
@@ -1064,6 +1078,15 @@
   ]
  },
  {
+  "translit": "alayhas-salam",
+  "arabic": "عليها السلام",
+  "category": "phrase",
+  "meaning": "Peace be upon her.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "alayhis-salam",
   "arabic": "عليه السلام",
   "category": "phrase",
@@ -1078,7 +1101,8 @@
    15,
    19,
    21,
-   22
+   22,
+   26
   ]
  },
  {
@@ -1088,7 +1112,8 @@
   "meaning": "Praise be to Allah.",
   "episodes": [
    16,
-   23
+   23,
+   26
   ]
  },
  {
@@ -1108,7 +1133,8 @@
   "episodes": [
    15,
    16,
-   20
+   20,
+   26
   ]
  },
  {
@@ -1164,7 +1190,8 @@
   "meaning": "The Year of Sorrow (10th year of prophethood), marked by the deaths of Abu Talib and Khadijah (RA).",
   "episodes": [
    24,
-   25
+   25,
+   26
   ]
  },
  {
@@ -1241,6 +1268,15 @@
   "meaning": "The brother of Hassan who assassinated him and subsequently suffered from severe insomnia.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Amr ibn al-As",
+  "arabic": "عمرو بن العاص",
+  "category": "person",
+  "meaning": "Qurayshi diplomat sent to Abyssinia; later accepted Islam and became a famous commander.",
+  "episodes": [
+   26
   ]
  },
  {
@@ -1443,7 +1479,8 @@
    16,
    17,
    18,
-   23
+   23,
+   26
   ]
  },
  {
@@ -1621,12 +1658,22 @@
   ]
  },
  {
+  "translit": "bataariqah",
+  "arabic": "بطارقة",
+  "category": "term",
+  "meaning": "Patriarchs, generals, or high religious authorities of Abyssinia.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Bi'thah",
   "arabic": "بِعْثَة",
   "category": "term",
   "meaning": "The commencement of the Prophet's ﷺ mission and revelation.",
   "episodes": [
-   24
+   24,
+   26
   ]
  },
  {
@@ -1638,7 +1685,8 @@
    3,
    8,
    9,
-   19
+   19,
+   26
   ]
  },
  {
@@ -1717,6 +1765,15 @@
   ]
  },
  {
+  "translit": "da'i",
+  "arabic": "داعي",
+  "category": "term",
+  "meaning": "One who calls others to Islam/truth.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Dajjals",
   "arabic": "ءفالن",
   "category": "term",
@@ -1774,7 +1831,8 @@
    21,
    22,
    23,
-   24
+   24,
+   26
   ]
  },
  {
@@ -1925,6 +1983,15 @@
   ]
  },
  {
+  "translit": "Fa-amanna bih",
+  "arabic": "فَآمَنَّا بِهِ",
+  "category": "phrase",
+  "meaning": "So we have believed in it (Quran 72:2).",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Fa-salli li-rabbika wan-har",
   "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
   "category": "phrase",
@@ -2022,7 +2089,8 @@
   "meaning": "Trial, tribulation, or temptation.",
   "episodes": [
    9,
-   13
+   13,
+   26
   ]
  },
  {
@@ -2106,7 +2174,8 @@
   "episodes": [
    5,
    21,
-   24
+   24,
+   26
   ]
  },
  {
@@ -2310,7 +2379,8 @@
    21,
    22,
    23,
-   24
+   24,
+   26
   ]
  },
  {
@@ -2443,6 +2513,15 @@
   ]
  },
  {
+  "translit": "Iblis",
+  "arabic": "إبليس",
+  "category": "person",
+  "meaning": "Satan/Devil, leader of the disbelieving jinn.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Ibn al-Dughunnah",
   "arabic": "ابْن الدُّغُنَّة",
   "category": "person",
@@ -2531,6 +2610,15 @@
   ]
  },
  {
+  "translit": "Injeel",
+  "arabic": "الإنجيل",
+  "category": "term",
+  "meaning": "The original Gospel revealed to Prophet Isa (Jesus) as.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Injil",
   "arabic": "إنجيل",
   "category": "term",
@@ -2564,6 +2652,15 @@
   "meaning": "Statement by Abdul Muttalib: 'By Allah, surely this son of mine has a grand future/destiny.'",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "Inna sami'na quranan 'ajaba",
+  "arabic": "إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا",
+  "category": "phrase",
+  "meaning": "Indeed, we have heard an amazing Quran (Quran 72:1).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -2627,7 +2724,8 @@
    4,
    5,
    15,
-   20
+   20,
+   26
   ]
  },
  {
@@ -2684,6 +2782,15 @@
   "meaning": "Lower garment or waistcloth worn around the waist.",
   "episodes": [
    11
+  ]
+ },
+ {
+  "translit": "Ja'far ibn Abi Talib",
+  "arabic": "جعفر بن أبي طالب",
+  "category": "person",
+  "meaning": "Cousin of the Prophet ﷺ and spokesman of Muslim migrants in Abyssinia.",
+  "episodes": [
+   26
   ]
  },
  {
@@ -2769,7 +2876,8 @@
   "episodes": [
    14,
    20,
-   21
+   21,
+   26
   ]
  },
  {
@@ -2791,7 +2899,8 @@
    10,
    16,
    17,
-   20
+   20,
+   26
   ]
  },
  {
@@ -2828,6 +2937,15 @@
    21,
    22,
    24
+  ]
+ },
+ {
+  "translit": "kadu yakununa 'alayhi libada",
+  "arabic": "كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا",
+  "category": "phrase",
+  "meaning": "They almost crowded around him in dense masses (Quran 72:19).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -2878,7 +2996,8 @@
    14,
    15,
    21,
-   24
+   24,
+   26
   ]
  },
  {
@@ -3025,7 +3144,8 @@
    21,
    22,
    23,
-   24
+   24,
+   26
   ]
  },
  {
@@ -3156,7 +3276,8 @@
    12,
    13,
    16,
-   19
+   19,
+   26
   ]
  },
  {
@@ -3238,7 +3359,8 @@
    21,
    22,
    23,
-   24
+   24,
+   26
   ]
  },
  {
@@ -3302,6 +3424,15 @@
   "meaning": "One of the two hills in Makkah associated with the Sa'i ritual.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "Maryam",
+  "arabic": "مريم",
+  "category": "person",
+  "meaning": "Mary, mother of Prophet Isa (peace be upon her).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -3537,7 +3668,8 @@
   "category": "person",
   "meaning": "A Makkan leader who, though a non-Muslim, granted the Prophet ﷺ protection to re-enter Makkah.",
   "episodes": [
-   25
+   25,
+   26
   ]
  },
  {
@@ -3596,7 +3728,8 @@
    2,
    4,
    5,
-   6
+   6,
+   26
   ]
  },
  {
@@ -3656,6 +3789,15 @@
   ]
  },
  {
+  "translit": "Nusaybin",
+  "arabic": "نصيبين",
+  "category": "place",
+  "meaning": "City/locality from where the group of jinn originated.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Qad zahara al-yawm najmu Ahmad alladhi la yazharu illa bi-khurujih",
   "arabic": "قد ظهر اليوم نجم أحمد الذي لا يظهر إلا بخروجه",
   "category": "phrase",
@@ -3671,6 +3813,15 @@
   "meaning": "Divine decree or destiny.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Qala inni Abdullahi ataniyal-kitaba wa-ja'alani nabiyya",
+  "arabic": "قَالَ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا",
+  "category": "phrase",
+  "meaning": "He [Jesus] said: Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet (Quran 19:30).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -3728,7 +3879,8 @@
    21,
    22,
    23,
-   24
+   24,
+   26
   ]
  },
  {
@@ -3801,7 +3953,8 @@
   "episodes": [
    10,
    13,
-   15
+   15,
+   26
   ]
  },
  {
@@ -3814,7 +3967,8 @@
    10,
    15,
    16,
-   22
+   22,
+   26
   ]
  },
  {
@@ -3908,7 +4062,8 @@
   "category": "event",
   "meaning": "The ninth month of the Islamic calendar, during which the first revelation occurred.",
   "episodes": [
-   14
+   14,
+   26
   ]
  },
  {
@@ -3928,7 +4083,8 @@
    19,
    21,
    22,
-   23
+   23,
+   26
   ]
  },
  {
@@ -4036,6 +4192,15 @@
   ]
  },
  {
+  "translit": "safih",
+  "arabic": "سفيه",
+  "category": "term",
+  "meaning": "Foolish person; used by jinn to refer to Iblis.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Safiyyah bint Abdul Muttalib",
   "arabic": "صفية بنت عبد المطلب",
   "category": "person",
@@ -4104,6 +4269,15 @@
   "meaning": "The night ritual prayer",
   "episodes": [
    23
+  ]
+ },
+ {
+  "translit": "salat al-janazah 'ala al-gha'ib",
+  "arabic": "صلاة الجنازة على الغائب",
+  "category": "term",
+  "meaning": "Funeral prayer performed in absentia for a deceased Muslim.",
+  "episodes": [
+   26
   ]
  },
  {
@@ -4183,7 +4357,8 @@
    9,
    18,
    21,
-   24
+   24,
+   26
   ]
  },
  {
@@ -4252,7 +4427,8 @@
    4,
    9,
    11,
-   12
+   12,
+   26
   ]
  },
  {
@@ -4364,7 +4540,8 @@
    16,
    19,
    21,
-   22
+   22,
+   26
   ]
  },
  {
@@ -4377,7 +4554,8 @@
    11,
    15,
    21,
-   23
+   23,
+   26
   ]
  },
  {
@@ -4449,6 +4627,15 @@
   ]
  },
  {
+  "translit": "Surah al-Ahqaf",
+  "arabic": "سورة الأحقاف",
+  "category": "other",
+  "meaning": "The 46th chapter of the Quran mentioning the jinn listening to the Prophet ﷺ.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Surah al-Alaq",
   "arabic": "سورة العلق",
   "category": "term",
@@ -4512,6 +4699,15 @@
   ]
  },
  {
+  "translit": "Surah Maryam",
+  "arabic": "سورة مريم",
+  "category": "other",
+  "meaning": "19th chapter of the Quran detailing Maryam, Isa, Zakariyya, and Yahya.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Surah Yasin",
   "arabic": "سورة يس",
   "category": "other",
@@ -4527,6 +4723,15 @@
   "meaning": "Chapter 112 of the Qur'an, detailing the oneness of Allah",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Surat al-Jinn",
+  "arabic": "سورة الجن",
+  "category": "other",
+  "meaning": "The 72nd chapter of the Quran detailing the jinn listening to Quranic recitation.",
+  "episodes": [
+   26
   ]
  },
  {
@@ -5049,6 +5254,15 @@
   ]
  },
  {
+  "translit": "Wa lan nushrika bi-Rabbina ahada",
+  "arabic": "وَلَن نُّشْرِكَ بِرَبِّنَا أَحَدًا",
+  "category": "phrase",
+  "meaning": "And we will never associate anyone with our Lord (Quran 72:2).",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Wa ma yaqulu hadha bashar",
   "arabic": "وَمَا يَقُولُ هَٰذَا بَشَرٌ",
   "category": "phrase",
@@ -5094,12 +5308,57 @@
   ]
  },
  {
+  "translit": "Wa-annahu kana yaqulu safihuna 'alallahi shatata",
+  "arabic": "وَأَنَّهُ كَانَ يَقُولُ سَفِيهُنَا عَلَى اللَّهِ شَطَطًا",
+  "category": "phrase",
+  "meaning": "And that the foolish among us used to speak against Allah an outrageous lie (Quran 72:4).",
+  "episodes": [
+   26
+  ]
+ },
+ {
+  "translit": "Wa-annahu Ta'ala jaddu Rabbina mat-takhadha sahibatan wa la walada",
+  "arabic": "وَأَنَّهُ تَعَالَى جَدُّ رَبِّنَا مَا اتَّخَذَ صَاحِبَةً وَلَا وَلَدًا",
+  "category": "phrase",
+  "meaning": "And exalted is the majesty of our Lord; He has taken neither a wife nor a son (Quran 72:3).",
+  "episodes": [
+   26
+  ]
+ },
+ {
+  "translit": "Wa-awsani bis-salati waz-zakati ma dumtu hayya",
+  "arabic": "وَأَوْصَانِي بِالصَّلَاةِ وَالزَّكَاةِ مَا دُمْتُ حَيًّا",
+  "category": "phrase",
+  "meaning": "And has enjoined upon me prayer and zakah as long as I remain alive (Quran 19:31).",
+  "episodes": [
+   26
+  ]
+ },
+ {
+  "translit": "Wa-barram bi-walidati wa-lam yaj'alni jabbaran shaqiyya. Was-salamu 'alayya yawma wulidtu wa-yawma amutu wa-yawma ub'athu hayya",
+  "arabic": "وَبَرًّا بِوَالِدَتِي وَلَمْ يَجْعَلْنِي جَبَّارًا شَقِيًّا . وَالسَّلَامُ عَلَيَّ يَوْمَ وُلِدْتُ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا",
+  "category": "phrase",
+  "meaning": "And dutiful to my mother, and He has not made me a wretched tyrant. Peace is on me the day I was born, the day I die, and the day I am raised alive (Quran 19:32-33).",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Wa-in shi'ta ja'ahum ma yatlubun",
   "arabic": "وَإِنْ شِئْتَ جَاءَهُمْ مَا يَطْلُبُونَ",
   "category": "phrase",
   "meaning": "And if you wish, what they ask for will come to them",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Wa-ja'alani mubarakan aynama kuntu",
+  "arabic": "وَجَعَلَنِي مُبَارَكًا أَيْنَ مَا كُنْتُ",
+  "category": "phrase",
+  "meaning": "And He has made me blessed wherever I am (Quran 19:31).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -5157,6 +5416,15 @@
   ]
  },
  {
+  "translit": "Wa-sallallahu wa-sallama wa-baraka 'ala nabiyyina Muhammadin wa-'ala alihi wa-sahbihi ajma'in",
+  "arabic": "وَصَلَّى اللَّهُ وَسَلَّمَ وَبَارَكَ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ",
+  "category": "phrase",
+  "meaning": "May the peace, blessings, and mercy of Allah be upon our Prophet Muhammad, his family, and all his companions.",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "Wahriz",
   "arabic": "وهرز",
   "category": "person",
@@ -5207,7 +5475,8 @@
    12,
    16,
    22,
-   23
+   23,
+   26
   ]
  },
  {
@@ -5240,7 +5509,8 @@
    13,
    17,
    19,
-   22
+   22,
+   26
   ]
  },
  {
@@ -5291,6 +5561,15 @@
   ]
  },
  {
+  "translit": "Ya qawmana ajibu da'iya Allahi",
+  "arabic": "يَا قَوْمَنَا أَجِيبُوا دَاعِيَ اللَّهِ",
+  "category": "phrase",
+  "meaning": "O our people, respond to the caller of Allah (Quran 46:31).",
+  "episodes": [
+   26
+  ]
+ },
+ {
   "translit": "ya ummi",
   "arabic": "يا أمي",
   "category": "phrase",
@@ -5325,6 +5604,24 @@
   "episodes": [
    11,
    12
+  ]
+ },
+ {
+  "translit": "Yahdi ilar-rushd",
+  "arabic": "يَهْدِي إِلَى الرُّشْدِ",
+  "category": "phrase",
+  "meaning": "It guides to rectitude/right outcome (Quran 72:2).",
+  "episodes": [
+   26
+  ]
+ },
+ {
+  "translit": "Yahya",
+  "arabic": "يحيى",
+  "category": "person",
+  "meaning": "Prophet John the Baptist (peace be upon him).",
+  "episodes": [
+   26
   ]
  },
  {
@@ -5403,6 +5700,15 @@
   "meaning": "The Prophet Jonah, mentioned by the Prophet ﷺ to Addas.",
   "episodes": [
    25
+  ]
+ },
+ {
+  "translit": "Zakariyya",
+  "arabic": "زكريا",
+  "category": "person",
+  "meaning": "Prophet Zechariah (peace be upon him).",
+  "episodes": [
+   26
   ]
  },
  {
