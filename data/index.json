@@ -449,11 +449,19 @@
  {
   "n": 27,
   "id": "vJuMmLhjaRQ",
-  "title": "Israa and Mi'raj -- The Night Journey",
+  "title": "The Miraculous Night Journey and Ascension (Al-Isra' wal-Mi'raj)",
   "duration": 2843,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following the painful losses of the Year of Sorrow and the violent rejection at al-Ta'if, Allah comforted Prophet Muhammad ﷺ by granting him the miraculous journey of Al-Isra' wal-Mi'raj. Transported from Makkah to Al-Masjid Al-Aqsa in Jerusalem, the Prophet ﷺ led all previous prophets in prayer before ascending through the seven heavens to Sidrat al-Muntaha and conversing directly with Allah. During this divine ascension, the five daily prayers were made obligatory upon the Muslim ummah, serving as a pillar of faith immediately affirmed by Abu Bakr al-Siddiq.",
+  "chapters": [
+   "Historical Context and Divine Comfort",
+   "The Night Journey to Al-Masjid Al-Aqsa",
+   "Ascent Through the Seven Heavens",
+   "The Seventh Heaven and Divine Speech",
+   "Intercession of Musa and the Reduction of Prayers",
+   "Confrontation with Quraysh and Abu Bakr's Affirmation"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 28,

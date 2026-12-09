@@ -2021,5 +2021,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (91% of lines)"
+ "timing_source": "youtube-captions (91% of lines)",
+ "review": [
+  {
+   "q": "What name is given to the tenth year of prophethood when Prophet Muhammad ﷺ faced extreme hardship including the loss of Abu Talib and Khadijah (ra)?",
+   "a": "It is designated as [[Am al-Huzn|عام الحزن]] (the Year of Sadness).",
+   "chapter": 0
+  },
+  {
+   "q": "Which companion guarded the Prophet ﷺ from a distance on the night a delegation of jinns gathered to listen to his Quranic recitation?",
+   "a": "[[Abdullah ibn Mas'ud|عبد الله بن مسعود]] (ra) guarded him.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did the jinns from [[Nusaybin|نصيبين]] immediately accept Islam upon hearing the Quran?",
+   "a": "They realized that [[Iblis|إِبْلِيس]] had misled them with lies and fabricated falsehoods against Allah.",
+   "chapter": 1
+  },
+  {
+   "q": "Who were the two delegates sent by [[Quraysh|قريش]] to request the extradition of Muslim refugees from [[Habashah|حَبَشَة]]?",
+   "a": "They were [[Amr ibn al-As|عمرو بن العاص]] and [[Abdullah ibn Abi Rabi'ah|عبد الله بن أبي ربيعة]].",
+   "chapter": 2
+  },
+  {
+   "q": "Why did King [[Najashi|النجاشي]] refuse to hand over the Muslim refugees immediately to the Quraysh envoys?",
+   "a": "Upholding his renowned justice, he insisted on granting the Muslims a fair hearing first.",
+   "chapter": 2
+  },
+  {
+   "q": "Who was chosen by the Muslims to speak on their behalf before King Najashi?",
+   "a": "[[Ja'far ibn Abi Talib|جعفر بن أبي طالب]] (ra) was selected as their spokesman.",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson did the speaker draw from King Najashi's handling of the extradition request?",
+   "a": "True justice requires listening impartially to both sides of a dispute before rendering a judgment.",
+   "chapter": 3
+  },
+  {
+   "q": "What prayer did Prophet Muhammad ﷺ perform in [[al-Madinah|المدينة]] upon the passing of King [[Najashi|النجاشي]]?",
+   "a": "He performed [[salat al-janazah 'ala al-gha'ib|صلاة الجنازة على الغائب]] (the Absentee Funeral Prayer).",
+   "chapter": 4
+  }
+ ]
 }
