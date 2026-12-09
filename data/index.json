@@ -433,11 +433,18 @@
  {
   "n": 26,
   "id": "gIBE7UIuy6s",
-  "title": "Islam of the Jinn and Islam of Najashi",
-  "duration": 2391,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Divine Consolations: The Islam of the Jinns and the Najashi",
+  "duration": 2390,
+  "overview": "Following the tragic losses and severe trials of the Year of Sadness (Am al-Huzn), Allah comforted Prophet Muhammad ﷺ with remarkable divine consolations. This lecture details how a delegation of jinns from Nusaybin embraced Islam after hearing the Prophet ﷺ recite the Quran in the desert, and how the Christian King Najashi of Abyssinia recognized the divine truth of Islam through Ja'far ibn Abi Talib's eloquent recitation of Surah Maryam.",
+  "chapters": [
+   "Recap: The Year of Sadness (Am al-Huzn)",
+   "The Acceptance of Islam by the Jinns of Nusaybin",
+   "The Quraysh Delegation to Abyssinia (Habashah)",
+   "Ja'far ibn Abi Talib (ra) Defends Islam Before the Najashi",
+   "The Second Plot and Najashi's Secret Acceptance of Islam"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 27,
