@@ -400,7 +400,8 @@
    15,
    16,
    18,
-   20
+   20,
+   28
   ]
  },
  {
@@ -495,7 +496,8 @@
   "meaning": "An ancient powerful Arab tribe destroyed by Allah after rejecting Prophet Hud.",
   "episodes": [
    16,
-   17
+   17,
+   28
   ]
  },
  {
@@ -568,7 +570,8 @@
   "category": "term",
   "meaning": "People of the Book; followers of previous monotheistic scriptures (Jews and Christians).",
   "episodes": [
-   15
+   15,
+   28
   ]
  },
  {
@@ -657,6 +660,15 @@
   "meaning": "The Clot; the 96th chapter of the Quran, the first five verses of which were the first revealed.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "al-Aqabah",
+  "arabic": "العقبة",
+  "category": "place",
+  "meaning": "A mountain pass near Mina outside Makkah where historic pledges were made to the Prophet ﷺ.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -872,7 +884,17 @@
   "episodes": [
    15,
    21,
-   23
+   23,
+   28
+  ]
+ },
+ {
+  "translit": "al-Madinah al-Munawwarah",
+  "arabic": "المَدِينَة المُنَوَّرَة",
+  "category": "place",
+  "meaning": "The Radiant City; honorific full title of Madinah.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -892,7 +914,8 @@
   "category": "place",
   "meaning": "The Sacred Mosque in Jerusalem / al-Quds",
   "episodes": [
-   27
+   27,
+   28
   ]
  },
  {
@@ -901,7 +924,8 @@
   "category": "place",
   "meaning": "The Sacred Mosque in Makkah surrounding the Ka'bah",
   "episodes": [
-   27
+   27,
+   28
   ]
  },
  {
@@ -938,6 +962,15 @@
   "meaning": "The first Persian governor of Yemen.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "al-Muthanna ibn Harithah al-Shaybani",
+  "arabic": "المثنى بن حارثة الشيباني",
+  "category": "person",
+  "meaning": "Leader of Banu Shayban who accepted Islam later in life and became a prominent commander.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -1403,6 +1436,15 @@
   ]
  },
  {
+  "translit": "Anas ibn Malik",
+  "arabic": "أنس بن مالك",
+  "category": "person",
+  "meaning": "Famous young companion and personal servant of the Prophet ﷺ.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "aqidah",
   "arabic": "عقيدة",
   "category": "term",
@@ -1426,7 +1468,8 @@
   "category": "other",
   "meaning": "The inhabitants of the Arabian Peninsula.",
   "episodes": [
-   24
+   24,
+   28
   ]
  },
  {
@@ -1473,7 +1516,8 @@
   "meaning": "Greater Syria / the Levant region",
   "episodes": [
    21,
-   22
+   22,
+   28
   ]
  },
  {
@@ -1549,6 +1593,15 @@
   "meaning": "Sinful; a heavy sinner.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Aws",
+  "arabic": "أَوْس",
+  "category": "tribe",
+  "meaning": "One of the two main Arab tribes of Yathrib (Madinah).",
+  "episodes": [
+   28
   ]
  },
  {
@@ -1672,7 +1725,8 @@
   "category": "tribe",
   "meaning": "The descendants of Prophet Ishmael.",
   "episodes": [
-   12
+   12,
+   28
   ]
  },
  {
@@ -1682,7 +1736,8 @@
   "meaning": "The Children of Israel.",
   "episodes": [
    11,
-   12
+   12,
+   28
   ]
  },
  {
@@ -1744,6 +1799,24 @@
   ]
  },
  {
+  "translit": "Banu Sa'sa'ah",
+  "arabic": "بني صعصعة",
+  "category": "tribe",
+  "meaning": "A powerful Arab tribe whose leader sought conditional leadership from the Prophet ﷺ.",
+  "episodes": [
+   28
+  ]
+ },
+ {
+  "translit": "Banu Shayban",
+  "arabic": "بنو شيبان",
+  "category": "tribe",
+  "meaning": "An influential Arab tribe that had a non-aggression pact with Persia.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "barakah",
   "arabic": "بركة",
   "category": "term",
@@ -1762,6 +1835,24 @@
   "meaning": "Patriarchs, generals, or high religious authorities of Abyssinia.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Bay'at al-Aqabah al-Ula",
+  "arabic": "بيعة العقبة الأولى",
+  "category": "event",
+  "meaning": "The First Pledge of Aqabah made by twelve men from Yathrib.",
+  "episodes": [
+   28
+  ]
+ },
+ {
+  "translit": "Bayharah ibn Firas",
+  "arabic": "بيحرة بن فراس",
+  "category": "person",
+  "meaning": "Chief of Banu Sa'sa'ah who demanded political succession in exchange for allegiance.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -1785,7 +1876,8 @@
    9,
    19,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -1932,7 +2024,8 @@
    23,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -2025,7 +2118,8 @@
    16,
    18,
    19,
-   21
+   21,
+   28
   ]
  },
  {
@@ -2058,7 +2152,8 @@
    19,
    21,
    22,
-   23
+   23,
+   28
   ]
  },
  {
@@ -2079,7 +2174,8 @@
    4,
    11,
    15,
-   17
+   17,
+   28
   ]
  },
  {
@@ -2116,6 +2212,15 @@
   "meaning": "The dawn prayer / dawn time",
   "episodes": [
    27
+  ]
+ },
+ {
+  "translit": "Faris",
+  "arabic": "فارس",
+  "category": "place",
+  "meaning": "Persia or the Sasanian Persian Empire.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -2288,6 +2393,15 @@
   ]
  },
  {
+  "translit": "Hadhakalamsun",
+  "arabic": "هَذَا كَلَامٌ حَسَنٌ",
+  "category": "phrase",
+  "meaning": "'This is good speech'—phrase used by Suwayd ibn al-Samit upon hearing wisdom/Qur'an.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "Hadramawt",
   "arabic": "حضرموت",
   "category": "place",
@@ -2318,7 +2432,8 @@
    10,
    12,
    13,
-   19
+   19,
+   28
   ]
  },
  {
@@ -2501,7 +2616,8 @@
    23,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -2510,7 +2626,8 @@
   "category": "term",
   "meaning": "The Islamic lunar calendar system.",
   "episodes": [
-   5
+   5,
+   28
   ]
  },
  {
@@ -2560,7 +2677,8 @@
   "meaning": "The cave in which the Prophet ﷺ received the first revelation.",
   "episodes": [
    14,
-   15
+   15,
+   28
   ]
  },
  {
@@ -2857,6 +2975,15 @@
   ]
  },
  {
+  "translit": "Iqtarabati as-sa'ah wan-shaqqa al-qamar",
+  "arabic": "اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ",
+  "category": "phrase",
+  "meaning": "'The Hour has come near, and the moon has split' (Qur'an 54:1).",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "Isa",
   "arabic": "عِيسَى",
   "category": "person",
@@ -2868,7 +2995,8 @@
    15,
    20,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -2901,7 +3029,8 @@
    16,
    17,
    18,
-   21
+   21,
+   28
   ]
  },
  {
@@ -2915,7 +3044,8 @@
    8,
    9,
    12,
-   13
+   13,
+   28
   ]
  },
  {
@@ -3207,6 +3337,15 @@
   ]
  },
  {
+  "translit": "Khazraj",
+  "arabic": "خَزْرَج",
+  "category": "tribe",
+  "meaning": "One of the two main Arab tribes of Yathrib (Madinah).",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "khilafah",
   "arabic": "خلافة",
   "category": "term",
@@ -3263,7 +3402,8 @@
    2,
    3,
    6,
-   9
+   9,
+   28
   ]
  },
  {
@@ -3294,7 +3434,8 @@
    23,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -3401,6 +3542,15 @@
   "meaning": "The Night of Power/Decree; the night the Quran was first revealed during Ramadan.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Luqman",
+  "arabic": "لُقْمَان",
+  "category": "person",
+  "meaning": "A wise sage praised in the Qur'an for his proverbs to his son.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -3520,7 +3670,8 @@
    23,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -3670,6 +3821,15 @@
   ]
  },
  {
+  "translit": "Mina",
+  "arabic": "منى",
+  "category": "place",
+  "meaning": "A valley near Makkah where pilgrims stay during Hajj.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "miswak",
   "arabic": "مسواك",
   "category": "term",
@@ -3777,7 +3937,8 @@
   "category": "person",
   "meaning": "An early Companion known for leaving luxury for Islam; later appointed the first ambassador of Islam to Madinah.",
   "episodes": [
-   22
+   22,
+   28
   ]
  },
  {
@@ -3792,7 +3953,8 @@
    15,
    19,
    20,
-   27
+   27,
+   28
   ]
  },
  {
@@ -4053,7 +4215,8 @@
    23,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -4192,6 +4355,15 @@
   ]
  },
  {
+  "translit": "radiyallahu anhu",
+  "arabic": "رضي الله عنه",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "rahbaniyyah",
   "arabic": "رَهْبَانِيَّة",
   "category": "term",
@@ -4277,7 +4449,8 @@
    22,
    23,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -4413,7 +4586,17 @@
    12,
    16,
    21,
-   22
+   22,
+   28
+  ]
+ },
+ {
+  "translit": "Sahabi",
+  "arabic": "صحابي",
+  "category": "term",
+  "meaning": "An individual Companion of Prophet Muhammad ﷺ.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -4553,7 +4736,8 @@
    21,
    24,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -4705,7 +4889,8 @@
    15,
    17,
    18,
-   22
+   22,
+   28
   ]
  },
  {
@@ -4747,6 +4932,15 @@
    22,
    26,
    27
+  ]
+ },
+ {
+  "translit": "Subhanahu wa-Ta'ala",
+  "arabic": "سُبْحَانَهُ وَتَعَالَى",
+  "category": "phrase",
+  "meaning": "Glorified and Exalted is He (Allah).",
+  "episodes": [
+   28
   ]
  },
  {
@@ -4820,7 +5014,8 @@
   "episodes": [
    16,
    20,
-   23
+   23,
+   28
   ]
  },
  {
@@ -5004,6 +5199,15 @@
   ]
  },
  {
+  "translit": "Suwayd ibn al-Samit",
+  "arabic": "سُوَيْد بن الصَّامِت",
+  "category": "person",
+  "meaning": "A noble and respected chieftain-poet of Yathrib who possessed wisdom writings.",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "Sūrat al-ʿAlaq",
   "arabic": "سُورَة الْعَلَق",
   "category": "term",
@@ -5028,6 +5232,15 @@
   "meaning": "'May you perish / woe to you', an expression of condemnation.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Tabi'in",
+  "arabic": "التابعين",
+  "category": "term",
+  "meaning": "The Successors; Muslims who met the Sahabah but not the Prophet ﷺ during his life as believers.",
+  "episodes": [
+   28
   ]
  },
  {
@@ -5174,7 +5387,8 @@
    16,
    17,
    20,
-   21
+   21,
+   28
   ]
  },
  {
@@ -5597,6 +5811,15 @@
   ]
  },
  {
+  "translit": "Wa-in yaraw ayatan",
+  "arabic": "وَإِن يَرَوْا آيَةً",
+  "category": "phrase",
+  "meaning": "'And if they see a sign...' (Qur'an 54:2).",
+  "episodes": [
+   28
+  ]
+ },
+ {
   "translit": "Wa-ja'alani mubarakan aynama kuntu",
   "arabic": "وَجَعَلَنِي مُبَارَكًا أَيْنَ مَا كُنْتُ",
   "category": "phrase",
@@ -5666,6 +5889,15 @@
   "meaning": "May the peace, blessings, and mercy of Allah be upon our Prophet Muhammad, his family, and all his companions.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "wa-yaqulu sihrun mustamirr",
+  "arabic": "وَيَقُولُوا سِحْرٌ مُّسْتَمِرٌّ",
+  "category": "phrase",
+  "meaning": "'And say, \"This is continuous magic\"' (Qur'an 54:2).",
+  "episodes": [
+   28
   ]
  },
  {
@@ -5755,7 +5987,8 @@
    19,
    22,
    26,
-   27
+   27,
+   28
   ]
  },
  {
@@ -5898,7 +6131,8 @@
   "episodes": [
    2,
    8,
-   9
+   9,
+   28
   ]
  },
  {
@@ -5938,6 +6172,15 @@
    9,
    11,
    12
+  ]
+ },
+ {
+  "translit": "Yu'ridu",
+  "arabic": "يُعْرِضُوا",
+  "category": "phrase",
+  "meaning": "'They turn away' (Qur'an 54:2).",
+  "episodes": [
+   28
   ]
  },
  {
@@ -6043,7 +6286,8 @@
   "category": "term",
   "meaning": "Unlawful sexual intercourse; adultery or fornication.",
   "episodes": [
-   17
+   17,
+   28
   ]
  },
  {
