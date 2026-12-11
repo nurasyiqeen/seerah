@@ -483,11 +483,17 @@
  {
   "n": 29,
   "id": "PjxaSHisK-c",
-  "title": "The Ansar Pledge Loyalty / Quraish Plans Assassination",
-  "duration": 1743,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Second Pledge of al-Aqabah and the Plot at Dar al-Nadwah",
+  "duration": 1742,
+  "overview": "This episode details the Second Pledge of al-Aqabah, where seventy-five Muslims from Yathrib pledged to defend Prophet Muhammad ﷺ, paving the way for the migration (Hijrah) to Madinah. Following Mus'ab ibn Umair's report that Islam had entered every home in Yathrib, Muslims began migrating, highlighted by the bold, public departure of Umar ibn al-Khattab. Alarm among the Quraysh led to a secret council at Dar al-Nadwah, where Iblis disguised as an old man from Najd helped Abu Jahl devise a plot to assassinate the Prophet ﷺ.",
+  "chapters": [
+   "Delegation from Yathrib and the Gathering at al-Aqabah",
+   "Pledge of Defense and Interruption by Shaytan",
+   "Permission for Hijrah and Umar's Open Departure",
+   "The Council of Quraysh and the Assassination Plot at Dar al-Nadwah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 30,
