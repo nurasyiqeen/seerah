@@ -498,11 +498,18 @@
  {
   "n": 30,
   "id": "L82V65R12OY",
-  "title": "Hijrah - The Journey Begins",
-  "duration": 1951,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Hijrah: The Plot of Quraysh and the Cave of Thawr",
+  "duration": 1950,
+  "overview": "This episode details the events surrounding the nocturnal migration of Prophet Muhammad ﷺ and Abu Bakr from Makkah to Madinah. It covers the failed assassination plot by the youth of Quraysh, Ali's bravery in sleeping in the Prophet's bed, their strategic retreat south to Ghar Thawr, and the miraculous divine protection they experienced inside the cave.",
+  "chapters": [
+   "The Assassination Plot of Quraysh",
+   "Ali's Bravery and the Prophet's Departure",
+   "The Journey Begins and Heading South to Ghar Thawr",
+   "The Search Parties and the Miracle of the Cave",
+   "Supportive Family and Departure from the Cave"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 31,

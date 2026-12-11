@@ -1777,5 +1777,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Who served as the ambassador of [[Muhammad|محمد]] in [[Yathrib|يثرب]] before the Second Pledge of [[al-Aqabah|العقبة]]?",
+   "a": "[[Mus'ab ibn Umair|مصعب بن عمير]] served as the Prophet's ambassador, spreading Islam throughout the city.",
+   "chapter": 0
+  },
+  {
+   "q": "What specific commitment did [[Muhammad|محمد]] ask the [[Ansar|أنصار]] to make during the Second Pledge at [[al-Aqabah|العقبة]]?",
+   "a": "He asked them to pledge that they would defend him as they defended their own wives and children.",
+   "chapter": 1
+  },
+  {
+   "q": "Who was the first person to draw a sword in defense of Islam when a mysterious voice exposed the meeting at [[al-Aqabah|العقبة]]?",
+   "a": "[[Sa'd ibn Ubadah|سعد بن عبادة]] drew his sword before being instructed by the Prophet ﷺ to disperse.",
+   "chapter": 1
+  },
+  {
+   "q": "What message did [[Mus'ab ibn Umair|مصعب بن عمير]] send to [[Muhammad|محمد]] prompting the permission for [[Hijrah|هجرة]]?",
+   "a": "He sent the message [[aqbil ilayna|أَقْبِلْ إِلَيْنَا]] (come to us), indicating that Islam had entered every house in [[al-Madinah|المدينة]].",
+   "chapter": 2
+  },
+  {
+   "q": "How did [[Umar ibn al-Khattab|عُمَر بن الخَطَّاب]] depart for [[Hijrah|هجرة]] compared to other Muslims?",
+   "a": "While others migrated secretly, he openly announced his departure after performing [[tawaf al-wada'|طَوَاف الْوَدَاع]] and challenged the [[Quraysh|قريش]].",
+   "chapter": 2
+  },
+  {
+   "q": "Where did the leaders of [[Quraysh|قريش]] convene to plot against [[Muhammad|محمد]] and prevent his migration?",
+   "a": "They gathered at [[Dar al-Nadwah|دَار الندوة]], excluding the protective clans of the Prophet ﷺ.",
+   "chapter": 3
+  },
+  {
+   "q": "What was [[Abu Jahl|أَبُو جَهْل]]'s ultimate assassination plan accepted at [[Dar al-Nadwah|دَار الندوة]]?",
+   "a": "To select one young man from every clan to strike the Prophet ﷺ simultaneously, distributing the blood guilt across all tribes.",
+   "chapter": 3
+  }
+ ]
 }

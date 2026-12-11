@@ -1643,5 +1643,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (94% of lines)"
+ "timing_source": "youtube-captions (94% of lines)",
+ "review": [
+  {
+   "q": "Why did the leaders of [[Quraysh|قريش]] devise a plan to have one young man from every clan strike the Prophet ﷺ simultaneously?",
+   "a": "They wanted to divide the blame among all clans to prevent Banu Hashim from seeking blood revenge against a single tribe.",
+   "chapter": 0
+  },
+  {
+   "q": "What title did the people of Makkah give the Prophet ﷺ despite being his staunch enemies, and why?",
+   "a": "They called him [[al-Sadiq al-Amin|الصادق الأمين]] because he was widely known for his absolute truthfulness and trustworthiness.",
+   "chapter": 1
+  },
+  {
+   "q": "Who courageously agreed to sleep in the Prophet's bed covered in his green mantle to deceive the assassins?",
+   "a": "[[Ali ibn Abi Talib|علي بن أبي طالب]] willingly accepted this mortal danger to protect the Messenger of Allah.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did the Prophet ﷺ and [[Abu Bakr|أبو بكر]] head south toward Jabal [[Thawr|ثور]] instead of traveling north directly toward [[Madinah|المدينة]]?",
+   "a": "They traveled in the opposite direction to outsmart and confuse the trackers searching for them.",
+   "chapter": 2
+  },
+  {
+   "q": "What reward did [[Quraysh|قريش]] offer for the capture of the Prophet ﷺ dead or alive?",
+   "a": "They offered a massive reward of one hundred camels.",
+   "chapter": 3
+  },
+  {
+   "q": "How did the family of [[Abu Bakr|أبو بكر]] support the Prophet ﷺ and [[Abu Bakr|أبو بكر]] during their three-day stay in Ghar [[Thawr|ثور]]?",
+   "a": "[[Asma|أسماء]] brought them food at night, [[Abdullah ibn Abi Bakr|عبد الله بن أبي بكر]] gathered intelligence during the day, and [[Amir ibn Fuhayrah|عامر بن فهيرة]] covered their tracks with sheep.",
+   "chapter": 4
+  }
+ ]
 }
