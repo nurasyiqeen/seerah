@@ -546,11 +546,19 @@
  {
   "n": 33,
   "id": "Xxvx3Uoi4eE",
-  "title": "The Amazing Story of Salman Al-Farisi",
-  "duration": 2392,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Quest of Salman al-Farisi",
+  "duration": 2391,
+  "overview": "This episode chronicles the remarkable thirty-year journey of Salman al-Farisi (radiyallahu anhu) in his unwavering search for the true religion. From escaping fire-worship and family wealth in Persia to serving successive Christian monastics across the Levant, Salman endured betrayal, slavery, and severe trials. Upon reaching Madinah, he verified the three prophetic signs foretold to him, embraced Islam at the feet of the Prophet ﷺ, and was subsequently ransomed from bondage with prophetic and communal support.",
+  "chapters": [
+   "Salman's Early Life in Persia and the Fire Temple",
+   "Escape to al-Sham and the Corrupt Bishop",
+   "In Search of the True Monotheists",
+   "The Signs of the Prophecy and Enslavement",
+   "Verifying the Prophetic Signs and Embracing Islam",
+   "The Mukatabah and Emancipation of Salman"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 34,
