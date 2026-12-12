@@ -530,11 +530,18 @@
  {
   "n": 32,
   "id": "hudY9nCnTNQ",
-  "title": "The Messenger Reaches Madinah",
-  "duration": 1871,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Arrival in al-Madinah, Masjid Quba, and the Sacrifice of Suhayb ar-Rumi",
+  "duration": 1870,
+  "overview": "This episode details the arrival of Prophet Muhammad ﷺ and Abu Bakr in al-Madinah on Monday, the 12th of Rabi' al-Awwal, marking a monumental turning point in Islamic history. It covers the joyful reception by the Ansar, the construction of Masjid Quba, the stubborn rejection of the truth by Jewish leader Huyayy ibn Akhtab despite recognizing the Prophet's signs, and the inspiring sacrifice of Suhayb ar-Rumi, who surrendered all his worldly wealth to complete his Hijrah.",
+  "chapters": [
+   "Arrival in al-Madinah and the Joy of the Ansar",
+   "Establishment and Virtues of Masjid Quba",
+   "The Rejection by Jewish Leaders and Safiyyah's Faith",
+   "The Hijrah and Ultimate Sacrifice of Suhayb ar-Rumi",
+   "Concluding Remarks and Announcements"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 33,
