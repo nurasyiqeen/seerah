@@ -281,6 +281,24 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Salam",
+  "arabic": "عَبْد اللَّهِ بن سَلَام",
+  "category": "person",
+  "meaning": "A prominent Jewish rabbi and scholar in Madinah who recognized the Prophet ﷺ's signs and embraced Islam.",
+  "episodes": [
+   34
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Ubayy ibn Salul",
+  "arabic": "عَبْد اللَّهِ بن أُبَيّ بن سَلُول",
+  "category": "person",
+  "meaning": "The chief of the Khazraj who lost his expected kingship of Yathrib upon the Prophet's arrival and became the chief of the hypocrites.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Abdullah ibn Umar",
   "arabic": "عَبْد الله بن عُمَر",
   "category": "person",
@@ -393,6 +411,15 @@
   "episodes": [
    16,
    17
+  ]
+ },
+ {
+  "translit": "Abu Ayyub al-Ansari",
+  "arabic": "أَبُو أَيُّوب الأَنْصَارِيّ",
+  "category": "person",
+  "meaning": "Khalid ibn Zayd al-Ansari, the esteemed companion from Banu al-Najjar who hosted the Prophet ﷺ in his home upon his arrival in Madinah.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -719,7 +746,8 @@
   "meaning": "The Hereafter; life after death.",
   "episodes": [
    15,
-   23
+   23,
+   34
   ]
  },
  {
@@ -1039,7 +1067,8 @@
    28,
    29,
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -1070,7 +1099,8 @@
   "meaning": "The Sacred Mosque in Jerusalem / al-Quds",
   "episodes": [
    27,
-   28
+   28,
+   34
   ]
  },
  {
@@ -1080,7 +1110,17 @@
   "meaning": "The Sacred Mosque in Makkah surrounding the Ka'bah",
   "episodes": [
    27,
-   28
+   28,
+   34
+  ]
+ },
+ {
+  "translit": "al-Masjid al-Nabawi",
+  "arabic": "المَسْجِد النَّبَوِيّ",
+  "category": "place",
+  "meaning": "The Prophet's Mosque established in central Madinah.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -1419,7 +1459,8 @@
    23,
    26,
    29,
-   33
+   33,
+   34
   ]
  },
  {
@@ -1665,7 +1706,8 @@
   "category": "term",
   "meaning": "'The Helpers'; Muslim inhabitants of Madinah who welcomed the Muhajirun.",
   "episodes": [
-   29
+   29,
+   34
   ]
  },
  {
@@ -1877,7 +1919,8 @@
    28,
    29,
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -2070,6 +2113,15 @@
   ]
  },
  {
+  "translit": "Bani Salim ibn Awf",
+  "arabic": "بَنِي سَالِم بن عَوْف",
+  "category": "tribe",
+  "meaning": "A clan of the Khazraj in whose territory the Prophet ﷺ prayed the first Salat al-Jumu'ah in Madinah.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Bani Shaybah",
   "arabic": "بني شيبة",
   "category": "tribe",
@@ -2085,6 +2137,15 @@
   "meaning": "A major sub-tribe of Quraysh involved in the dispute over placing the Black Stone.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Banu al-Najjar",
+  "arabic": "بَنُو النَّجَّار",
+  "category": "tribe",
+  "meaning": "A clan of the Khazraj related maternally to the Prophet's great-grandfather Hashim; the camel settled in their district.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -2388,7 +2449,8 @@
   "category": "term",
   "meaning": "Religion, faith, way of life",
   "episodes": [
-   32
+   32,
+   34
   ]
  },
  {
@@ -3064,7 +3126,8 @@
    29,
    30,
    31,
-   32
+   32,
+   34
   ]
  },
  {
@@ -3325,7 +3388,8 @@
    21,
    22,
    27,
-   32
+   32,
+   34
   ]
  },
  {
@@ -3445,7 +3509,17 @@
    30,
    31,
    32,
-   33
+   33,
+   34
+  ]
+ },
+ {
+  "translit": "Inzil 'inda man da'ak",
+  "arabic": "انْزِلْ عِنْدَ مَنْ دَعَاكَ",
+  "category": "phrase",
+  "meaning": "'Dismount and stay with whoever invited you'—the disrespectful remark uttered by Abdullah ibn Ubayy.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -3712,6 +3786,15 @@
   ]
  },
  {
+  "translit": "Jumu'ah",
+  "arabic": "جُمُعَة",
+  "category": "term",
+  "meaning": "Friday, or the congregational midday Friday prayer and assembly.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Jurhum",
   "arabic": "جرهم",
   "category": "tribe",
@@ -3905,7 +3988,8 @@
    28,
    29,
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -3933,6 +4017,15 @@
   "meaning": "Character, ethics, or moral disposition.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "khutbah",
+  "arabic": "خُطْبَة",
+  "category": "term",
+  "meaning": "The religious sermon delivered prior to the Friday prayer or on special occasions.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -4283,7 +4376,8 @@
    30,
    31,
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -4413,7 +4507,8 @@
   "meaning": "The first mosque built in Islamic history, located in Quba",
   "episodes": [
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -4545,6 +4640,15 @@
   ]
  },
  {
+  "translit": "Muhajirin",
+  "arabic": "مُهَاجِرِين",
+  "category": "term",
+  "meaning": "The Emigrants who left Makkah for the sake of Allah to settle in Madinah.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Muhammad",
   "arabic": "مُحَمَّد",
   "category": "person",
@@ -4592,6 +4696,15 @@
   "meaning": "A hypocrite; someone outwardly displaying piety while inwardly corrupt.",
   "episodes": [
    33
+  ]
+ },
+ {
+  "translit": "munafiqin",
+  "arabic": "مُنَافِقِين",
+  "category": "term",
+  "meaning": "Hypocrites; those who feigned faith outward while harboring disbelief inward.",
+  "episodes": [
+   34
   ]
  },
  {
@@ -4778,6 +4891,15 @@
   ]
  },
  {
+  "translit": "nifaq",
+  "arabic": "نِفَاق",
+  "category": "term",
+  "meaning": "Hypocrisy in faith.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Nisibin",
   "arabic": "نصيبين",
   "category": "place",
@@ -4903,7 +5025,8 @@
   "meaning": "A village on the southern outskirts of al-Madinah where the Prophet ﷺ first stayed during Hijrah",
   "episodes": [
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -4991,7 +5114,8 @@
   "meaning": "The third month of the Islamic lunar calendar.",
   "episodes": [
    31,
-   32
+   32,
+   34
   ]
  },
  {
@@ -5077,7 +5201,8 @@
    22,
    26,
    29,
-   31
+   31,
+   34
   ]
  },
  {
@@ -5249,7 +5374,8 @@
    30,
    31,
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -5324,7 +5450,8 @@
   "category": "person",
   "meaning": "Prominent leader of the Khazraj tribe in Madinah.",
   "episodes": [
-   29
+   29,
+   34
   ]
  },
  {
@@ -5505,6 +5632,15 @@
   ]
  },
  {
+  "translit": "Salat al-Jumu'ah",
+  "arabic": "صَلَاة الجُمُعَة",
+  "category": "term",
+  "meaning": "The Friday congregational prayer.",
+  "episodes": [
+   34
+  ]
+ },
+ {
   "translit": "Salih",
   "arabic": "صالح",
   "category": "person",
@@ -5521,7 +5657,8 @@
   "meaning": "Salman the Persian, a prominent companion of the Prophet ﷺ",
   "episodes": [
    32,
-   33
+   33,
+   34
   ]
  },
  {
@@ -5596,7 +5733,8 @@
    27,
    28,
    30,
-   31
+   31,
+   34
   ]
  },
  {
@@ -5840,7 +5978,8 @@
    26,
    27,
    30,
-   33
+   33,
+   34
   ]
  },
  {
@@ -5895,7 +6034,8 @@
   "episodes": [
    16,
    19,
-   33
+   33,
+   34
   ]
  },
  {
@@ -6303,7 +6443,8 @@
    18,
    19,
    22,
-   24
+   24,
+   34
   ]
  },
  {
