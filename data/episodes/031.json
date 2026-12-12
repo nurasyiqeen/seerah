@@ -1753,5 +1753,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Why did the Prophet ﷺ and [[Abu Bakr al-Siddiq|أبو بكر الصديق]] hire [[Abdullah ibn Urayqit|عبد الله بن أريقط]] for their journey?",
+   "a": "They hired him because he was an expert navigator who could guide them along an unconventional southern route to evade capture. This demonstrated the practical wisdom of combining trust in Allah with professional expertise.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Suraqah ibn Malik|سراقة بن مالك]] of the [[Jush'um|جعشم]] tribe pursue the Prophet ﷺ alone?",
+   "a": "He sought to claim the 100-camel bounty offered by [[Quraysh|قريش]] for the Prophet ﷺ dead or alive, so he deceived his companions to claim the reward by himself.",
+   "chapter": 1
+  },
+  {
+   "q": "What miraculous event stopped [[Suraqah ibn Malik|سراقة بن مالك]] when he attempted to attack the caravan?",
+   "a": "Despite his expert riding skills, Suraqah's horse stumbled and sank into the desert sand three consecutive times whenever he approached.",
+   "chapter": 1
+  },
+  {
+   "q": "What prophecy did the Prophet ﷺ make to [[Suraqah ibn Malik|سراقة بن مالك]], and when was it fulfilled?",
+   "a": "He prophesied that Suraqah would one day wear the golden arm bracelets of [[Kisra|كسرى]], the Emperor of Persia. This came true decades later when Persia was conquered under Caliph [[Umar ibn al-Khattab|عمر بن الخطاب]].",
+   "chapter": 2
+  },
+  {
+   "q": "What miracle occurred at the desert tent of [[Umm Ma'bad|أم معبد]]?",
+   "a": "The Prophet ﷺ invoked [[Bismillah|بسم الله]] and milked a weak, barren she-goat, producing an abundant supply of milk that satisfied all companions and filled her household vessels.",
+   "chapter": 3
+  },
+  {
+   "q": "What leadership lesson was demonstrated by the Prophet ﷺ when milk was produced at the tent of [[Umm Ma'bad|أم معبد]]?",
+   "a": "He demonstrated selflessness and care for others by serving his companions and the host first before drinking last himself.",
+   "chapter": 3
+  },
+  {
+   "q": "On what date did the Prophet ﷺ arrive in Madinah, and who helped keep the community prepared for his arrival?",
+   "a": "He arrived on Monday, the 12th of [[Rabi' al-Awwal|ربيع الأول]]. The envoy [[Mus'ab ibn Umayr|مصعب بن عمير]] had kept the believers informed and eager as they held daily morning vigils.",
+   "chapter": 4
+  }
+ ]
 }

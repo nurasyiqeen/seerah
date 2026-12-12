@@ -1538,5 +1538,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (93% of lines)"
+ "timing_source": "youtube-captions (93% of lines)",
+ "review": [
+  {
+   "q": "Where did the Prophet ﷺ lead the first [[Salat al-Jumu'ah|صَلَاة الجُمُعَة]] in Madinah after departing [[Quba|قُبَاء]]?",
+   "a": "He led the prayer in the valley belonging to the clan of [[Bani Salim ibn Awf|بَنِي سَالِم بن عَوْف]].",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the Prophet ﷺ insist on purchasing the land for [[al-Masjid al-Nabawi|المَسْجِد النَّبَوِيّ]] rather than accepting it as a gift?",
+   "a": "The land belonged to two orphans, and the Prophet ﷺ personally bought it to uphold financial justice and protect the rights of vulnerable individuals.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did [[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]] harbor intense resentment toward the Prophet ﷺ?",
+   "a": "Before Islam arrived, the people of Madinah were preparing to crown him as their king, an anticipated status and leadership he lost to the Prophet ﷺ.",
+   "chapter": 2
+  },
+  {
+   "q": "Why did [[Abu Ayyub al-Ansari|أَبُو أَيُّوب الأَنْصَارِيّ]] and his wife use their clothes to absorb a spilled jug of water?",
+   "a": "They were terrified that a single drop of water might leak through the floorboards onto the Prophet ﷺ resting below.",
+   "chapter": 3
+  },
+  {
+   "q": "What practical leadership lesson is illustrated by the Prophet's ﷺ initial choice to stay on the ground floor of [[Abu Ayyub al-Ansari|أَبُو أَيُّوب الأَنْصَارِيّ]]'s house?",
+   "a": "A leader should actively minimize inconvenience to hosts and choose arrangements that make it easiest to serve and receive guests.",
+   "chapter": 3
+  },
+  {
+   "q": "What was the divine wisdom behind the Prophet ﷺ breaking the poetic meter when chanting during the construction of [[al-Masjid al-Nabawi|المَسْجِد النَّبَوِيّ]]?",
+   "a": "It demonstrated Allah's intentional safeguarding of His Messenger from poetry, preventing critics from alleging that the Qur'an was composed of human verse.",
+   "chapter": 4
+  },
+  {
+   "q": "How does the reward for performing a prayer in [[al-Masjid al-Nabawi|المَسْجِد النَّبَوِيّ]] compare to a prayer in standard mosques?",
+   "a": "A single prayer offered in [[al-Masjid al-Nabawi|المَسْجِد النَّبَوِيّ]] is superior by 1,000 times compared to prayers in standard mosques.",
+   "chapter": 5
+  }
+ ]
 }

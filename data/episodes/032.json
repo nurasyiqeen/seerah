@@ -1564,5 +1564,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (96% of lines)"
+ "timing_source": "youtube-captions (96% of lines)",
+ "review": [
+  {
+   "q": "On what date did the Prophet ﷺ arrive in [[al-Madinah|المدينة]], and how was he distinguished by the crowd?",
+   "a": "He arrived on Monday, the 12th of [[Rabi' al-Awwal|ربيع الأول]]. The crowd distinguished him when [[Abu Bakr|أبو بكر]] stepped forward to shade him.",
+   "chapter": 0
+  },
+  {
+   "q": "Where did the Prophet ﷺ stay upon reaching [[Quba|قُبَاء]], and what virtue is associated with [[Masjid Quba|مسجد قباء]]?",
+   "a": "He stayed at the home of [[Kulthum ibn Hidm|كلثوم بن هدم]] of [[Bani Amr ibn Awf|بني عمرو بن عوف]]. Praying two [[rak'at|ركعات]] in [[Masjid Quba|مسجد قباء]] carries the spiritual reward of an [[Umrah|عمرة]].",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson does the speaker draw from the immediate building of [[Masjid Quba|مسجد قباء]]?",
+   "a": "It highlights the importance of establishing places of worship as the foundational center for the Muslim community when settling in a new location.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did [[Huyayy ibn Akhtab|حيي بن أخطب]] resolve to remain an enemy of the Prophet ﷺ after verifying his description in the [[Tawrah|التوراة]]?",
+   "a": "He rejected him out of extreme jealousy because the Prophet ﷺ descended from [[Bani Ismail|بني إسماعيل]] rather than [[Bani Isra'il|بني إسرائيل]].",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson does the speaker draw from the rejection of the Prophet ﷺ by [[Huyayy ibn Akhtab|حيي بن أخطب]]?",
+   "a": "The speaker emphasizes that arrogance and envy can completely blind individuals from accepting the clear truth.",
+   "chapter": 2
+  },
+  {
+   "q": "What sacrifice did [[Suhaib ar-Rumi|صهيب الرومي]] make to undertake [[Hijrah|هجرة]]?",
+   "a": "He surrendered his entire life savings and wealth in [[Makkah|مكة]] to the [[Quraysh|قريش]] in exchange for his freedom to emigrate.",
+   "chapter": 3
+  },
+  {
+   "q": "How did the Prophet ﷺ greet [[Suhaib ar-Rumi|صهيب الرومي]] in [[Quba|قُبَاء]], and what lesson does his story teach?",
+   "a": "The Prophet ﷺ greeted him by saying, '[[Rabiha al-bay'u|ربح البيع]] ya [[Abu Yahya|أبو يحيى]]!' His story teaches that prioritizing faith over worldly wealth and showing divine sincerity earns eternal honor.",
+   "chapter": 3
+  }
+ ]
 }

@@ -2137,5 +2137,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (99% of lines)"
+ "timing_source": "youtube-captions (99% of lines)",
+ "review": [
+  {
+   "q": "What religious duty did [[Salman al-Farisi|سلمان الفارسي]] hold in his youth, and why did his father place him in chains?",
+   "a": "Salman was the keeper of the sacred flame for the [[Majus|مجوس]] in [[Jayy|جي]] to ensure it never extinguished. His father chained him at home after Salman became captivated by Christian worship and declared it superior to fire worship.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the townspeople in [[as-Sham|الشام]] refuse to bury the first bishop [[Salman al-Farisi|سلمان الفارسي]] served?",
+   "a": "Salman exposed that the bishop had hoarded seven chests of gold and silver instead of distributing charity to the poor. Enraged by his hypocrisy, the people refused to bury him and instead crucified and stoned his corpse.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson is drawn from the journey of [[Salman al-Farisi|سلمان الفارسي]] across [[Mosul|الموصل]], [[Nisibin|نصيبين]], and [[Ammuriyah|عمورية]]?",
+   "a": "A sincere pursuit of divine truth requires abandoning worldly comforts and status, and Allah will guide those who earnestly seek guidance regardless of trials.",
+   "chapter": 2
+  },
+  {
+   "q": "What three signs of the coming prophet did the dying scholar in [[Ammuriyah|عمورية]] give to [[Salman al-Farisi|سلمان الفارسي]]?",
+   "a": "He told Salman that the prophet would accept gifts and eat of them, refuse to consume [[sadaqah|صدقة]] (charity), and bear the seal of prophethood between his shoulders.",
+   "chapter": 3
+  },
+  {
+   "q": "How was [[Salman al-Farisi|سلمان الفارسي]] betrayed and brought to [[al-Madinah|الْمَدِينَة]]?",
+   "a": "Arab traders from [[Kalb|كلب]] betrayed Salman at [[Wadi al-Qura|وَادِي الْقُرَى]] and sold him into slavery. He was then purchased by a Jewish man from [[Bani Quraydhah|بَنِي قُرَيْظَة]] who brought him to the city.",
+   "chapter": 3
+  },
+  {
+   "q": "How did [[Salman al-Farisi|سلمان الفارسي]] verify the seal of prophethood during a [[janazah|جَنَازَة]]?",
+   "a": "While Salman walked behind the Prophet ﷺ trying to glimpse his back, the Prophet ﷺ recognized his intention and lowered his [[rida|رِدَاء]] to reveal the physical seal between his shoulder blades.",
+   "chapter": 4
+  },
+  {
+   "q": "What two miracles occurred to fulfill the freedom agreement (mukatabah) of [[Salman al-Farisi|سلمان الفارسي]]?",
+   "a": "Every one of the 300 date palm saplings planted by the hands of the Prophet ﷺ survived, and a small piece of gold the size of a bird's egg miraculously paid off the full 40 [[uqiyyah|أُوقِيَّة]]s required.",
+   "chapter": 5
+  }
+ ]
 }
