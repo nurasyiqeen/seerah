@@ -84,6 +84,15 @@
   ]
  },
  {
+  "translit": "Aameen",
+  "arabic": "آمين",
+  "category": "phrase",
+  "meaning": "Amen; may Allah accept our prayer.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "ababil",
   "arabic": "أَبَابِيل",
   "category": "other",
@@ -243,6 +252,15 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Urayqit",
+  "arabic": "عبد الله بن أريقط",
+  "category": "person",
+  "meaning": "An expert desert navigator and non-Muslim hired by the Prophet ﷺ and Abu Bakr to guide them safely to Madinah.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Abdullah ibn Zubayr",
   "arabic": "عَبْد الله بن الزُّبَيْر",
   "category": "person",
@@ -363,7 +381,8 @@
   "category": "person",
   "meaning": "Closest companion of Prophet Muhammad ﷺ and first adult male convert to Islam.",
   "episodes": [
-   15
+   15,
+   31
   ]
  },
  {
@@ -417,6 +436,15 @@
    18,
    20,
    28
+  ]
+ },
+ {
+  "translit": "Abu Ma'bad",
+  "arabic": "أبو معبد",
+  "category": "person",
+  "meaning": "The husband of Umm Ma'bad who returned home to discover the miraculous milk left by the Prophet ﷺ.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -895,7 +923,8 @@
    19,
    22,
    23,
-   29
+   29,
+   31
   ]
  },
  {
@@ -950,7 +979,8 @@
   "category": "place",
   "meaning": "The Radiant City; honorific full title of Madinah.",
   "episodes": [
-   28
+   28,
+   31
   ]
  },
  {
@@ -1018,6 +1048,15 @@
   "meaning": "The first Persian governor of Yemen.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "al-Mustafa",
+  "arabic": "المصطفى",
+  "category": "term",
+  "meaning": "The Chosen One, an honorific title of Prophet Muhammad ﷺ.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -1689,7 +1728,8 @@
   "category": "place",
   "meaning": "A city south-east of Makkah",
   "episodes": [
-   27
+   27,
+   31
   ]
  },
  {
@@ -2007,7 +2047,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -2045,7 +2086,8 @@
   "category": "phrase",
   "meaning": "'In the name of Allah', spoken before eating or starting an action.",
   "episodes": [
-   11
+   11,
+   31
   ]
  },
  {
@@ -2189,6 +2231,15 @@
   ]
  },
  {
+  "translit": "dhikr",
+  "arabic": "ذكر",
+  "category": "term",
+  "meaning": "Remembrance and mention of Allah.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Dhu al-Hijjah",
   "arabic": "ذو الحجة",
   "category": "term",
@@ -2236,6 +2287,15 @@
   "meaning": "The only minister who opposed the assassination of King Hassan and saved himself through a letter of poetry.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Dhuhr",
+  "arabic": "ظهر",
+  "category": "term",
+  "meaning": "The mid-day obligatory prayer.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -2354,7 +2414,8 @@
   "category": "term",
   "meaning": "The dawn prayer / dawn time",
   "episodes": [
-   27
+   27,
+   31
   ]
  },
  {
@@ -2534,6 +2595,15 @@
    21,
    24,
    26
+  ]
+ },
+ {
+  "translit": "habib",
+  "arabic": "حبيب",
+  "category": "term",
+  "meaning": "Beloved person.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -2739,6 +2809,15 @@
   ]
  },
  {
+  "translit": "Hawwin 'alayka ya Aba Bakr, innallaha ma'ana",
+  "arabic": "هَوِّنْ عَلَيْكَ يَا أَبَا بَكْرٍ إِنَّ اللَّهَ مَعَنَا",
+  "category": "phrase",
+  "meaning": "Take it easy O Abu Bakr, indeed Allah is with us.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Hijaz",
   "arabic": "حجاز",
   "category": "place",
@@ -2774,7 +2853,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -3140,7 +3220,8 @@
    23,
    27,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -3298,7 +3379,8 @@
    18,
    21,
    22,
-   27
+   27,
+   31
   ]
  },
  {
@@ -3369,6 +3451,15 @@
   ]
  },
  {
+  "translit": "Jush'um",
+  "arabic": "جعشم",
+  "category": "tribe",
+  "meaning": "A branch of the Arab tribes living on the route between Makkah and Madinah.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Ka'bah",
   "arabic": "كعبة",
   "category": "place",
@@ -3429,6 +3520,15 @@
   "meaning": "Perfection, complete spiritual refinement.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Kayfa anta ya Suraqah wa-fi yadayka siwaray Kisra?",
+  "arabic": "كَيْفَ أَنْتَ يَا سُرَاقَةُ وَفِي يَدَيْكَ سِوَارَا كِسْرَى؟",
+  "category": "phrase",
+  "meaning": "How will it be for you, O Suraqah, when you are wearing the bracelets of Kisra on your hands?",
+  "episodes": [
+   31
   ]
  },
  {
@@ -3583,7 +3683,8 @@
    3,
    6,
    9,
-   28
+   28,
+   31
   ]
  },
  {
@@ -3617,7 +3718,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -3865,7 +3967,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -4114,7 +4217,8 @@
    23,
    24,
    27,
-   29
+   29,
+   31
   ]
  },
  {
@@ -4161,7 +4265,8 @@
   "meaning": "An early Companion known for leaving luxury for Islam; later appointed the first ambassador of Islam to Madinah.",
   "episodes": [
    22,
-   28
+   28,
+   31
   ]
  },
  {
@@ -4236,6 +4341,15 @@
   "meaning": "Unitarians; those who believe in the oneness of God (tawhid).",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Na'am, yawmu birrin wa-wafa'",
+  "arabic": "نَعَمْ، يَوْمُ بِرٍّ وَوَفَاءٍ",
+  "category": "phrase",
+  "meaning": "Yes, today is a day of righteousness and fulfilling promises.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -4450,7 +4564,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -4484,6 +4599,15 @@
   "episodes": [
    9,
    12
+  ]
+ },
+ {
+  "translit": "Rabi' al-Awwal",
+  "arabic": "ربيع الأول",
+  "category": "term",
+  "meaning": "The third month of the Islamic lunar calendar.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -4559,7 +4683,8 @@
    16,
    22,
    26,
-   29
+   29,
+   31
   ]
  },
  {
@@ -4667,6 +4792,15 @@
   ]
  },
  {
+  "translit": "rajulun mubarak",
+  "arabic": "رجل مبارك",
+  "category": "phrase",
+  "meaning": "A blessed man.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Ramadan",
   "arabic": "رَمَضَان",
   "category": "event",
@@ -4699,7 +4833,8 @@
    27,
    28,
    29,
-   30
+   30,
+   31
   ]
  },
  {
@@ -5014,7 +5149,8 @@
    26,
    27,
    28,
-   30
+   30,
+   31
   ]
  },
  {
@@ -5208,6 +5344,15 @@
   ]
  },
  {
+  "translit": "Sifi-hi li",
+  "arabic": "صفيه لي",
+  "category": "phrase",
+  "meaning": "Describe him to me.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Sirah",
   "arabic": "سِيرَة",
   "category": "term",
@@ -5261,7 +5406,8 @@
    21,
    23,
    26,
-   27
+   27,
+   31
   ]
  },
  {
@@ -5448,6 +5594,15 @@
   "meaning": "Chapter 12 of the Qur'an ('Joseph')",
   "episodes": [
    27
+  ]
+ },
+ {
+  "translit": "Suraqah ibn Malik",
+  "arabic": "سراقة بن مالك",
+  "category": "person",
+  "meaning": "A skilled horseman from Banu Mudlij/Jush'um who pursued the Prophet ﷺ for the bounty.",
+  "episodes": [
+   31
   ]
  },
  {
@@ -5732,7 +5887,8 @@
   "category": "place",
   "meaning": "mountain and cave south of Makkah where the Prophet hid during the migration",
   "episodes": [
-   30
+   30,
+   31
   ]
  },
  {
@@ -5806,7 +5962,8 @@
    21,
    22,
    23,
-   29
+   29,
+   31
   ]
  },
  {
@@ -5848,6 +6005,15 @@
   ]
  },
  {
+  "translit": "Umm Ma'bad",
+  "arabic": "أم معبد",
+  "category": "person",
+  "meaning": "A bedouin woman whose tent the Prophet ﷺ visited during Hijrah and who provided a iconic description of him.",
+  "episodes": [
+   31
+  ]
+ },
+ {
   "translit": "Umm Salamah",
   "arabic": "أُمّ سَلَمَة",
   "category": "person",
@@ -5873,7 +6039,8 @@
    23,
    24,
    27,
-   29
+   29,
+   31
   ]
  },
  {
@@ -6308,7 +6475,8 @@
    16,
    22,
    23,
-   26
+   26,
+   31
   ]
  },
  {
@@ -6345,7 +6513,8 @@
    26,
    27,
    28,
-   29
+   29,
+   31
   ]
  },
  {
@@ -6374,7 +6543,8 @@
   "meaning": "Vocative prefix meaning 'O'.",
   "episodes": [
    12,
-   13
+   13,
+   31
   ]
  },
  {
