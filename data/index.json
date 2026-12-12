@@ -514,11 +514,18 @@
  {
   "n": 31,
   "id": "8YO6nmR8c5g",
-  "title": "On the Way to Madinah",
+  "title": "The Hijrah Journey: Suraqah, Umm Ma'bad, and the Arrival in Madinah",
   "duration": 1803,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details the continuation of the Prophet Muhammad ﷺ and Abu Bakr al-Siddiq's migration (Hijrah) from Makkah to Madinah following their departure from the Cave of Thawr. Guided by the non-Muslim navigation expert Abdullah ibn Urayqit along an unconventional route, they experienced divine protection against Suraqah ibn Malik and performed a miracle at the tent of Umm Ma'bad. The journey concluded with the Prophet's long-awaited arrival in Madinah on the 12th of Rabi' al-Awwal, marking the dawn of a new era for Islam.",
+  "chapters": [
+   "Leaving the Cave of Thawr with Abdullah ibn Urayqit",
+   "The Pursuit by Suraqah ibn Malik",
+   "The Promise of Kisra's Bracelets and Its Fulfillment",
+   "The Miracle and Physical Description at Umm Ma'bad's Tent",
+   "Arrival in Al-Madinah al-Munawwarah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 32,
