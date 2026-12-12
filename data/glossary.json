@@ -9,6 +9,15 @@
   ]
  },
  {
+  "translit": "A'inu akhakum",
+  "arabic": "أَعِينُوا أَخَاكُمْ",
+  "category": "phrase",
+  "meaning": "'Help your brother', the Prophet's instruction to the companions to assist Salman.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "A'ishah",
   "arabic": "عائشة",
   "category": "person",
@@ -99,7 +108,8 @@
   "meaning": "Amen; may Allah accept our prayer.",
   "episodes": [
    31,
-   32
+   32,
+   33
   ]
  },
  {
@@ -209,6 +219,15 @@
    15,
    22,
    26
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Abbas",
+  "arabic": "عبد الله بن عباس",
+  "category": "person",
+  "meaning": "The cousin of the Prophet ﷺ and foremost early Qur'anic exegete to whom Salman narrated his life story.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -953,6 +972,15 @@
   ]
  },
  {
+  "translit": "al-Imam Ahmad ibn Hanbal",
+  "arabic": "الإمام أحمد بن حنبل",
+  "category": "person",
+  "meaning": "Major 9th-century hadith scholar, jurist, and founder of the Hanbali school of jurisprudence (d. 241 AH).",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Al-Islam",
   "arabic": "الإسلام",
   "category": "term",
@@ -1010,7 +1038,8 @@
    23,
    28,
    29,
-   32
+   32,
+   33
   ]
  },
  {
@@ -1389,7 +1418,8 @@
    16,
    23,
    26,
-   29
+   29,
+   33
   ]
  },
  {
@@ -1559,6 +1589,15 @@
   ]
  },
  {
+  "translit": "Ammuriyah",
+  "arabic": "عمورية",
+  "category": "place",
+  "meaning": "Amorium; ancient Byzantine city in central Anatolia (modern Turkey) where Salman served his last Christian teacher.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Amr",
   "arabic": "عمرو",
   "category": "person",
@@ -1664,7 +1703,8 @@
   "episodes": [
    24,
    28,
-   29
+   29,
+   33
   ]
  },
  {
@@ -1730,7 +1770,8 @@
   "episodes": [
    21,
    22,
-   28
+   28,
+   33
   ]
  },
  {
@@ -1835,7 +1876,8 @@
   "episodes": [
    28,
    29,
-   32
+   32,
+   33
   ]
  },
  {
@@ -2019,6 +2061,15 @@
   ]
  },
  {
+  "translit": "Bani Quraydhah",
+  "arabic": "بَنِي قُرَيْظَة",
+  "category": "tribe",
+  "meaning": "One of the major Jewish tribes settled in the southern part of Madinah.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Bani Shaybah",
   "arabic": "بني شيبة",
   "category": "tribe",
@@ -2092,6 +2143,24 @@
   "meaning": "Patriarchs, generals, or high religious authorities of Abyssinia.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Battle of Badr",
+  "arabic": "غَزْوَة بَدْر",
+  "category": "event",
+  "meaning": "The decisive first major military engagement between Muslims and Quraysh in 2 AH.",
+  "episodes": [
+   33
+  ]
+ },
+ {
+  "translit": "Battle of Uhud",
+  "arabic": "غَزْوَة أُحُد",
+  "category": "event",
+  "meaning": "The major battle fought near Mount Uhud in 3 AH.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -2299,7 +2368,8 @@
    27,
    28,
    29,
-   32
+   32,
+   33
   ]
  },
  {
@@ -2728,6 +2798,15 @@
   ]
  },
  {
+  "translit": "hadith",
+  "arabic": "حديث",
+  "category": "term",
+  "meaning": "A recorded statement, action, or approval of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Hadramawt",
   "arabic": "حضرموت",
   "category": "place",
@@ -2836,6 +2915,15 @@
   ]
  },
  {
+  "translit": "haqq",
+  "arabic": "حق",
+  "category": "term",
+  "meaning": "Truth, reality, or divine right.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Haram",
   "arabic": "حرم",
   "category": "place",
@@ -2863,6 +2951,15 @@
   "meaning": "The Sacrilegious War fought between Hawazin and Quraysh during sacred months.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "harrah",
+  "arabic": "حرة",
+  "category": "place",
+  "meaning": "A black volcanic basalt tract characteristic of the geography flanking Madinah.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -3153,7 +3250,8 @@
    15,
    19,
    22,
-   27
+   27,
+   33
   ]
  },
  {
@@ -3346,7 +3444,8 @@
    29,
    30,
    31,
-   32
+   32,
+   33
   ]
  },
  {
@@ -3365,6 +3464,24 @@
   "meaning": "'The Hour has come near, and the moon has split' (Qur'an 54:1).",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "Iran",
+  "arabic": "إيران",
+  "category": "place",
+  "meaning": "Persia; homeland of Salman al-Farisi.",
+  "episodes": [
+   33
+  ]
+ },
+ {
+  "translit": "Iraq",
+  "arabic": "العراق",
+  "category": "place",
+  "meaning": "Historic Mesopotamian region through which Salman traveled.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -3401,6 +3518,15 @@
    1,
    8,
    19
+  ]
+ },
+ {
+  "translit": "Isfahan",
+  "arabic": "إصبهان",
+  "category": "place",
+  "meaning": "A major historic city in central Iran, Salman's home region.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -3497,6 +3623,15 @@
   ]
  },
  {
+  "translit": "janazah",
+  "arabic": "جَنَازَة",
+  "category": "term",
+  "meaning": "A funeral prayer and procession in Islam.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Jannah",
   "arabic": "جَنَّة",
   "category": "place",
@@ -3507,7 +3642,17 @@
    21,
    22,
    27,
-   31
+   31,
+   33
+  ]
+ },
+ {
+  "translit": "Jayy",
+  "arabic": "جي",
+  "category": "place",
+  "meaning": "The specific native village of Salman al-Farisi in the vicinity of Isfahan.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -3641,6 +3786,15 @@
   ]
  },
  {
+  "translit": "Kalb",
+  "arabic": "كلب",
+  "category": "tribe",
+  "meaning": "Banu Kalb; an influential North Arabian nomadic tribe whose traders enslaved Salman.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "kamal",
   "arabic": "كمال",
   "category": "term",
@@ -3750,7 +3904,8 @@
   "episodes": [
    28,
    29,
-   32
+   32,
+   33
   ]
  },
  {
@@ -4093,7 +4248,8 @@
   "category": "term",
   "meaning": "Zoroastrians / fire-worshippers of ancient Persia.",
   "episodes": [
-   9
+   9,
+   33
   ]
  },
  {
@@ -4126,7 +4282,8 @@
    29,
    30,
    31,
-   32
+   32,
+   33
   ]
  },
  {
@@ -4255,7 +4412,8 @@
   "category": "place",
   "meaning": "The first mosque built in Islamic history, located in Quba",
   "episodes": [
-   32
+   32,
+   33
   ]
  },
  {
@@ -4320,6 +4478,15 @@
   "meaning": "The scale of deeds on the Day of Judgment.",
   "episodes": [
    16
+  ]
+ },
+ {
+  "translit": "Mosul",
+  "arabic": "الموصل",
+  "category": "place",
+  "meaning": "Historic city in northern Iraq where Salman studied under a Christian monotheist.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -4419,6 +4586,15 @@
   ]
  },
  {
+  "translit": "munafiq",
+  "arabic": "منافق",
+  "category": "term",
+  "meaning": "A hypocrite; someone outwardly displaying piety while inwardly corrupt.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Muqallib al-Qulub",
   "arabic": "مُقَلِّب القُلُوب",
   "category": "term",
@@ -4482,6 +4658,15 @@
   "meaning": "A follower of Islam",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Musnad",
+  "arabic": "مسند",
+  "category": "other",
+  "meaning": "A hadith compendium organized by the narrating companion, especially referring here to Musnad Ahmad.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -4590,6 +4775,15 @@
    2,
    3,
    4
+  ]
+ },
+ {
+  "translit": "Nisibin",
+  "arabic": "نصيبين",
+  "category": "place",
+  "meaning": "Ancient city on the modern border between Turkey and Syria (Nusaybin) visited by Salman.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -4708,7 +4902,8 @@
   "category": "place",
   "meaning": "A village on the southern outskirts of al-Madinah where the Prophet ﷺ first stayed during Hijrah",
   "episodes": [
-   32
+   32,
+   33
   ]
  },
  {
@@ -4929,7 +5124,17 @@
   "category": "phrase",
   "meaning": "May Allah be pleased with him.",
   "episodes": [
-   28
+   28,
+   33
+  ]
+ },
+ {
+  "translit": "radiyallahu anhuma",
+  "arabic": "رضي الله عنهما",
+  "category": "phrase",
+  "meaning": "'May Allah be pleased with them both'.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -4948,7 +5153,8 @@
   "meaning": "'May Allah have mercy upon him'.",
   "episodes": [
    13,
-   30
+   30,
+   33
   ]
  },
  {
@@ -5042,7 +5248,17 @@
    29,
    30,
    31,
-   32
+   32,
+   33
+  ]
+ },
+ {
+  "translit": "rida",
+  "arabic": "رِدَاء",
+  "category": "term",
+  "meaning": "An upper mantle or cloak draped over the shoulders.",
+  "episodes": [
+   33
   ]
  },
  {
@@ -5137,7 +5353,8 @@
   "meaning": "Voluntary charity",
   "episodes": [
    7,
-   15
+   15,
+   33
   ]
  },
  {
@@ -5206,7 +5423,8 @@
    16,
    21,
    22,
-   28
+   28,
+   33
   ]
  },
  {
@@ -5302,7 +5520,8 @@
   "category": "person",
   "meaning": "Salman the Persian, a prominent companion of the Prophet ﷺ",
   "episodes": [
-   32
+   32,
+   33
   ]
  },
  {
@@ -5396,7 +5615,8 @@
   "meaning": "The declaration of faith in Islam.",
   "episodes": [
    22,
-   24
+   24,
+   33
   ]
  },
  {
@@ -5594,7 +5814,8 @@
   "category": "term",
   "meaning": "The prophetic biography and life history of the Prophet Muhammad ﷺ.",
   "episodes": [
-   22
+   22,
+   33
   ]
  },
  {
@@ -5618,7 +5839,8 @@
    22,
    26,
    27,
-   30
+   30,
+   33
   ]
  },
  {
@@ -5643,7 +5865,8 @@
    23,
    26,
    27,
-   31
+   31,
+   33
   ]
  },
  {
@@ -5671,7 +5894,8 @@
   "meaning": "An early Muslim companion of Roman heritage.",
   "episodes": [
    16,
-   19
+   19,
+   33
   ]
  },
  {
@@ -6358,6 +6582,15 @@
   ]
  },
  {
+  "translit": "uqiyyah",
+  "arabic": "أُوقِيَّة",
+  "category": "term",
+  "meaning": "A classical unit of weight for precious metals, equivalent to approximately 30 grams of gold.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Urwah ibn Mas'ud",
   "arabic": "عروة بن مسعود",
   "category": "person",
@@ -6663,6 +6896,15 @@
   ]
  },
  {
+  "translit": "Wadi al-Qura",
+  "arabic": "وَادِي الْقُرَى",
+  "category": "place",
+  "meaning": "'The Valley of the Villages', a fertile valley north of Madinah populated by Jewish settlements.",
+  "episodes": [
+   33
+  ]
+ },
+ {
   "translit": "Wahriz",
   "arabic": "وهرز",
   "category": "person",
@@ -6735,7 +6977,8 @@
    23,
    26,
    31,
-   32
+   32,
+   33
   ]
  },
  {
@@ -6773,7 +7016,8 @@
    27,
    28,
    29,
-   31
+   31,
+   33
   ]
  },
  {
