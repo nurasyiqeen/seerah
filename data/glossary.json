@@ -286,7 +286,8 @@
   "category": "person",
   "meaning": "A prominent Jewish rabbi and scholar in Madinah who recognized the Prophet ﷺ's signs and embraced Islam.",
   "episodes": [
-   34
+   34,
+   35
   ]
  },
  {
@@ -332,7 +333,8 @@
   "category": "person",
   "meaning": "Early companion, wealthy merchant, and one of the ten promised Paradise.",
   "episodes": [
-   15
+   15,
+   35
   ]
  },
  {
@@ -419,7 +421,8 @@
   "category": "person",
   "meaning": "Khalid ibn Zayd al-Ansari, the esteemed companion from Banu al-Najjar who hosted the Prophet ﷺ in his home upon his arrival in Madinah.",
   "episodes": [
-   34
+   34,
+   35
   ]
  },
  {
@@ -1000,6 +1003,15 @@
   ]
  },
  {
+  "translit": "al-Husayn ibn Salam",
+  "arabic": "الحسين بن سلام",
+  "category": "person",
+  "meaning": "The original name of Abdullah ibn Salam before he converted to Islam.",
+  "episodes": [
+   35
+  ]
+ },
+ {
   "translit": "al-Imam Ahmad ibn Hanbal",
   "arabic": "الإمام أحمد بن حنبل",
   "category": "person",
@@ -1018,7 +1030,8 @@
    22,
    23,
    29,
-   31
+   31,
+   35
   ]
  },
  {
@@ -1068,7 +1081,8 @@
    29,
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -1090,6 +1104,15 @@
    2,
    8,
    9
+  ]
+ },
+ {
+  "translit": "al-Maghdubi alayhim",
+  "arabic": "المغضوب عليهم",
+  "category": "term",
+  "meaning": "Those who have earned Allah's anger (by knowing the truth but rejecting it).",
+  "episodes": [
+   35
   ]
  },
  {
@@ -1120,7 +1143,17 @@
   "category": "place",
   "meaning": "The Prophet's Mosque established in central Madinah.",
   "episodes": [
-   34
+   34,
+   35
+  ]
+ },
+ {
+  "translit": "al-Mu'akhah",
+  "arabic": "المؤاخاة",
+  "category": "event",
+  "meaning": "The formal establishment of brotherhood between the Muhajirin and the Ansar.",
+  "episodes": [
+   35
   ]
  },
  {
@@ -1460,7 +1493,8 @@
    26,
    29,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -1483,7 +1517,8 @@
    20,
    26,
    29,
-   30
+   30,
+   35
   ]
  },
  {
@@ -1492,7 +1527,8 @@
   "category": "phrase",
   "meaning": "'Allah is the Greatest'.",
   "episodes": [
-   22
+   22,
+   35
   ]
  },
  {
@@ -1707,7 +1743,8 @@
   "meaning": "'The Helpers'; Muslim inhabitants of Madinah who welcomed the Muhajirun.",
   "episodes": [
    29,
-   34
+   34,
+   35
   ]
  },
  {
@@ -1851,7 +1888,8 @@
   "episodes": [
    19,
    22,
-   23
+   23,
+   35
   ]
  },
  {
@@ -1920,7 +1958,8 @@
    29,
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -2079,7 +2118,8 @@
    11,
    12,
    28,
-   32
+   32,
+   35
   ]
  },
  {
@@ -2268,7 +2308,8 @@
    29,
    30,
    31,
-   32
+   32,
+   35
   ]
  },
  {
@@ -2430,7 +2471,8 @@
    28,
    29,
    32,
-   33
+   33,
+   35
   ]
  },
  {
@@ -2973,7 +3015,8 @@
    20,
    22,
    23,
-   29
+   29,
+   35
   ]
  },
  {
@@ -3127,7 +3170,8 @@
    30,
    31,
    32,
-   34
+   34,
+   35
   ]
  },
  {
@@ -3149,7 +3193,8 @@
    10,
    13,
    18,
-   23
+   23,
+   35
   ]
  },
  {
@@ -3675,6 +3720,15 @@
   ]
  },
  {
+  "translit": "jahil",
+  "arabic": "جاهل",
+  "category": "term",
+  "meaning": "Ignorant person.",
+  "episodes": [
+   35
+  ]
+ },
+ {
   "translit": "Jahiliyyah",
   "arabic": "جاهلية",
   "category": "term",
@@ -3717,7 +3771,8 @@
    22,
    27,
    31,
-   33
+   33,
+   35
   ]
  },
  {
@@ -3727,6 +3782,15 @@
   "meaning": "The specific native village of Salman al-Farisi in the vicinity of Isfahan.",
   "episodes": [
    33
+  ]
+ },
+ {
+  "translit": "Jazakallahu khayr",
+  "arabic": "جزاك الله خيرا",
+  "category": "phrase",
+  "meaning": "May Allah reward you with goodness.",
+  "episodes": [
+   35
   ]
  },
  {
@@ -3989,7 +4053,8 @@
    29,
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -4377,7 +4442,8 @@
    31,
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -4488,7 +4554,8 @@
   "episodes": [
    2,
    27,
-   32
+   32,
+   35
   ]
  },
  {
@@ -4508,7 +4575,8 @@
   "episodes": [
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -4645,7 +4713,8 @@
   "category": "term",
   "meaning": "The Emigrants who left Makkah for the sake of Allah to settle in Madinah.",
   "episodes": [
-   34
+   34,
+   35
   ]
  },
  {
@@ -4749,7 +4818,8 @@
    19,
    20,
    27,
-   28
+   28,
+   35
   ]
  },
  {
@@ -4959,7 +5029,8 @@
   "category": "term",
   "meaning": "Divine light",
   "episodes": [
-   27
+   27,
+   35
   ]
  },
  {
@@ -5026,7 +5097,8 @@
   "episodes": [
    32,
    33,
-   34
+   34,
+   35
   ]
  },
  {
@@ -5436,6 +5508,15 @@
   ]
  },
  {
+  "translit": "Sa'd ibn al-Rabi'",
+  "arabic": "سعد بن الربيع",
+  "category": "person",
+  "meaning": "A wealthy leader of the Ansar who was paired with Abdur-Rahman ibn Awf.",
+  "episodes": [
+   35
+  ]
+ },
+ {
   "translit": "Sa'd ibn Malik",
   "arabic": "سعد بن مالك",
   "category": "person",
@@ -5551,7 +5632,8 @@
    21,
    22,
    28,
-   33
+   33,
+   35
   ]
  },
  {
@@ -5610,7 +5692,8 @@
   "category": "term",
   "meaning": "Greeting of peace.",
   "episodes": [
-   19
+   19,
+   35
   ]
  },
  {
@@ -5754,7 +5837,8 @@
   "episodes": [
    22,
    24,
-   33
+   33,
+   35
   ]
  },
  {
@@ -6005,7 +6089,8 @@
    26,
    27,
    31,
-   33
+   33,
+   35
   ]
  },
  {
@@ -6103,7 +6188,8 @@
   "category": "other",
   "meaning": "The 46th chapter of the Quran mentioning the jinn listening to the Prophet ﷺ.",
   "episodes": [
-   26
+   26,
+   35
   ]
  },
  {
@@ -6521,6 +6607,15 @@
    3,
    4,
    5
+  ]
+ },
+ {
+  "translit": "Torah",
+  "arabic": "التوراة",
+  "category": "term",
+  "meaning": "The holy book revealed to Prophet Musa (Moses).",
+  "episodes": [
+   35
   ]
  },
  {
@@ -7119,7 +7214,8 @@
    26,
    31,
    32,
-   33
+   33,
+   35
   ]
  },
  {
@@ -7452,6 +7548,15 @@
   ]
  },
  {
+  "translit": "Zayd ibn Harithah",
+  "arabic": "زيد بن حارثة",
+  "category": "person",
+  "meaning": "The adopted son and beloved companion of the Prophet ﷺ.",
+  "episodes": [
+   35
+  ]
+ },
+ {
   "translit": "Zayd ibn Muhammad",
   "arabic": "زيد بن محمد",
   "category": "person",
@@ -7514,6 +7619,15 @@
   "meaning": "The mountain cave where the Prophet ﷺ received the first revelation",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "‘iddah",
+  "arabic": "عدة",
+  "category": "term",
+  "meaning": "The waiting period a woman observes after divorce or the death of her husband.",
+  "episodes": [
+   35
   ]
  }
 ]
