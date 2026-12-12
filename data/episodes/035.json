@@ -1444,5 +1444,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (96% of lines)"
+ "timing_source": "youtube-captions (96% of lines)",
+ "review": [
+  {
+   "q": "Who was [[al-Husayn ibn Salam|الحسين بن سلام]], and why was he uniquely prepared to recognize the Prophet ﷺ?",
+   "a": "He was the top scholar of the Jews in [[al-Madinah|الْمَدِينَة]] who had meticulously studied the [[Torah|التوراة]] and recognized the Prophet ﷺ without arrogance.",
+   "chapter": 1
+  },
+  {
+   "q": "What were the three key actions emphasized in the Prophet ﷺ's first public speech heard by [[al-Husayn ibn Salam|الحسين بن سلام]]?",
+   "a": "Spreading peace ([[salam|سلام]]), feeding the poor ([[ta'am]]), and praying at night ([[salah]]).",
+   "chapter": 2
+  },
+  {
+   "q": "How did the Jewish leadership in [[al-Madinah|الْمَدِينَة]] react when [[Abdullah ibn Salam|عَبْد اللَّهِ بن سَلَام]] declared his Islam?",
+   "a": "They immediately shifted from praising him as their greatest scholar to slandering him as the most evil and ignorant.",
+   "chapter": 3
+  },
+  {
+   "q": "What rare honor was given to [[Abdullah ibn Salam|عَبْد اللَّهِ بن سَلَام]] by the Prophet ﷺ during his lifetime?",
+   "a": "He was given glad tidings and a guarantee of [[Jannah|جنة]] while he was still alive.",
+   "chapter": 4
+  },
+  {
+   "q": "What was the purpose of [[al-Mu'akhah|المؤاخاة]] established by the Prophet ﷺ in [[al-Madinah|الْمَدِينَة]]?",
+   "a": "It formally bonded the [[Muhajirin|مهاجرين]] and [[Ansar|أنصار]] to ensure socio-economic survival and unity.",
+   "chapter": 5
+  },
+  {
+   "q": "How did [[Abdur-Rahman ibn Awf|عَبْد الرَّحْمَن بن عَوْف]] respond to the generous offer of his brother [[Sa'd ibn al-Rabi'|سعد بن الربيع]]?",
+   "a": "He declined the material wealth and asked to be shown the way to the market to earn his own living.",
+   "chapter": 6
+  },
+  {
+   "q": "What lesson does the speaker draw regarding modern Islamic unity from the success of [[al-Mu'akhah|المؤاخاة]]?",
+   "a": "Muslims should break down cultural and national silos by actively diversifying their friendships in the [[masjid|مسجد]].",
+   "chapter": 7
+  }
+ ]
 }
