@@ -25,7 +25,8 @@
   "episodes": [
    13,
    24,
-   30
+   30,
+   36
   ]
  },
  {
@@ -668,6 +669,15 @@
   ]
  },
  {
+  "translit": "adhan",
+  "arabic": "أذان",
+  "category": "term",
+  "meaning": "The Islamic call to prayer.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Ahabash",
   "arabic": "أحباش",
   "category": "tribe",
@@ -693,6 +703,15 @@
   "meaning": "The One; attribute of Allah denoting absolute oneness",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "ahadith",
+  "arabic": "أحاديث",
+  "category": "term",
+  "meaning": "Plural of hadith; the recorded sayings, actions, and approvals of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   36
   ]
  },
  {
@@ -969,7 +988,8 @@
   "category": "person",
   "meaning": "An Umayyad general who besieged Makkah and restored the Ka'bah structure back to the Qurayshi dimensions.",
   "episodes": [
-   13
+   13,
+   36
   ]
  },
  {
@@ -1044,7 +1064,8 @@
    25,
    26,
    27,
-   32
+   32,
+   36
   ]
  },
  {
@@ -1082,7 +1103,8 @@
    32,
    33,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -1123,7 +1145,8 @@
   "episodes": [
    27,
    28,
-   34
+   34,
+   36
   ]
  },
  {
@@ -1134,7 +1157,8 @@
   "episodes": [
    27,
    28,
-   34
+   34,
+   36
   ]
  },
  {
@@ -1144,7 +1168,8 @@
   "meaning": "The Prophet's Mosque established in central Madinah.",
   "episodes": [
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -1153,7 +1178,8 @@
   "category": "event",
   "meaning": "The formal establishment of brotherhood between the Muhajirin and the Ansar.",
   "episodes": [
-   35
+   35,
+   36
   ]
  },
  {
@@ -1440,7 +1466,8 @@
   "meaning": "Early convert, cousin of the Prophet ﷺ, and one of the ten promised Paradise.",
   "episodes": [
    15,
-   22
+   22,
+   36
   ]
  },
  {
@@ -1744,7 +1771,8 @@
   "episodes": [
    29,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -1811,7 +1839,8 @@
   "category": "person",
   "meaning": "An early Ansar leader who led prayers in Madinah prior to the Prophet's arrival",
   "episodes": [
-   32
+   32,
+   36
   ]
  },
  {
@@ -1902,12 +1931,39 @@
   ]
  },
  {
+  "translit": "asl",
+  "arabic": "أصل",
+  "category": "term",
+  "meaning": "Original state or foundation; referring here to the original number of rak'at in prayer.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Asma'",
   "arabic": "أسماء",
   "category": "person",
   "meaning": "daughter of Abu Bakr",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "Asma' bint Abi Bakr",
+  "arabic": "أسماء بنت أبي بكر",
+  "category": "person",
+  "meaning": "The daughter of Abu Bakr and mother of Abdullah ibn al-Zubayr, known for her role in the Hijrah.",
+  "episodes": [
+   36
+  ]
+ },
+ {
+  "translit": "Asr",
+  "arabic": "عصر",
+  "category": "term",
+  "meaning": "The afternoon prayer.",
+  "episodes": [
+   36
   ]
  },
  {
@@ -1959,7 +2015,8 @@
    32,
    33,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -2320,7 +2377,8 @@
   "episodes": [
    16,
    19,
-   20
+   20,
+   36
   ]
  },
  {
@@ -2571,7 +2629,8 @@
   "meaning": "The mid-day obligatory prayer.",
   "episodes": [
    31,
-   32
+   32,
+   36
   ]
  },
  {
@@ -2701,7 +2760,8 @@
   "episodes": [
    27,
    31,
-   32
+   32,
+   36
   ]
  },
  {
@@ -3171,7 +3231,8 @@
    31,
    32,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -3387,6 +3448,15 @@
   "meaning": "Scholarly disagreement or variation in opinions.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "ilm",
+  "arabic": "علم",
+  "category": "term",
+  "meaning": "Knowledge, specifically religious and legal knowledge in Islam.",
+  "episodes": [
+   36
   ]
  },
  {
@@ -3649,6 +3719,15 @@
   ]
  },
  {
+  "translit": "Isha",
+  "arabic": "عشاء",
+  "category": "term",
+  "meaning": "The night prayer.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Islam",
   "arabic": "إسلام",
   "category": "term",
@@ -3660,7 +3739,8 @@
    18,
    21,
    28,
-   32
+   32,
+   36
   ]
  },
  {
@@ -3739,6 +3819,15 @@
    12,
    13,
    23
+  ]
+ },
+ {
+  "translit": "jama'ah",
+  "arabic": "جماعة",
+  "category": "term",
+  "meaning": "Congregational prayer or the community of believers.",
+  "episodes": [
+   36
   ]
  },
  {
@@ -3920,7 +4009,8 @@
   "category": "term",
   "meaning": "A disbeliever (plural: kuffar)",
   "episodes": [
-   18
+   18,
+   36
   ]
  },
  {
@@ -4054,7 +4144,8 @@
    32,
    33,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -4359,7 +4450,8 @@
   "category": "term",
   "meaning": "The sunset prayer, fourth of the five daily obligatory prayers",
   "episodes": [
-   32
+   32,
+   36
   ]
  },
  {
@@ -4443,7 +4535,8 @@
    32,
    33,
    34,
-   35
+   35,
+   36
   ]
  },
  {
@@ -4718,6 +4811,15 @@
   ]
  },
  {
+  "translit": "Muhajirun",
+  "arabic": "مهاجرون",
+  "category": "tribe",
+  "meaning": "The 'Emigrants'; the early Muslims who migrated from Makkah to Madinah.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Muhammad",
   "arabic": "مُحَمَّد",
   "category": "person",
@@ -4764,7 +4866,8 @@
   "category": "term",
   "meaning": "A hypocrite; someone outwardly displaying piety while inwardly corrupt.",
   "episodes": [
-   33
+   33,
+   36
   ]
  },
  {
@@ -4970,6 +5073,15 @@
   ]
  },
  {
+  "translit": "nikah",
+  "arabic": "نكاح",
+  "category": "term",
+  "meaning": "The Islamic marriage contract.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Nisibin",
   "arabic": "نصيبين",
   "category": "place",
@@ -5143,7 +5255,8 @@
    29,
    30,
    31,
-   32
+   32,
+   36
   ]
  },
  {
@@ -5407,7 +5520,8 @@
   "category": "term",
   "meaning": "Plural of rak'ah, units of prayer in Islamic ritual worship",
   "episodes": [
-   32
+   32,
+   36
   ]
  },
  {
@@ -5683,7 +5797,8 @@
    15,
    23,
    27,
-   32
+   32,
+   36
   ]
  },
  {
@@ -5720,7 +5835,8 @@
   "category": "term",
   "meaning": "The Friday congregational prayer.",
   "episodes": [
-   34
+   34,
+   36
   ]
  },
  {
@@ -5817,7 +5933,8 @@
    28,
    30,
    31,
-   34
+   34,
+   36
   ]
  },
  {
@@ -6418,6 +6535,15 @@
   ]
  },
  {
+  "translit": "tahnik",
+  "arabic": "تحنيك",
+  "category": "term",
+  "meaning": "A traditional practice where a softened date is rubbed onto a newborn's palate.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "takabbur",
   "arabic": "بكبر",
   "category": "term",
@@ -6700,6 +6826,15 @@
   ]
  },
  {
+  "translit": "Umm al-Mu'minin",
+  "arabic": "أم المؤمنين",
+  "category": "phrase",
+  "meaning": "Mother of the Believers; a title given to each wife of the Prophet ﷺ.",
+  "episodes": [
+   36
+  ]
+ },
+ {
   "translit": "Umm Jamil",
   "arabic": "أم جميل",
   "category": "person",
@@ -6765,7 +6900,8 @@
   "meaning": "'Mothers of the Believers', title bestowed upon the wives of Prophet Muhammad ⌨.",
   "episodes": [
    13,
-   32
+   32,
+   36
   ]
  },
  {
@@ -7157,6 +7293,15 @@
   "episodes": [
    6,
    13
+  ]
+ },
+ {
+  "translit": "wajib",
+  "arabic": "واجب",
+  "category": "term",
+  "meaning": "Obligatory according to Islamic law.",
+  "episodes": [
+   36
   ]
  },
  {
