@@ -9,6 +9,15 @@
   ]
  },
  {
+  "translit": "'Utbah ibn Rabi'ah",
+  "arabic": "عتبة بن ربيعة",
+  "category": "person",
+  "meaning": "A chieftain of Quraysh killed at Badr.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "A'inu akhakum",
   "arabic": "أَعِينُوا أَخَاكُمْ",
   "category": "phrase",
@@ -26,7 +35,8 @@
    13,
    24,
    30,
-   36
+   36,
+   37
   ]
  },
  {
@@ -442,7 +452,8 @@
    27,
    29,
    30,
-   32
+   32,
+   37
   ]
  },
  {
@@ -752,13 +763,23 @@
   ]
  },
  {
+  "translit": "Air",
+  "arabic": "عير",
+  "category": "place",
+  "meaning": "A mountain defining the southern boundary of the sacred sanctuary of al-Madinah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "ajr",
   "arabic": "أَجْر",
   "category": "term",
   "meaning": "Reward, especially spiritual reward from Allah.",
   "episodes": [
    4,
-   27
+   27,
+   37
   ]
  },
  {
@@ -1069,6 +1090,15 @@
   ]
  },
  {
+  "translit": "al-Juhfah",
+  "arabic": "الجحفة",
+  "category": "place",
+  "meaning": "A location on the outskirts of al-Madinah to which the fever was transferred by Prophetic du'a.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "al-Kawthar",
   "arabic": "الكوثر",
   "category": "term",
@@ -1104,7 +1134,8 @@
    33,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -1169,7 +1200,8 @@
   "episodes": [
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -1179,7 +1211,8 @@
   "meaning": "The formal establishment of brotherhood between the Muhajirin and the Ansar.",
   "episodes": [
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -1471,6 +1504,15 @@
   ]
  },
  {
+  "translit": "al-Zubayr ibn Bata",
+  "arabic": "الزُّبَيْر بن بَاطَا",
+  "category": "person",
+  "meaning": "A Jewish individual of al-Madinah who feigned conversion to Islam.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "al-Zukhruf",
   "arabic": "الزخرف",
   "category": "other",
@@ -1521,7 +1563,8 @@
    29,
    33,
    34,
-   35
+   35,
+   37
   ]
  },
  {
@@ -1772,7 +1815,8 @@
    29,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -1800,6 +1844,15 @@
   "meaning": "Son of Abu Talib and elder brother of Ali ibn Abi Talib.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "ar-Ruh",
+  "arabic": "الرُّوح",
+  "category": "term",
+  "meaning": "The Spirit, referring to the Archangel Jibril (Gabriel).",
+  "episodes": [
+   37
   ]
  },
  {
@@ -1879,7 +1932,8 @@
    21,
    22,
    28,
-   33
+   33,
+   37
   ]
  },
  {
@@ -1973,7 +2027,8 @@
   "meaning": "'I seek forgiveness from Allah.'",
   "episodes": [
    17,
-   18
+   18,
+   37
   ]
  },
  {
@@ -2016,7 +2071,8 @@
    33,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -2030,7 +2086,8 @@
    18,
    19,
    21,
-   23
+   23,
+   37
   ]
  },
  {
@@ -2176,7 +2233,8 @@
    12,
    28,
    32,
-   35
+   35,
+   37
   ]
  },
  {
@@ -2291,7 +2349,8 @@
    9,
    10,
    12,
-   27
+   27,
+   37
   ]
  },
  {
@@ -2309,7 +2368,8 @@
   "category": "event",
   "meaning": "The decisive first major military engagement between Muslims and Quraysh in 2 AH.",
   "episodes": [
-   33
+   33,
+   37
   ]
  },
  {
@@ -2366,7 +2426,8 @@
    30,
    31,
    32,
-   35
+   35,
+   37
   ]
  },
  {
@@ -2378,7 +2439,8 @@
    16,
    19,
    20,
-   36
+   36,
+   37
   ]
  },
  {
@@ -2419,6 +2481,15 @@
   ]
  },
  {
+  "translit": "Bismillahir-Rahmanir-Rahim",
+  "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+  "category": "phrase",
+  "meaning": "In the name of Allah, the Most Gracious, the Most Merciful.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Buhayra",
   "arabic": "بحيرى",
   "category": "person",
@@ -2444,6 +2515,15 @@
   "meaning": "A historical city in southern Syria (Sham) seen in Aminah's vision during pregnancy.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "Buthan",
+  "arabic": "بطحان",
+  "category": "place",
+  "meaning": "A valley in al-Madinah whose stream water was contaminated during the epidemic.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -2695,6 +2775,15 @@
   ]
  },
  {
+  "translit": "dua",
+  "arabic": "دعاء",
+  "category": "term",
+  "meaning": "Supplication / prayer to Allah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Dulluni 'ala Muhammad",
   "arabic": "دُلُّونِي عَلَى مُحَمَّد",
   "category": "phrase",
@@ -2713,7 +2802,8 @@
    11,
    15,
    17,
-   28
+   28,
+   37
   ]
  },
  {
@@ -3097,7 +3187,8 @@
    13,
    15,
    16,
-   27
+   27,
+   37
   ]
  },
  {
@@ -3232,7 +3323,8 @@
    32,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -3433,6 +3525,15 @@
   ]
  },
  {
+  "translit": "Idhkhar",
+  "arabic": "إِذْخِر",
+  "category": "term",
+  "meaning": "A fragrant grass native to Makkah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Idris",
   "arabic": "إِدْرِيس",
   "category": "person",
@@ -3625,7 +3726,8 @@
    31,
    32,
    33,
-   34
+   34,
+   37
   ]
  },
  {
@@ -3728,6 +3830,15 @@
   ]
  },
  {
+  "translit": "ishfini",
+  "arabic": "اشْفِنِي",
+  "category": "phrase",
+  "meaning": "Cure me (supplication for healing).",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Islam",
   "arabic": "إسلام",
   "category": "term",
@@ -3796,7 +3907,8 @@
    18,
    19,
    21,
-   27
+   27,
+   37
   ]
  },
  {
@@ -3822,12 +3934,22 @@
   ]
  },
  {
+  "translit": "Jalil",
+  "arabic": "جَلِيل",
+  "category": "term",
+  "meaning": "A type of plant/greenery indigenous to Makkah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "jama'ah",
   "arabic": "جماعة",
   "category": "term",
   "meaning": "Congregational prayer or the community of believers.",
   "episodes": [
-   36
+   36,
+   37
   ]
  },
  {
@@ -3912,7 +4034,8 @@
    20,
    21,
    26,
-   27
+   27,
+   37
   ]
  },
  {
@@ -3922,6 +4045,15 @@
   "meaning": "The port city on the Red Sea near Makkah.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "jihad",
+  "arabic": "جِهَاد",
+  "category": "term",
+  "meaning": "Striving / fighting physically in defence of Islam.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -4001,6 +4133,15 @@
   "meaning": "They almost crowded around him in dense masses (Quran 72:19).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "kaffarah",
+  "arabic": "كفارة",
+  "category": "term",
+  "meaning": "Expiation that wipes away sins.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -4145,7 +4286,8 @@
    33,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -4253,7 +4395,8 @@
    29,
    30,
    31,
-   32
+   32,
+   37
   ]
  },
  {
@@ -4266,7 +4409,8 @@
    15,
    16,
    17,
-   21
+   21,
+   37
   ]
  },
  {
@@ -4395,7 +4539,8 @@
   "category": "person",
   "meaning": "Lot, a prophet sent by Allah and nephew/contemporary of Prophet Ibrahim (AS).",
   "episodes": [
-   22
+   22,
+   37
   ]
  },
  {
@@ -4473,6 +4618,15 @@
   ]
  },
  {
+  "translit": "Majannah",
+  "arabic": "مَجَنَّة",
+  "category": "place",
+  "meaning": "A location and historic market near Makkah known for its water sources.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "majlis",
   "arabic": "مجلس",
   "category": "term",
@@ -4536,7 +4690,8 @@
    33,
    34,
    35,
-   36
+   36,
+   37
   ]
  },
  {
@@ -4669,7 +4824,8 @@
    32,
    33,
    34,
-   35
+   35,
+   37
   ]
  },
  {
@@ -4706,6 +4862,15 @@
   "meaning": "Servant of Khadijah who accompanied Muhammad ﷺ on his trade journey to Sham.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "Mikal",
+  "arabic": "مِيكَال",
+  "category": "person",
+  "meaning": "The Archangel Michael alayhis-salam.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -4764,6 +4929,15 @@
   ]
  },
  {
+  "translit": "mudd",
+  "arabic": "مد",
+  "category": "term",
+  "meaning": "A traditional volume measure equal to two cupped hands.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Mudhammam",
   "arabic": "مذمم",
   "category": "term",
@@ -4807,7 +4981,8 @@
   "meaning": "The Emigrants who left Makkah for the sake of Allah to settle in Madinah.",
   "episodes": [
    34,
-   35
+   35,
+   37
   ]
  },
  {
@@ -4876,7 +5051,8 @@
   "category": "term",
   "meaning": "Hypocrites; those who feigned faith outward while harboring disbelief inward.",
   "episodes": [
-   34
+   34,
+   37
   ]
  },
  {
@@ -4934,7 +5110,8 @@
    2,
    3,
    9,
-   19
+   19,
+   37
   ]
  },
  {
@@ -5214,6 +5391,15 @@
   ]
  },
  {
+  "translit": "Qul",
+  "arabic": "قُلْ",
+  "category": "term",
+  "meaning": "Say (Divinely revealed imperative in the Qur'an).",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Qur'an",
   "arabic": "القرآن",
   "category": "term",
@@ -5256,7 +5442,8 @@
    30,
    31,
    32,
-   36
+   36,
+   37
   ]
  },
  {
@@ -5561,7 +5748,8 @@
    31,
    32,
    33,
-   34
+   34,
+   37
   ]
  },
  {
@@ -5580,6 +5768,15 @@
   "meaning": "Journey or trade expedition.",
   "episodes": [
    19
+  ]
+ },
+ {
+  "translit": "rizq",
+  "arabic": "رزق",
+  "category": "term",
+  "meaning": "Provision and sustenance.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -5609,6 +5806,15 @@
   "meaning": "Daughter of the Prophet Muhammad ﷺ and Khadijah, and wife of Uthman ibn Affan.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "sa'",
+  "arabic": "صاع",
+  "category": "term",
+  "meaning": "A traditional unit of volume equal to four mudds.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -5747,7 +5953,8 @@
    22,
    28,
    33,
-   35
+   35,
+   37
   ]
  },
  {
@@ -5798,7 +6005,8 @@
    23,
    27,
    32,
-   36
+   36,
+   37
   ]
  },
  {
@@ -6019,6 +6227,15 @@
   ]
  },
  {
+  "translit": "Shamah",
+  "arabic": "شَامَة",
+  "category": "place",
+  "meaning": "A mountain in Makkah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Shaqq al-Sadr",
   "arabic": "شق الصدر",
   "category": "event",
@@ -6061,7 +6278,8 @@
   "category": "person",
   "meaning": "A chieftain of Quraysh killed at Badr",
   "episodes": [
-   23
+   23,
+   37
   ]
  },
  {
@@ -6104,6 +6322,15 @@
   ]
  },
  {
+  "translit": "shifa",
+  "arabic": "شَفَاء",
+  "category": "term",
+  "meaning": "Cure / healing.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "shirk",
   "arabic": "شرك",
   "category": "term",
@@ -6117,7 +6344,8 @@
    17,
    18,
    22,
-   28
+   28,
+   37
   ]
  },
  {
@@ -6207,7 +6435,8 @@
    27,
    31,
    33,
-   35
+   35,
+   37
   ]
  },
  {
@@ -6268,6 +6497,15 @@
   ]
  },
  {
+  "translit": "Sulayman",
+  "arabic": "سُلَيْمَان",
+  "category": "person",
+  "meaning": "Prophet Solomon alayhis-salam.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "Sumayyah",
   "arabic": "سمية",
   "category": "person",
@@ -6316,6 +6554,15 @@
   "meaning": "Chapter 96 of the Qur'an containing the first revelation.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Surah al-Baqarah",
+  "arabic": "سُورَة البَقَرَة",
+  "category": "term",
+  "meaning": "The second and longest chapter of the Holy Qur'an.",
+  "episodes": [
+   37
   ]
  },
  {
@@ -6526,6 +6773,15 @@
   ]
  },
  {
+  "translit": "Tafil",
+  "arabic": "طَفِيل",
+  "category": "place",
+  "meaning": "A mountain near Makkah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "tafsir",
   "arabic": "تَفْسِير",
   "category": "term",
@@ -6640,6 +6896,15 @@
   ]
  },
  {
+  "translit": "tawakkul",
+  "arabic": "توكل",
+  "category": "term",
+  "meaning": "Complete reliance upon Allah.",
+  "episodes": [
+   37
+  ]
+ },
+ {
   "translit": "tawhid",
   "arabic": "توحيد",
   "category": "term",
@@ -6669,7 +6934,8 @@
    3,
    9,
    11,
-   32
+   32,
+   37
   ]
  },
  {
@@ -6720,7 +6986,8 @@
   "meaning": "mountain and cave south of Makkah where the Prophet hid during the migration",
   "episodes": [
    30,
-   31
+   31,
+   37
   ]
  },
  {
@@ -6813,7 +7080,8 @@
   "category": "person",
   "meaning": "A chief of Quraysh who tortured Bilal ibn Rabah",
   "episodes": [
-   21
+   21,
+   37
   ]
  },
  {
@@ -7679,6 +7947,15 @@
   "meaning": "Beloved companion and adopted son of Prophet Muhammad ﷺ.",
   "episodes": [
    15
+  ]
+ },
+ {
+  "translit": "Zayd ibn al-Lusayt",
+  "arabic": "زَيْد بن اللُّصَيْط",
+  "category": "person",
+  "meaning": "A Jewish individual of al-Madinah who feigned conversion to Islam.",
+  "episodes": [
+   37
   ]
  },
  {
