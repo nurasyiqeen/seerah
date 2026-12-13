@@ -599,20 +599,35 @@
  {
   "n": 36,
   "id": "0lViNxJV76U",
-  "title": "Treaties of Madinah / Origin of the Adhan",
+  "title": "Early Developments in Madinah and the Legislation of the Adhan",
   "duration": 1444,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details the Prophet's ﷺ early political and social consolidation in Madinah, focusing on the treaties that established him as the head of state and the unique status of the first children born into the migrant community. It also explores the spiritual legislation of the period, including the divine inspiration behind the call to prayer (Adhan) and the completion of the prayer cycles (rak'at).",
+  "chapters": [
+   "Political Treaties and Stability",
+   "The Passing of As'ad ibn Zurarah",
+   "The Marriage and Status of A'ishah (ra)",
+   "The Birth of Abdullah ibn al-Zubayr",
+   "The Legislation of the Adhan",
+   "The Completion of the Salah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 37,
   "id": "FUbLUzKL4v0",
-  "title": "The Epidemic of Madinah",
-  "duration": 2138,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Epidemic Fever in Madinah and Early Internal Threats",
+  "duration": 2137,
+  "overview": "Upon arriving in al-Madinah, the Muhajirun faced a severe epidemic of fever caused by contaminated local waters, while the Prophet ﷺ remained healthy and prayed for the city's healing and blessing. The Prophet ﷺ declared al-Madinah a sacred sanctuary, forbade cursing illness, and made supplications that transferred the fever to al-Juhfah and blessed al-Madinah's provisions. Meanwhile, permission for physical fighting (Jihad) was revealed to defend against external threats from Quraysh and internal hostility from hypocrites and Jewish factions.",
+  "chapters": [
+   "The Outbreak of Epidemic Fever in Madinah",
+   "The Companions' Resilience and Etiquette Regarding Illness",
+   "The Prophet's Supplications and the Sanctity of Madinah",
+   "The Revelation Permitting Jihad and Internal Security Threats",
+   "Jewish Hostility and False Allegations Refuted by Qur'an"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 38,

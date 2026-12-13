@@ -1431,5 +1431,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What political steps did the Prophet ﷺ take regarding the [[Aws|أوس]] and [[Khazraj|خزرج]] and the Jewish tribes after establishing the masjids and [[al-Mu'akhah|المؤاخاة]]?",
+   "a": "He negotiated treaties with them to consolidate authority, prohibit unauthorized individual treaties, and mandate a joint defense agreement for [[al-Madinah|المدينة]].",
+   "chapter": 0
+  },
+  {
+   "q": "Who was [[As'ad ibn Zurarah|أسعد بن زرارة]] (ra) and what was his significance in early Madinan history?",
+   "a": "He was a leader of the [[Ansar|أنصار]] and the first person to lead [[Salat al-Jumu'ah|صلاة الجمعة]] in [[al-Madinah|المدينة]] before the Prophet's ﷺ arrival.",
+   "chapter": 1
+  },
+  {
+   "q": "What station did [[A'ishah|عائشة]] (ra) hold in the household and scholarly life of the Prophet ﷺ?",
+   "a": "She was his most beloved person, alongside her father, and became a monumental source of [[ilm|علم]] and [[ahadith|أحاديث]] for the [[Ummahat al-Mu'minin|أمهات المؤمنين]].",
+   "chapter": 2
+  },
+  {
+   "q": "How did the birth of Abdullah ibn al-Zubayr affect the Muslims and disprove the claims of the local Jews?",
+   "a": "His birth broke a four-month period of infant mortality, disproving false claims by the Jews that they had placed magic on the Muslim children.",
+   "chapter": 3
+  },
+  {
+   "q": "How were the exact words of the [[adhan|أذان]] legislated?",
+   "a": "They were revealed through a dream to [[Abdullah ibn Zayd|عبد الله بن زيد]] (ra) which was confirmed by an identical dream from [[Umar ibn al-Khattab|عمر بن الخطاب]] (ra).",
+   "chapter": 4
+  },
+  {
+   "q": "Why was [[Bilal|بلال]] (ra) chosen as the first [[mu'adhin|مؤذن]]?",
+   "a": "The Prophet ﷺ chose him because of his exceptionally clear and beautiful voice.",
+   "chapter": 4
+  },
+  {
+   "q": "How was the number of [[rak'at|ركعات]] for resident [[salah|صلاة]] changed from its original state during the early Madinan period?",
+   "a": "[[Dhuhr|ظهر]], [[Asr|عصر]], and [[Isha|عشاء]] were increased to four rak'at, while [[Maghrib|مغرب]] was established as three.",
+   "chapter": 5
+  }
+ ]
 }

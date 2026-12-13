@@ -2042,5 +2042,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What caused the severe endemic fevers that plagued incoming [[Muhajirin|المهاجرين]] upon their arrival in [[al-Madinah|المدينة]]?",
+   "a": "The fevers were caused by contaminated water in local valley streams like [[Buthan|بطحان]]. While native residents were immune, almost all the newcomers fell dangerously ill.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the Prophet ﷺ prohibit [[A'ishah|عائشة]] from cursing her fever?",
+   "a": "He explained that illness is not something to curse because it acts as an expiation for sins ([[kaffarah|كفارة]]), fosters reliance on Allah, and occurs solely under Divine decree.",
+   "chapter": 1
+  },
+  {
+   "q": "Which Quraysh leaders did the Prophet ﷺ specifically supplicate against because they drove the believers into a land of disease?",
+   "a": "He made du'a against [[Shaybah ibn Rabi'ah|شيبة بن ربيعة]], [['Utbah ibn Rabi'ah|عتبة بن ربيعة]], and [[Umayyah ibn Khalaf|أمية بن خلف]].",
+   "chapter": 2
+  },
+  {
+   "q": "What geographical boundaries did the Prophet ﷺ set when declaring [[al-Madinah|المدينة]] a sacred sanctuary ([[Haram|حرم]])?",
+   "a": "He declared it a sacred sanctuary bounded by Mount [[Air|عير]] and Mount [[Thawr|ثور]].",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson did the speaker draw from the [[Sahabah|صحابة]] attending congregational prayer at the masjid despite intense fevers?",
+   "a": "Their extreme determination demonstrates the supreme importance of congregational prayer in Islam.",
+   "chapter": 1
+  },
+  {
+   "q": "What divine permission was granted to Muslims in [[Surah al-Baqarah|سُورَة البَقَرَة]] and [[Surah al-Hajj|الحج]] following the resolution of the epidemic?",
+   "a": "Allah revealed verses granting Muslims permission to engage in physical fighting against oppression, ending thirteen years of non-violent resistance.",
+   "chapter": 3
+  },
+  {
+   "q": "How did hostile Jewish scholars in [[al-Madinah|المدينة]] respond when the Prophet ﷺ answered their question about [[ar-Ruh|الرُّوح]] by identifying it as [[Jibril|جِبْرِيل]]?",
+   "a": "They declared [[Jibril|جِبْرِيل]] to be their enemy due to his role in executing Divine punishment, an allegation addressed in [[Surah al-Baqarah|سُورَة البَقَرَة]].",
+   "chapter": 4
+  }
+ ]
 }
