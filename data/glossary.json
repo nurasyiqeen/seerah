@@ -103,6 +103,15 @@
   ]
  },
  {
+  "translit": "A-manzilun anzalakallahu iyyah layse lana an nastaqdima-hu aw nastakhirah",
+  "arabic": "أَمَنْزِلًا أَنْزَلَكَ اللَّهُ إِيَّاهُ لَيْسَ لَنَا أَنْ نَسْتَقْدِمَ عَنْهُ وَلَا نَسْتَأْخِرَ عَنْهُ",
+  "category": "phrase",
+  "meaning": "Question asked by al-Hubab ibn al-Mundhir: 'Is this a location Allah revealed to you that we cannot move forward or backward from?'",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "A-tasubbu-hu wa-ana 'ala dinih?",
   "arabic": "أَتَسُبُّهُ وَأَنَا عَلَى دِينِهِ؟",
   "category": "phrase",
@@ -490,7 +499,8 @@
    29,
    30,
    32,
-   37
+   37,
+   40
   ]
  },
  {
@@ -540,7 +550,8 @@
    27,
    29,
    30,
-   38
+   38,
+   40
   ]
  },
  {
@@ -555,7 +566,8 @@
    18,
    20,
    28,
-   38
+   38,
+   40
   ]
  },
  {
@@ -611,7 +623,8 @@
   "meaning": "Sakhr ibn Harb, leading Makkan chieftain and merchant of Quraysh.",
   "episodes": [
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -864,6 +877,24 @@
   ]
  },
  {
+  "translit": "al-'Udwat ad-Dunya",
+  "arabic": "العدوة الدنيا",
+  "category": "place",
+  "meaning": "The nearer side of the valley of Badr where the Muslims camped.",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "al-'Udwat al-Quswa",
+  "arabic": "العدوة القصوى",
+  "category": "place",
+  "meaning": "The farther side of the valley of Badr where the Quraysh army camped.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "al-Abbas",
   "arabic": "العباس",
   "category": "person",
@@ -937,6 +968,15 @@
   "meaning": "Al-Arqam ibn Abi al-Arqam al-Makhzumi, an early convert who offered his home for the Muslims to gather.",
   "episodes": [
    19
+  ]
+ },
+ {
+  "translit": "al-As ibn Hisham ibn al-Mughirah",
+  "arabic": "العَاص بن هِشَام بن المُغِيرَة",
+  "category": "person",
+  "meaning": "Makkan warrior who went to Badr in place of Abu Lahab to clear a debt.",
+  "episodes": [
+   40
   ]
  },
  {
@@ -1095,6 +1135,15 @@
   ]
  },
  {
+  "translit": "al-Hubab ibn al-Mundhir",
+  "arabic": "الحُبَاب بن المُنْذِر",
+  "category": "person",
+  "meaning": "Ansari companion who suggested the strategic water positioning at Badr.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "al-Husayn",
   "arabic": "الحُسَيْن",
   "category": "person",
@@ -1198,7 +1247,8 @@
    36,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -1267,6 +1317,15 @@
    35,
    36,
    37
+  ]
+ },
+ {
+  "translit": "al-Miqdad ibn al-Aswad",
+  "arabic": "المَقْدَاد بن الأَسْوَد",
+  "category": "person",
+  "meaning": "Prominent companion from the Muhajirin known for his steadfast declaration at Badr.",
+  "episodes": [
+   40
   ]
  },
  {
@@ -1455,7 +1514,8 @@
   "meaning": "The region of Greater Syria / Levant.",
   "episodes": [
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -1688,6 +1748,24 @@
   ]
  },
  {
+  "translit": "Allahumma anjiz li ma wa'adtani",
+  "arabic": "اللَّهُمَّ أَنْجِزْ لِي مَا وَعَدْتَنِي",
+  "category": "phrase",
+  "meaning": "Supplication of the Prophet ﷺ: 'O Allah, fulfill for me what You have promised me!'",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "Allahumma in tuhlik hadhihi al-isabah min ahl al-Islam fala tu'bad fil-ard",
+  "arabic": "اللَّهُمَّ إِنْ تُهْلِكْ هَذِهِ الْعِصَابَةَ مِنْ أَهْلِ الْإِسْلَامِ فَلَا تُعْبَدْ فِي الْأَرْضِ",
+  "category": "phrase",
+  "meaning": "Supplication of the Prophet ﷺ: 'O Allah, if this group of Muslims is destroyed, You will not be worshipped on earth.'",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Allahus-Samad",
   "arabic": "اللَّهُ الصَّمَدُ",
   "category": "phrase",
@@ -1725,6 +1803,15 @@
    25,
    26,
    27
+  ]
+ },
+ {
+  "translit": "am huwa ar-ra'yu wal-harbu wal-makidah?",
+  "arabic": "أَمْ هُوَ الرَّأْيُ وَالْحَرْبُ وَالْمَكِيدَةُ",
+  "category": "phrase",
+  "meaning": "'Or is it a matter of opinion, military strategy, and tactics?'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -1903,7 +1990,8 @@
    35,
    36,
    37,
-   38
+   38,
+   40
   ]
  },
  {
@@ -2082,6 +2170,15 @@
   ]
  },
  {
+  "translit": "Ashiru 'alayya ayyuhan-nas",
+  "arabic": "أَشِيرُوا عَلَيَّ أَيُّهَا النَّاسُ",
+  "category": "phrase",
+  "meaning": "The Prophet's request for advice: 'Give me your advice, O people.'",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Asiyah",
   "arabic": "آسِيَة",
   "category": "person",
@@ -2240,7 +2337,8 @@
   "episodes": [
    23,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -2259,6 +2357,15 @@
   "meaning": "Rather I will be patient; perhaps Allah will bring forth from their descendants those who believe in Allah",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Bal huwa ar-ra'yu wal-harbu wal-makidah",
+  "arabic": "بَلْ هُوَ الرَّأْيُ وَالْحَرْبُ وَالْمَكِيدَةُ",
+  "category": "phrase",
+  "meaning": "Statement of the Prophet ﷺ: 'Rather, it is opinion, war strategy, and tactics.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -2356,7 +2463,8 @@
    35,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -2493,7 +2601,8 @@
    33,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -2565,7 +2674,8 @@
    19,
    20,
    36,
-   37
+   37,
+   40
   ]
  },
  {
@@ -2575,6 +2685,15 @@
   "meaning": "An Abyssinian companion, tortured for his faith and later the first muezzin of Islam",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Birq al-Ghimad",
+  "arabic": "بَرْك الغِمَاد",
+  "category": "place",
+  "meaning": "A distant location near Yemen mentioned by al-Miqdad to show commitment.",
+  "episodes": [
+   40
   ]
  },
  {
@@ -2634,6 +2753,15 @@
   ]
  },
  {
+  "translit": "bukhur",
+  "arabic": "بَخُور",
+  "category": "term",
+  "meaning": "Incense used for scenting.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Busra",
   "arabic": "بصرى",
   "category": "place",
@@ -2676,6 +2804,15 @@
   "meaning": "Deceivers or false messiahs.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Damdam ibn Amr al-Ghifari",
+  "arabic": "ضَمْضَم بن عَمْرو الغِفَارِيّ",
+  "category": "person",
+  "meaning": "Messenger sent by Abu Sufyan to alert Makkah about the caravan.",
+  "episodes": [
+   40
   ]
  },
  {
@@ -2879,6 +3016,15 @@
   ]
  },
  {
+  "translit": "dirhams",
+  "arabic": "دَرَاهِم",
+  "category": "term",
+  "meaning": "Silver currency coins.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "diyah",
   "arabic": "دية",
   "category": "term",
@@ -2901,7 +3047,8 @@
    22,
    23,
    28,
-   30
+   30,
+   40
   ]
  },
  {
@@ -2961,6 +3108,24 @@
   "meaning": "So pray to your Lord and sacrifice [to Him alone]",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Fadhhab anta wa rabbuka faqatila inna hahuna qa'idun",
+  "arabic": "فَاذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ",
+  "category": "phrase",
+  "meaning": "Qur'anic phrase (5:24): 'Go, you and your Lord, and fight; we are sitting right here.'",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "Fadhhab anta wa rabbuka faqatila inna ma'akuma muqatilun",
+  "arabic": "فَاذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا مَعَكُمَا مُقَاتِلُونَ",
+  "category": "phrase",
+  "meaning": "Statement of al-Miqdad: 'Go, you and your Lord, and fight; we are fighting along with you.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -3218,6 +3383,33 @@
   "meaning": "Beloved person.",
   "episodes": [
    31
+  ]
+ },
+ {
+  "translit": "hadha masra' 'Uqbah ibn Abi Mu'ayt",
+  "arabic": "هَذَا مَصْرَعُ عُقْبَةَ بْنِ أَبِي مُعَيْطٍ",
+  "category": "phrase",
+  "meaning": "Prophetic statement: 'This is the spot where Uqbah ibn Abi Mu'ayt will fall.'",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "Hadha masra' Abi Jahl",
+  "arabic": "هَذَا مَصْرَعُ أَبِي جَهْلٍ",
+  "category": "phrase",
+  "meaning": "Prophetic statement: 'This is the spot where Abu Jahl will fall.'",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "hadha masra' fulan",
+  "arabic": "هَذَا مَصْرَعُ فُلَانٍ",
+  "category": "phrase",
+  "meaning": "Prophetic statement: 'This is the spot where so-and-so will fall.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -3506,7 +3698,8 @@
    36,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -3910,7 +4103,8 @@
    33,
    34,
    37,
-   38
+   38,
+   40
   ]
  },
  {
@@ -4554,6 +4748,15 @@
   ]
  },
  {
+  "translit": "Kinanah",
+  "arabic": "كِنَانَة",
+  "category": "tribe",
+  "meaning": "Arab tribe near Makkah that Quraysh feared would attack in their absence.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Kisra",
   "arabic": "كسرى",
   "category": "term",
@@ -4602,7 +4805,8 @@
    30,
    31,
    32,
-   37
+   37,
+   40
   ]
  },
  {
@@ -4617,7 +4821,8 @@
    17,
    21,
    37,
-   38
+   38,
+   40
   ]
  },
  {
@@ -4655,6 +4860,15 @@
   "meaning": "No",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "La ghaliba lakum al-yawma min al-nas",
+  "arabic": "لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ",
+  "category": "phrase",
+  "meaning": "Qur'anic verse (8:48): 'No one can defeat you today among mankind.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -4927,7 +5141,8 @@
    36,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -5229,7 +5444,8 @@
    34,
    35,
    37,
-   39
+   39,
+   40
   ]
  },
  {
@@ -5261,7 +5477,8 @@
    27,
    29,
    31,
-   32
+   32,
+   40
   ]
  },
  {
@@ -5349,7 +5566,8 @@
    20,
    27,
    28,
-   35
+   35,
+   40
   ]
  },
  {
@@ -5498,6 +5716,15 @@
   "meaning": "An area between Makkah and at-Ta'if where the ambush took place",
   "episodes": [
    39
+  ]
+ },
+ {
+  "translit": "Ni'ma ar-ra'y",
+  "arabic": "نِعْمَ الرَّأْيُ",
+  "category": "phrase",
+  "meaning": "Statement of the Prophet ﷺ: 'What an excellent opinion/plan.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -5723,7 +5950,8 @@
    36,
    37,
    38,
-   39
+   39,
+   40
   ]
  },
  {
@@ -5905,7 +6133,8 @@
   "meaning": "May Allah be pleased with him.",
   "episodes": [
    28,
-   33
+   33,
+   40
   ]
  },
  {
@@ -6135,6 +6364,15 @@
   ]
  },
  {
+  "translit": "Sa'd ibn Mu'adh",
+  "arabic": "سَعْد بن مُعَاذ",
+  "category": "person",
+  "meaning": "Chief leader of the Aws tribe among the Ansar in Madinah.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Sa'd ibn Ubadah",
   "arabic": "سعد بن عبادة",
   "category": "person",
@@ -6255,7 +6493,8 @@
    33,
    35,
    37,
-   39
+   39,
+   40
   ]
  },
  {
@@ -6307,7 +6546,8 @@
    27,
    32,
    36,
-   37
+   37,
+   40
   ]
  },
  {
@@ -6649,7 +6889,8 @@
    10,
    18,
    23,
-   29
+   29,
+   40
   ]
  },
  {
@@ -6778,7 +7019,8 @@
    31,
    33,
    35,
-   37
+   37,
+   40
   ]
  },
  {
@@ -7016,6 +7258,24 @@
   ]
  },
  {
+  "translit": "Suraqah ibn Malik al-Ju'shumi",
+  "arabic": "سُرَاقَة بن مَالِك الجُعْشُمِيّ",
+  "category": "person",
+  "meaning": "Kinanah leader whose form Satan took to deceive Quraysh.",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "Surat al-Anfal",
+  "arabic": "سُورَة الأَنْفَال",
+  "category": "term",
+  "meaning": "8th chapter of the Qur'an dealing with Badr and spoils of war.",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Surat al-Ikhlas",
   "arabic": "سُورَة الإِخْلَاص",
   "category": "term",
@@ -7094,6 +7354,15 @@
   "meaning": "The 20th Surah of the Holy Qur'an, whose opening verses led to Umar's conversion.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Tabakhkhar",
+  "arabic": "تَبَخَّرْ",
+  "category": "phrase",
+  "meaning": "'Perfume/scent yourself.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -7431,7 +7700,26 @@
    22,
    23,
    29,
-   31
+   31,
+   40
+  ]
+ },
+ {
+  "translit": "Umayh ibn Khalaf",
+  "arabic": "أُمَيَّة بن خَلَف",
+  "category": "person",
+  "meaning": "Chieftain of Quraysh and former master who tortured Bilal.",
+  "episodes": [
+   40
+  ]
+ },
+ {
+  "translit": "Umayr ibn Wahb",
+  "arabic": "عُمَيْر بن وَهْب",
+  "category": "person",
+  "meaning": "Quraysh scout sent to estimate the Muslim force at Badr.",
+  "episodes": [
+   40
   ]
  },
  {
@@ -7569,7 +7857,8 @@
   "episodes": [
    18,
    23,
-   24
+   24,
+   40
   ]
  },
  {
@@ -7742,6 +8031,15 @@
   ]
  },
  {
+  "translit": "wa-alladhi ba'athaka bil-haqq",
+  "arabic": "وَالَّذِي بَعَثَكَ بِالْحَقِّ",
+  "category": "phrase",
+  "meaning": "Oath: 'By the One who sent you with the truth!'",
+  "episodes": [
+   40
+  ]
+ },
+ {
   "translit": "Wa-Allahu a'lam",
   "arabic": "وَاللَّهُ أَعْلَمُ",
   "category": "phrase",
@@ -7821,6 +8119,15 @@
   "meaning": "'And if they see a sign...' (Qur'an 54:2).",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "Wa-inni jarun lakum",
+  "arabic": "وَإِنِّي جَارٌ لَّكُمْ",
+  "category": "phrase",
+  "meaning": "Qur'anic verse (8:48): 'And indeed, I am a neighbor/protector for you.'",
+  "episodes": [
+   40
   ]
  },
  {
@@ -7997,7 +8304,8 @@
    31,
    32,
    33,
-   35
+   35,
+   40
   ]
  },
  {
@@ -8104,6 +8412,15 @@
   "meaning": "O our people, respond to the caller of Allah (Quran 46:31).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Ya Quraysh, ya Quraysh!",
+  "arabic": "يَا قُرَيْشُ يَا قُرَيْشُ",
+  "category": "phrase",
+  "meaning": "Urgent call: 'O Quraysh, O Quraysh!'",
+  "episodes": [
+   40
   ]
  },
  {
