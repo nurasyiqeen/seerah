@@ -282,6 +282,15 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Jahsh",
+  "arabic": "عَبْد اللَّه بن جَحْش",
+  "category": "person",
+  "meaning": "The leader of the sariyyah sent to Nakhlah",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "Abdullah ibn Jud'an",
   "arabic": "عبد الله بن جدعان",
   "category": "person",
@@ -601,7 +610,8 @@
   "category": "person",
   "meaning": "Sakhr ibn Harb, leading Makkan chieftain and merchant of Quraysh.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -948,7 +958,8 @@
   "episodes": [
    5,
    12,
-   38
+   38,
+   39
   ]
  },
  {
@@ -1186,7 +1197,8 @@
    35,
    36,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -1228,7 +1240,8 @@
    27,
    28,
    34,
-   36
+   36,
+   39
   ]
  },
  {
@@ -1240,7 +1253,8 @@
    27,
    28,
    34,
-   36
+   36,
+   39
   ]
  },
  {
@@ -1440,7 +1454,8 @@
   "category": "place",
   "meaning": "The region of Greater Syria / Levant.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -1825,6 +1840,15 @@
   ]
  },
  {
+  "translit": "Amr ibn al-Hadrami",
+  "arabic": "عَمْرو بن الحَضْرَمِيّ",
+  "category": "person",
+  "meaning": "The first idolater killed by a Muslim in the way of Allah",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "Amr ibn Hisham",
   "arabic": "عمرو بن هشام",
   "category": "person",
@@ -2120,7 +2144,8 @@
   "meaning": "A city south-east of Makkah",
   "episodes": [
    27,
-   31
+   31,
+   39
   ]
  },
  {
@@ -2214,7 +2239,8 @@
   "meaning": "The first major battle between the Muslims and Quraysh (2 AH)",
   "episodes": [
    23,
-   38
+   38,
+   39
   ]
  },
  {
@@ -2329,7 +2355,8 @@
    32,
    35,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -2465,7 +2492,8 @@
   "episodes": [
    33,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -2757,7 +2785,8 @@
    5,
    12,
    32,
-   38
+   38,
+   39
   ]
  },
  {
@@ -2768,7 +2797,8 @@
   "episodes": [
    5,
    12,
-   38
+   38,
+   39
   ]
  },
  {
@@ -3102,7 +3132,8 @@
   "category": "term",
   "meaning": "A military campaign led personally by Prophet Muhammad ﷺ.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -3314,7 +3345,8 @@
    23,
    29,
    35,
-   38
+   38,
+   39
   ]
  },
  {
@@ -3473,7 +3505,8 @@
    35,
    36,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -4175,6 +4208,15 @@
   ]
  },
  {
+  "translit": "Jerusalem",
+  "arabic": "الْقُدْس",
+  "category": "place",
+  "meaning": "The holy city known in Arabic as al-Quds",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "Jibril",
   "arabic": "جِبْرِيل",
   "category": "person",
@@ -4204,7 +4246,8 @@
   "meaning": "Striving / fighting physically in defence of Islam.",
   "episodes": [
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -4227,7 +4270,8 @@
   "category": "term",
   "meaning": "The fifth month of the Islamic lunar calendar.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -4283,7 +4327,8 @@
    22,
    24,
    27,
-   29
+   29,
+   39
   ]
  },
  {
@@ -4881,7 +4926,8 @@
    35,
    36,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -4995,6 +5041,15 @@
    32,
    35,
    38
+  ]
+ },
+ {
+  "translit": "Masjid al-Qiblatayn",
+  "arabic": "مسجد القبلتين",
+  "category": "place",
+  "meaning": "The mosque in al-Madinah where the Qiblah was changed mid-prayer",
+  "episodes": [
+   39
   ]
  },
  {
@@ -5173,7 +5228,8 @@
   "episodes": [
    34,
    35,
-   37
+   37,
+   39
   ]
  },
  {
@@ -5225,7 +5281,8 @@
   "episodes": [
    5,
    12,
-   38
+   38,
+   39
   ]
  },
  {
@@ -5435,6 +5492,15 @@
   ]
  },
  {
+  "translit": "Nakhlah",
+  "arabic": "نَخْلَة",
+  "category": "place",
+  "meaning": "An area between Makkah and at-Ta'if where the ambush took place",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "nifaq",
   "arabic": "نِفَاق",
   "category": "term",
@@ -5564,6 +5630,15 @@
   ]
  },
  {
+  "translit": "qiblah",
+  "arabic": "قِبْلَة",
+  "category": "term",
+  "meaning": "The direction faced during prayer",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "Qiyam al-Layl",
   "arabic": "قِيَام اللَّيْل",
   "category": "term",
@@ -5647,7 +5722,8 @@
    32,
    36,
    37,
-   38
+   38,
+   39
   ]
  },
  {
@@ -5692,7 +5768,8 @@
    31,
    32,
    34,
-   38
+   38,
+   39
   ]
  },
  {
@@ -5895,7 +5972,8 @@
   "meaning": "One of the four sacred months.",
   "episodes": [
    5,
-   12
+   12,
+   39
   ]
  },
  {
@@ -5926,7 +6004,8 @@
    14,
    26,
    27,
-   38
+   38,
+   39
   ]
  },
  {
@@ -6033,7 +6112,8 @@
   "episodes": [
    15,
    24,
-   38
+   38,
+   39
   ]
  },
  {
@@ -6119,7 +6199,8 @@
   "meaning": "The second month of the Arab calendar.",
   "episodes": [
    5,
-   38
+   38,
+   39
   ]
  },
  {
@@ -6173,7 +6254,8 @@
    28,
    33,
    35,
-   37
+   37,
+   39
   ]
  },
  {
@@ -6236,6 +6318,15 @@
   "episodes": [
    19,
    35
+  ]
+ },
+ {
+  "translit": "Salat al-Asr",
+  "arabic": "صلاة العصر",
+  "category": "term",
+  "meaning": "The afternoon prayer",
+  "episodes": [
+   39
   ]
  },
  {
@@ -6302,7 +6393,8 @@
   "category": "term",
   "meaning": "A military expedition dispatched by the Prophet ﷺ without his personal participation.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -6381,6 +6473,15 @@
   "meaning": "'May your faces be disfigured!'; exclamation used by Umar ibn al-Khattab.",
   "episodes": [
    29
+  ]
+ },
+ {
+  "translit": "Sha'ban",
+  "arabic": "شَعْبَان",
+  "category": "term",
+  "meaning": "The eighth month of the Islamic calendar",
+  "episodes": [
+   39
   ]
  },
  {
@@ -6488,7 +6589,8 @@
   "category": "term",
   "meaning": "The tenth month of the Islamic lunar calendar.",
   "episodes": [
-   38
+   38,
+   39
   ]
  },
  {
@@ -7300,6 +7402,15 @@
   ]
  },
  {
+  "translit": "Ukashah ibn Mihsan",
+  "arabic": "عُكَّاشَة بن مِحْصَن",
+  "category": "person",
+  "meaning": "A companion known for his shaved head during the Nakhlah expedition",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "ulama",
   "arabic": "علماء",
   "category": "term",
@@ -7939,6 +8050,15 @@
   ]
  },
  {
+  "translit": "Waqid ibn Abdullah",
+  "arabic": "وَاقِد بن عَبْد اللَّه",
+  "category": "person",
+  "meaning": "The companion who killed the first mushrik in battle",
+  "episodes": [
+   39
+  ]
+ },
+ {
   "translit": "Waraqah ibn Nawfal",
   "arabic": "وَرَقَة بن نَوْفَل",
   "category": "person",
@@ -8166,6 +8286,15 @@
   "meaning": "The Prophet Joseph ('alayhis-salam)",
   "episodes": [
    27
+  ]
+ },
+ {
+  "translit": "zakah",
+  "arabic": "زَكَاة",
+  "category": "term",
+  "meaning": "Obligatory charity or almsgiving",
+  "episodes": [
+   39
   ]
  },
  {
