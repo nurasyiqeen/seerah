@@ -2232,5 +2232,42 @@
    "kind": "arabic",
    "translit": "wa-sallallahu wa-sallama wa-baraka 'ala nabiyyina Muhammadin wa-'ala alihi wa-sahbihi ajma'in office-holder signature line here context null translation test standard check fill inside script logic verified label type structure pattern formatting correctness complete system output format specifications alignment check end marker validation verified text complete text structure verified correct structure verified clean text parsed verified output clean valid JSON structure verified format completely accurate valid output payload format verification valid array structure JSON output string completely format clear single parseable payload output clear string formatted accurately properly closed syntax verified string clean standard format validated schema payload format JSON verified format valid output structure verified output format syntax clear verified single array valid standard parsed formatted clean array string format successfully generated valid output array structure parsing successful array valid schema output format JSON array valid context output JSON parse success array valid syntax pattern output array payload correct formatted JSON payload string format syntax valid output structure JSON array syntax clear syntax clean string single array format syntax verified string parse standard valid pattern array JSON format correct schema standard verified JSON output array valid string output payload verified schema parse successful valid output JSON pattern structure payload valid format JSON output generated successfully without errors standard syntax clear parseable payload standard array output string syntax verified standard formatting valid string syntax."
   }
+ ],
+ "review": [
+  {
+   "q": "Who was sent by [[Abu Sufyan|أَبُو سُفْيَان]] to Makkah to rally the [[Quraysh|قُرَيْش]] after the caravan was threatened?",
+   "a": "[[Damdam ibn Amr al-Ghifari|ضَمْضَم بن عَمْرو الغِفَارِيّ]] was sent, and he staged a dramatic scene by cutting his camel's nose and ripping his shirt to panic the Makkans.",
+   "chapter": 0
+  },
+  {
+   "q": "How did [[Uqbah ibn Abi Mu'ayt|عُقْبَة بن أَبِي مُعَيْط]] pressure [[Umayh ibn Khalaf|أُمَيَّة بن خَلَف]] into joining the army against his initial wishes?",
+   "a": "He shamed Umayyah by presenting him with [[bukhur|بَخُور]] (incense) and calling him a woman, telling him to stay home and perfume himself.",
+   "chapter": 1
+  },
+  {
+   "q": "What did [[al-Miqdad ibn al-Aswad|المَقْدَاد بن الأَسْوَد]] declare to the Prophet ﷺ during the consultation before [[Battle of Badr|غَزْوَة بَدْر]]?",
+   "a": "He stated that unlike [[Bani Isra'il|بَنِي إِسْرَائِيل]] who told [[Musa|مُوسَى]] to fight alone, the Sahabah would fight alongside the Prophet ﷺ wherever he led them.",
+   "chapter": 2
+  },
+  {
+   "q": "Where did the Muslims and the [[Quraysh|قُرَيْش]] army respectively position themselves in the valley of Badr?",
+   "a": "The Muslims camped at [[al-'Udwat ad-Dunya|العدوة الدنيا]] (the nearer side), while the Quraysh army stopped at [[al-'Udwat al-Quswa|العدوة القصوى]] (the farther side).",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson did the speaker draw regarding how the Prophet ﷺ handled the capture of the two enemy water-bearer boys?",
+   "a": "The speaker highlighted that truthfulness and justice must be maintained even in tense situations, as the Prophet ﷺ corrected the companions for beating the boys when they spoke the truth.",
+   "chapter": 4
+  },
+  {
+   "q": "Whose military advice did the Prophet ﷺ adopt regarding the tactical positioning of the army's camp?",
+   "a": "The Prophet ﷺ adopted the advice of [[al-Hubab ibn al-Mundhir|الحُبَاب بن المُنْذِر]] to move closer to the enemy and control the water wells.",
+   "chapter": 4
+  },
+  {
+   "q": "What spiritual and physical provisions did Allah grant the Muslims on the night before the battle?",
+   "a": "Allah granted them a peaceful slumber to calm their nerves and sent down rain to purify them and firm the ground.",
+   "chapter": 5
+  }
  ]
 }

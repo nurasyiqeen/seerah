@@ -632,29 +632,56 @@
  {
   "n": 38,
   "id": "GY-of-DFmd4",
-  "title": "The Beginning of Jihad",
-  "duration": 2140,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Security in Madinah and Early Defensive Expeditions",
+  "duration": 2139,
+  "overview": "This episode examines the security challenges facing the early Muslim community in Madinah from internal hypocrites, remaining pagans, and external Quraysh threats. It details the permission granted for defensive jihad and outlines the earliest military expeditions—both saraya and ghazawat—undertaken prior to the Battle of Badr. Additionally, the speaker highlights strategic non-aggression pacts with neighbouring tribes and relates the origin story behind the nickname 'Abu Turab' given to Ali ibn Abi Talib.",
+  "chapters": [
+   "Internal and External Threats Facing Early Madinah",
+   "Opposition Leaders: Abdullah ibn Ubayy and Abu Amir al-Fasiq",
+   "Bodyguards, Precautions, and the Divine Promise of Security",
+   "Military Terminology and the First Expedition of Hamzah",
+   "The Expedition of Ubaydah ibn al-Harith and the Sacred Months",
+   "Early Campaigns: Ghazwat Waddan and Ghazwat Buwat",
+   "Ghazwat al-Ushayrah and the Origin of 'Abu Turab'",
+   "The Raid of Kurz ibn Jabir al-Fihri at Safwan"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 39,
   "id": "k4H43HN2RC8",
-  "title": "Precursors to the Battle of Badr",
+  "title": "The Change of Qiblah and the Sariyyah of Nakhlah",
   "duration": 2060,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details the military and legislative developments in the first two years of the Hijrah, including the initial expeditions against the Quraysh trade routes. It covers the pivotal shift of the Qiblah from Jerusalem to Makkah and the controversial mission at Nakhlah, which resulted in the first mushrik killed in Islam and prepared the Muslims for the Battle of Badr.",
+  "chapters": [
+   "Permission for Jihad and Early Expeditions",
+   "Defining Ghazwah and Sariyyah",
+   "The Changing of the Qiblah",
+   "The Incident at Masjid al-Qiblatayn",
+   "The Sariyyah of Abdullah ibn Jahsh",
+   "Divine Defense of the Nakhlah Incident",
+   "Preparations for the Battle of Badr"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 40,
   "id": "9cy1UGSSK7Q",
-  "title": "Quraish Sets Out for War",
-  "duration": 2346,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Mobilization and Prelude to the Battle of Badr",
+  "duration": 2345,
+  "overview": "This episode covers the events leading up to the historic Battle of Badr, beginning with Abu Sufyan's alarm to Makkah and the resulting mobilization of the Quraysh army. It details the Prophet ﷺ's consultation with the Sahabah, the strategic positioning at Badr proposed by al-Hubab ibn al-Mundhir, and the intense night of prayer preceding the confrontation.",
+  "chapters": [
+   "Abu Sufyan's Alarm and the Rerouting of the Caravan",
+   "Mobilization of Quraysh and Satan's Deception",
+   "Consultation with the Sahabah at Badr",
+   "Pledge of the Ansar and Topographical Positioning",
+   "Interrogation of Enemy Boys and al-Hubab's Strategy",
+   "The Night Before Battle and Final Preparations"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 41,

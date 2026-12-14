@@ -1521,5 +1521,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What is the difference between a ghazwah and a [[sariyyah|سَرِيَّة]]?",
+   "a": "A [[ghazwah|غَزْوَة]] is a military expedition led personally by the Prophet ﷺ, while a [[sariyyah|سَرِيَّة]] is a mission sent out by him without his physical presence.",
+   "chapter": 1
+  },
+  {
+   "q": "When and to where was the [[qiblah|قِبْلَة]] changed?",
+   "a": "In Rajab of the second year of [[Hijrah|هِجْرَة]], the [[qiblah|قِبْلَة]] was changed from [[al-Masjid al-Aqsa|الْمَسْجِد الْأَقْصَى]] in Jerusalem to [[al-Masjid al-Haram|الْمَسْجِد الْحَرَام]] in [[Makkah|مَكَّة]].",
+   "chapter": 2
+  },
+  {
+   "q": "Which prayer was the first to be performed facing the new [[qiblah|قِبْلَة]] in [[al-Madinah|الْمَدِينَة]]?",
+   "a": "[[Salat al-Asr|صلاة العصر]] was the first prayer offered facing [[Makkah|مَكَّة]].",
+   "chapter": 3
+  },
+  {
+   "q": "Who led the group of eight [[Sahabah|صَحَابَة]] on the intelligence mission to [[Nakhlah|نَخْلَة]]?",
+   "a": "[[Abdullah ibn Jahsh|عَبْد اللَّه بن جَحْش]] led the mission instructed by a sealed letter.",
+   "chapter": 4
+  },
+  {
+   "q": "Why did Allah reveal verses defending the believers regarding the incident at [[Nakhlah|نَخْلَة]]?",
+   "a": "To clarify that the Quraysh's crimes of disbelief, torture, and expelling Muslims were far greater than fighting during the sacred months.",
+   "chapter": 5
+  },
+  {
+   "q": "What key lesson did the speaker draw from the reaction of the congregation at [[Masjid al-Qiblatayn|مسجد القبلتين]]?",
+   "a": "It demonstrates the highest level of Sami'na wa-ata'na (we hear and we obey) because they changed direction mid-prayer without hesitation.",
+   "chapter": 6
+  }
+ ]
 }

@@ -1947,5 +1947,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (98% of lines)"
+ "timing_source": "youtube-captions (98% of lines)",
+ "review": [
+  {
+   "q": "What is the primary difference between a sariyyah and a ghazwah in Islamic military terminology?",
+   "a": "A sariyyah is a military expedition sent by the Prophet ﷺ without his presence, while a ghazwah is a campaign he led personally.",
+   "chapter": 3
+  },
+  {
+   "q": "Why did the Prophet ﷺ assign the name [[Abu Amir al-Fasiq|أَبُو عَامِر الفَاسِق]] to the man formerly known as [[Abu Amir ar-Rahib|أَبُو عَامِر الرَّاهِب]]?",
+   "a": "The Prophet ﷺ gave him this title of wrongdoer because he rejected the Prophet's leadership and chose to abandon [[al-Madinah|المَدِينَة]] in hostility.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson does the speaker draw from the Prophet's ﷺ request for a bodyguard like [[Sa'd ibn Abi Waqqas|سَعْد بن أَبِي وَقَّاص]]?",
+   "a": "The lesson is that taking practical security precautions is a form of reliance on Allah (tawakkul) and does not contradict faith.",
+   "chapter": 2
+  },
+  {
+   "q": "What was the significance of the encounter between [[Hamzah ibn Abdul Muttalib|حَمْزَة بن عَبْد الْمُطَّلِب]] and the tribe of [[Bani Damrah|بَنِي ضَمْرَة]]?",
+   "a": "The chieftain [[Majdi ibn Amr|مَجْدِي بن عَمْرو]] mediated to prevent bloodshed on his land, leading the Muslims to retreat wisely.",
+   "chapter": 3
+  },
+  {
+   "q": "Which historical figure fired the very first arrow in the cause of Islam during the expedition led by [[Ubaydah ibn al-Harith|عُبَيْدَة بن الْحَارِث]]?",
+   "a": "[[Sa'd ibn Abi Waqqas|سَعْد بن أَبِي وَقَّاص]] fired the first arrow during this military skirmish.",
+   "chapter": 4
+  },
+  {
+   "q": "How did the Prophet ﷺ resolve a domestic dispute between [[Ali ibn Abi Talib|عَلِيّ بن أَبِي طَالِب]] and [[Fatimah|فَاطِمَة]]?",
+   "a": "He treated the situation with gentleness and affection, brushing dust off Ali and calling him [[Abu Turab|أَبُو تُرَاب]], which became Ali's most cherished nickname.",
+   "chapter": 6
+  },
+  {
+   "q": "What did the raid of [[Kurz ibn Jabir al-Fihri|كُرْز بن جَابِر الْفِهْرِيّ]] reveal about the state of security in [[al-Madinah|المَدِينَة]]?",
+   "a": "The raid showed that the Muslim state had to be in a constant state of readiness to defend its territory from unprovoked hostilities.",
+   "chapter": 7
+  }
+ ]
 }
