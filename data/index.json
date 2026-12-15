@@ -681,25 +681,40 @@
    "The Night Before Battle and Final Preparations"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 41,
   "id": "fOIlCDZlpqM",
-  "title": "The Great Battle of Badr",
-  "duration": 3892,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Battle of Badr: The Decisive Victory",
+  "duration": 3891,
+  "overview": "This episode details the events of the Battle of Badr, covering the initial hesitation and retreat discussions among the Quraysh, Abu Jahl's insistence on fighting, and the miraculous intervention of the angels. It highlights key duels, individual acts of bravery by the companions, the execution of major enemies, and the monumental status of the Badr veterans.",
+  "chapters": [
+   "The Quraysh Debate Retreat and Abu Jahl's Push for War",
+   "Pre-Battle Du'a and Angelic Reinforcements",
+   "The Opening Duels (Mubarazah) and First Casualties",
+   "Intense Combat, Family Loyalties, and Major Disbeliever Deaths",
+   "The Death of Abu Jahl and Rout of the Quraysh",
+   "Aftermath: Treatment of Prisoners and the Status of Badr Veterans"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 42,
   "id": "QvbqCxGgWfQ",
-  "title": "The Aftermath of Badr and the Death of Abu Lahab",
+  "title": "The Aftermath of Badr: News Reaches Makkah and Madinah and the End of Abu Lahab",
   "duration": 1533,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following the monumental victory of the Muslims at the Battle of Badr, news of the catastrophe reaches Makkah through Haysuman ibn Abdillah al-Khuza'i, plunging Quraysh into shock over the slaughter of their prominent leaders. Soon after, Abu Lahab suffers a humiliating and painful death from smallpox after violently assaulting the Muslim servant Abu Rafi' and being struck by Umm al-Fadl. Meanwhile in Madinah, envoys Zayd ibn al-Harithah and Abdullah ibn Rawahah announce the glorious victory amid the grief of the passing of the Prophet's daughter Ruqayyah, exposing both the subversive rumors of the hypocrites and the open betrayal of Ka'b ibn al-Ashraf.",
+  "chapters": [
+   "The Shocking News of Defeat Reaches Makkah",
+   "The Humiliating Death of Abu Lahab",
+   "Victory Envoys Arrive Amid Grief in Madinah",
+   "Public Proclamations and Hypocritical Rumors",
+   "Ka'b ibn al-Ashraf's Treachery and the Army's Return"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 43,

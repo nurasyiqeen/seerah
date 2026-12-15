@@ -4028,5 +4028,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (86% of lines)"
+ "timing_source": "youtube-captions (86% of lines)",
+ "review": [
+  {
+   "q": "Which leader was responsible for manipulating the [[Quraysh|قريش]] into staying and fighting at [[Badr|بدر]]?",
+   "a": "[[Abu Jahl|أبو جهل]] manipulated the pride and honor of the leaders to prevent a retreat, goaded by [[A'mir ibn al-Hadrami|عَامِر بن الحَضْرَمِيّ]].",
+   "chapter": 0
+  },
+  {
+   "q": "What significant divine assistance did the Muslims receive during the battle?",
+   "a": "Allah sent down one thousand angels led by [[Jibril|جبريل]] to fight alongside the Muslims in response to the Prophet's du'a.",
+   "chapter": 1
+  },
+  {
+   "q": "Who were the three [[Quraysh|قريش]] champions defeated in the [[mubarazah|مبارزة]]?",
+   "a": "[[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]], [[Ali ibn Abi Talib|علي بن أبي طالب]], and [[Ubaydah ibn al-Harith|عبيدة بن الحارث]] defeated [[Utbah ibn Rabi'ah|عتبة بن ربيعة]], [[Shaybah ibn Rabi'ah|شيبة بن ربيعة]], and [[Al-Walid ibn Utbah|الوليد بن عتبة]].",
+   "chapter": 2
+  },
+  {
+   "q": "What was the result of the death of [[Umayyah ibn Khalaf|أُمَيَّة بن خَلَف]] at the battle?",
+   "a": "He was killed by [[Bilal|بلال]] and the [[Ansar|أنصار]] despite the protection offered by [[Abdur-Rahman ibn Awf|عَبْد الرَّحْمَن بن عَوْف]].",
+   "chapter": 3
+  },
+  {
+   "q": "How long did the battle last and what were the final casualty figures for the [[mushrikin|مشركين]]?",
+   "a": "The battle lasted only two to three hours, resulting in 70 disbelievers killed and 70 taken as prisoners.",
+   "chapter": 4
+  },
+  {
+   "q": "Why was [[Hatib ibn Abi Balta'ah|حاطب بن أبي بلتعة]] pardoned despite leaking intelligence to the [[Quraysh|قريش]]?",
+   "a": "He was pardoned specifically because of his status as a veteran of [[Badr|بدر]], which carries a uniquely exalted rank.",
+   "chapter": 5
+  },
+  {
+   "q": "What lesson does the speaker draw regarding the importance of faith over blood ties?",
+   "a": "The ties of faith and Islam supersede all blood ties and familial relationships when the truth stands against falsehood.",
+   "chapter": 5
+  }
+ ]
 }
