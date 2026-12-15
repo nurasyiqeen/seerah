@@ -353,7 +353,8 @@
   "category": "person",
   "meaning": "An An-sari companion and poet.",
   "episodes": [
-   41
+   41,
+   42
   ]
  },
  {
@@ -471,7 +472,8 @@
   "meaning": "A prominent Quraysh leader who participated in nullifying the boycott.",
   "episodes": [
    24,
-   41
+   41,
+   42
   ]
  },
  {
@@ -481,6 +483,15 @@
   "meaning": "'Father of Wisdom', the respectful title by which Quraysh addressed Amr ibn Hisham (Abu Jahl).",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Abu al-Hakam ibn Hisham",
+  "arabic": "أبو الحكم بن هشام",
+  "category": "person",
+  "meaning": "The respectful Makkan title for Amr ibn Hisham, known to Muslims as Abu Jahl.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -610,7 +621,8 @@
    30,
    38,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -626,7 +638,8 @@
    20,
    28,
    38,
-   40
+   40,
+   42
   ]
  },
  {
@@ -658,6 +671,15 @@
   ]
  },
  {
+  "translit": "Abu Rafi'",
+  "arabic": "أبو رافع",
+  "category": "person",
+  "meaning": "The freed slave of al-Abbas and later of the Prophet ﷺ, an early secret convert in Makkah.",
+  "episodes": [
+   42
+  ]
+ },
+ {
   "translit": "Abu Righal",
   "arabic": "أبو رغال",
   "category": "person",
@@ -684,7 +706,8 @@
    38,
    39,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -980,7 +1003,8 @@
   "episodes": [
    8,
    11,
-   29
+   29,
+   42
   ]
  },
  {
@@ -1064,7 +1088,8 @@
   "category": "person",
   "meaning": "Makkan warrior who went to Badr in place of Abu Lahab to clear a debt.",
   "episodes": [
-   40
+   40,
+   42
   ]
  },
  {
@@ -1160,6 +1185,15 @@
   "meaning": "First name shared by the threeMakkan founders of Hilf al-Fudul.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "al-fasiq",
+  "arabic": "الفاسق",
+  "category": "term",
+  "meaning": "The evildoer, transgressor, or openly corrupt person; used to describe Abu Jahl.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -1354,7 +1388,8 @@
    37,
    38,
    39,
-   40
+   40,
+   42
   ]
  },
  {
@@ -2138,7 +2173,8 @@
    37,
    38,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -2818,7 +2854,8 @@
    38,
    39,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -3478,7 +3515,8 @@
   "episodes": [
    9,
    13,
-   26
+   26,
+   42
   ]
  },
  {
@@ -3919,6 +3957,15 @@
   ]
  },
  {
+  "translit": "Haysuman ibn Abdillah al-Khuza'i",
+  "arabic": "حيسمان بن عبد الله الخزاعي",
+  "category": "person",
+  "meaning": "The first horseman to bring the grim news of Quraysh's defeat at Badr back to Makkah.",
+  "episodes": [
+   42
+  ]
+ },
+ {
   "translit": "Hijaz",
   "arabic": "حجاز",
   "category": "place",
@@ -3963,7 +4010,8 @@
    37,
    38,
    39,
-   40
+   40,
+   42
   ]
  },
  {
@@ -4649,7 +4697,8 @@
   "category": "term",
   "meaning": "A funeral prayer and procession in Islam.",
   "episodes": [
-   33
+   33,
+   42
   ]
  },
  {
@@ -4814,6 +4863,15 @@
   ]
  },
  {
+  "translit": "Ka'b ibn al-Ashraf",
+  "arabic": "كعب بن الأشرف",
+  "category": "person",
+  "meaning": "A wealthy Jewish leader and poet in Madinah fiercely hostile to the Prophet ﷺ and Islam.",
+  "episodes": [
+   42
+  ]
+ },
+ {
   "translit": "Ka'bah",
   "arabic": "كعبة",
   "category": "place",
@@ -4838,7 +4896,8 @@
    24,
    27,
    29,
-   39
+   39,
+   42
   ]
  },
  {
@@ -5125,7 +5184,8 @@
    32,
    37,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -5491,7 +5551,17 @@
    38,
    39,
    40,
-   41
+   41,
+   42
+  ]
+ },
+ {
+  "translit": "mala'ikah",
+  "arabic": "ملائكة",
+  "category": "term",
+  "meaning": "Angels, the creations of light who obey Allah's commands and assisted the believers at Badr.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -5850,7 +5920,8 @@
    37,
    39,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -5908,6 +5979,24 @@
   ]
  },
  {
+  "translit": "muluk al-Arab",
+  "arabic": "ملوك العرب",
+  "category": "phrase",
+  "meaning": "Kings or paramount chiefs of the Arabs; phrase used by Ka'b ibn al-Ashraf to describe the slain Qurayshi leaders.",
+  "episodes": [
+   42
+  ]
+ },
+ {
+  "translit": "Munabbih ibn al-Hajjaj",
+  "arabic": "منبه بن الحجاج",
+  "category": "person",
+  "meaning": "Brother of Nabih ibn al-Hajjaj, both of whom were prominent Qurayshis killed at Badr.",
+  "episodes": [
+   42
+  ]
+ },
+ {
   "translit": "munafiq",
   "arabic": "منافق",
   "category": "term",
@@ -5926,7 +6015,8 @@
   "episodes": [
    34,
    37,
-   38
+   38,
+   42
   ]
  },
  {
@@ -5988,7 +6078,8 @@
    9,
    19,
    37,
-   41
+   41,
+   42
   ]
  },
  {
@@ -6082,6 +6173,15 @@
   "meaning": "A Prophet of God.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "Nabih ibn al-Hajjaj",
+  "arabic": "نبيه بن الحجاج",
+  "category": "person",
+  "meaning": "A Qurayshi nobleman from Banu Sahm killed at the Battle of Badr.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -6406,7 +6506,8 @@
    38,
    39,
    40,
-   41
+   41,
+   42
   ]
  },
  {
@@ -6796,7 +6897,8 @@
   "episodes": [
    13,
    15,
-   16
+   16,
+   42
   ]
  },
  {
@@ -6960,6 +7062,15 @@
   "meaning": "A valley near Badr reached during the pursuit of Kurz ibn Jabir (referred to as the First Badr).",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Safwan ibn Umayyah ibn Khalaf",
+  "arabic": "صفوان بن أمية بن خلف",
+  "category": "person",
+  "meaning": "Son of Umayyah ibn Khalaf and a future Qurayshi leader who embraced Islam after the Conquest of Makkah.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -7191,7 +7302,8 @@
    31,
    34,
    36,
-   38
+   38,
+   42
   ]
  },
  {
@@ -7357,7 +7469,8 @@
   "episodes": [
    23,
    37,
-   41
+   41,
+   42
   ]
  },
  {
@@ -8269,7 +8382,8 @@
   "episodes": [
    21,
    37,
-   41
+   41,
+   42
   ]
  },
  {
@@ -8279,6 +8393,15 @@
   "meaning": "Layla bint Abi Hathmah, an early female convert who migrated to Abyssinia with her family.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Umm al-Fadl",
+  "arabic": "أم الفضل",
+  "category": "person",
+  "meaning": "Lubabah bint al-Harith, wife of al-Abbas and one of the earliest female converts to Islam.",
+  "episodes": [
+   42
   ]
  },
  {
@@ -8439,6 +8562,15 @@
   ]
  },
  {
+  "translit": "Usamah ibn Zayd",
+  "arabic": "أسامة بن زيد",
+  "category": "person",
+  "meaning": "Son of Zayd ibn al-Harithah and Umm Ayman, deeply beloved by the Prophet ﷺ.",
+  "episodes": [
+   42
+  ]
+ },
+ {
   "translit": "Utaybah",
   "arabic": "عتيبة",
   "category": "person",
@@ -8468,7 +8600,8 @@
    18,
    22,
    23,
-   41
+   41,
+   42
   ]
  },
  {
@@ -8478,7 +8611,8 @@
   "meaning": "Early convert, companion, and third Caliph of Islam.",
   "episodes": [
    15,
-   22
+   22,
+   42
   ]
  },
  {
@@ -9247,7 +9381,8 @@
   "category": "person",
   "meaning": "One of the five leaders of Quraysh who worked to dissolve the boycott document.",
   "episodes": [
-   24
+   24,
+   42
   ]
  },
  {
@@ -9278,7 +9413,8 @@
   "category": "person",
   "meaning": "Beloved companion and adopted son of Prophet Muhammad ﷺ.",
   "episodes": [
-   15
+   15,
+   42
   ]
  },
  {
