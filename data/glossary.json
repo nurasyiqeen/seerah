@@ -40,12 +40,30 @@
   ]
  },
  {
+  "translit": "A'mir ibn al-Hadrami",
+  "arabic": "عَامِر بن الحَضْرَمِيّ",
+  "category": "person",
+  "meaning": "Father of Amr ibn al-Hadrami, who rallied the Quraysh to fight at Badr for revenge.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "A-faraghta ya Aba al-Walid",
   "arabic": "أَفَرَغْتَ يَا أَبَا الْوَلِيدِ",
   "category": "phrase",
   "meaning": "'Are you finished, O Abu al-Walid?' — Question asked by Prophet Muhammad ﷺ to Utbah ibn Rabi'ah after listening to his offers.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "a-habilti",
+  "arabic": "أهبلت",
+  "category": "phrase",
+  "meaning": "Have you gone mad / lost your mind?",
+  "episodes": [
+   41
   ]
  },
  {
@@ -73,6 +91,15 @@
   "meaning": "'Is it really him?' (asked by Abu Yasir to Huyayy regarding the Prophet ﷺ)",
   "episodes": [
    32
+  ]
+ },
+ {
+  "translit": "A-jannatun wahidatun hiya?",
+  "arabic": "أجَنَّةٌ واحِدَةٌ هِيَ؟",
+  "category": "phrase",
+  "meaning": "Is it only one Jannah?",
+  "episodes": [
+   41
   ]
  },
  {
@@ -129,7 +156,8 @@
   "episodes": [
    31,
    32,
-   33
+   33,
+   41
   ]
  },
  {
@@ -296,7 +324,8 @@
   "category": "person",
   "meaning": "The leader of the sariyyah sent to Nakhlah",
   "episodes": [
-   39
+   39,
+   41
   ]
  },
  {
@@ -316,6 +345,15 @@
   "episodes": [
    16,
    26
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Rawahah",
+  "arabic": "عبد الله بن رواحة",
+  "category": "person",
+  "meaning": "An An-sari companion and poet.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -364,6 +402,15 @@
   "episodes": [
    12,
    13
+  ]
+ },
+ {
+  "translit": "Abdur-Rahman ibn Abi Bakr",
+  "arabic": "عبد الرحمن بن أبي بكر",
+  "category": "person",
+  "meaning": "Son of Abu Bakr who fought on the side of the Quraysh at Badr before later accepting Islam.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -423,7 +470,8 @@
   "category": "person",
   "meaning": "A prominent Quraysh leader who participated in nullifying the boycott.",
   "episodes": [
-   24
+   24,
+   41
   ]
  },
  {
@@ -514,6 +562,15 @@
   ]
  },
  {
+  "translit": "Abu Dawud al-Harithi",
+  "arabic": "أَبُو دَاوُد الحَارِثِيّ",
+  "category": "person",
+  "meaning": "Companion who witnessed an angel decapitate an enemy.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Abu Dharr al-Ghifari",
   "arabic": "أبو ذر الغفاري",
   "category": "person",
@@ -529,7 +586,8 @@
   "category": "person",
   "meaning": "Abu Hudhayfah ibn Utbah, an early Companion who migrated to Abyssinia despite his father being a staunch pagan leader.",
   "episodes": [
-   22
+   22,
+   41
   ]
  },
  {
@@ -551,7 +609,8 @@
    29,
    30,
    38,
-   40
+   40,
+   41
   ]
  },
  {
@@ -624,7 +683,8 @@
   "episodes": [
    38,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -656,6 +716,15 @@
   "meaning": "Father of Dust, an affectionate kunyah given to Ali ibn Abi Talib by the Prophet ﷺ.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Abu Ubaydah al-Jarrah",
+  "arabic": "أَبُو عُبَيْدَة الجَرَّاح",
+  "category": "person",
+  "meaning": "Eminent companion who killed his disbelieving father in battle.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -797,6 +866,15 @@
   ]
  },
  {
+  "translit": "Ahl al-Bayt",
+  "arabic": "أهل البيت",
+  "category": "term",
+  "meaning": "The household of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Ahl al-Kitab",
   "arabic": "أهل الكتاب",
   "category": "term",
@@ -912,7 +990,17 @@
   "meaning": "Paternal uncle of Prophet Muhammad ﷺ.",
   "episodes": [
    15,
-   19
+   19,
+   41
+  ]
+ },
+ {
+  "translit": "Al-Akhnas ibn Shurayq",
+  "arabic": "الأخنس بن شريق",
+  "category": "person",
+  "meaning": "A leader from the Quraysh who retreated from Badr with his clan.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -1012,6 +1100,15 @@
   ]
  },
  {
+  "translit": "al-Aswad ibn Abd al-Asad",
+  "arabic": "الأسود بن عبد الأسد",
+  "category": "person",
+  "meaning": "A disbeliever who tried to breach the Muslim water reservoir at Badr and was killed by Hamza.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "al-Bara' ibn Ma'rur",
   "arabic": "البراء بن معرور",
   "category": "person",
@@ -1072,6 +1169,15 @@
   "meaning": "Wickedness, wrongdoing, or sacrilege; root word for Harb al-Fijar.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "Al-Firdaws al-A'la",
+  "arabic": "الفردوس الأعلى",
+  "category": "term",
+  "meaning": "The highest level of Paradise.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -1367,6 +1473,15 @@
   ]
  },
  {
+  "translit": "al-Mujaddir",
+  "arabic": "المجذر",
+  "category": "person",
+  "meaning": "A Muslim companion forced to kill Abu al-Bukhtari in self-defense.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "al-Murzuban",
   "arabic": "المرزبان",
   "category": "person",
@@ -1629,6 +1744,15 @@
   ]
  },
  {
+  "translit": "Al-Walid ibn Utbah",
+  "arabic": "الوليد بن عتبة",
+  "category": "person",
+  "meaning": "Son of Utbah ibn Rabi'ah, killed in duels at Badr.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "al-Zubayr ibn al-Awwam",
   "arabic": "الزُّبَيْر بن العَوَّام",
   "category": "person",
@@ -1684,7 +1808,8 @@
    22,
    26,
    27,
-   32
+   32,
+   41
   ]
  },
  {
@@ -1700,7 +1825,8 @@
    33,
    34,
    35,
-   37
+   37,
+   41
   ]
  },
  {
@@ -1725,7 +1851,8 @@
    29,
    30,
    35,
-   38
+   38,
+   41
   ]
  },
  {
@@ -1763,6 +1890,15 @@
   "meaning": "Supplication of the Prophet ﷺ: 'O Allah, if this group of Muslims is destroyed, You will not be worshipped on earth.'",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "Allahumma zalzil aqdamahum, Allahumma ar'ib qulubahum",
+  "arabic": "اللهم زلزل أقدامهم، اللهم أرعب قلوبهم",
+  "category": "phrase",
+  "meaning": "O Allah, shake their feet, O Allah, strike terror into their hearts.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -1932,7 +2068,8 @@
   "category": "person",
   "meaning": "The first idolater killed by a Muslim in the way of Allah",
   "episodes": [
-   39
+   39,
+   41
   ]
  },
  {
@@ -1959,6 +2096,15 @@
    8,
    12,
    19
+  ]
+ },
+ {
+  "translit": "An-Nadr ibn al-Harith",
+  "arabic": "النضر بن الحارث",
+  "category": "person",
+  "meaning": "A Qurayshi prisoner who mocked the Qur'an and was executed after Badr.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -1991,7 +2137,8 @@
    36,
    37,
    38,
-   40
+   40,
+   41
   ]
  },
  {
@@ -2022,6 +2169,15 @@
   ]
  },
  {
+  "translit": "Aqil ibn Abi Talib",
+  "arabic": "عقيل بن أبي طالب",
+  "category": "person",
+  "meaning": "Brother of Ali ibn Abi Talib who was captured at Badr.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "ar-Ruh",
   "arabic": "الرُّوح",
   "category": "term",
@@ -2041,6 +2197,15 @@
    29,
    33,
    38
+  ]
+ },
+ {
+  "translit": "arduha as-samawatu wal-ard",
+  "arabic": "عرضها السماوات والأرض",
+  "category": "phrase",
+  "meaning": "Whose width is as the heavens and the earth.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -2127,7 +2292,8 @@
   "category": "term",
   "meaning": "Lion of His Messenger, honorific title of Hamzah ibn Abdul Muttalib.",
   "episodes": [
-   38
+   38,
+   41
   ]
  },
  {
@@ -2136,7 +2302,8 @@
   "category": "term",
   "meaning": "Lion of Allah, honorific title bestowed upon Hamzah ibn Abdul Muttalib.",
   "episodes": [
-   38
+   38,
+   41
   ]
  },
  {
@@ -2166,7 +2333,8 @@
    19,
    22,
    23,
-   35
+   35,
+   41
   ]
  },
  {
@@ -2176,6 +2344,15 @@
   "meaning": "The Prophet's request for advice: 'Give me your advice, O people.'",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "Asim ibn Thabit",
+  "arabic": "عاصم بن ثابت",
+  "category": "person",
+  "meaning": "Companion instructed to execute Uqbah ibn Abi Mu'ayt.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -2264,6 +2441,15 @@
   ]
  },
  {
+  "translit": "Awf ibn al-Harith",
+  "arabic": "عوف بن الحارث",
+  "category": "person",
+  "meaning": "An An-sari companion who stepped forward initially for the duels.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Aws",
   "arabic": "أَوْس",
   "category": "tribe",
@@ -2312,6 +2498,24 @@
   ]
  },
  {
+  "translit": "Ayna mali ya khabith?",
+  "arabic": "أَيْنَ مَالِي يَا خَبِيثُ؟",
+  "category": "phrase",
+  "meaning": "Where is my wealth, you scoundrel?",
+  "episodes": [
+   41
+  ]
+ },
+ {
+  "translit": "az-Zubayr ibn al-Awwam",
+  "arabic": "الزُّبَيْر بن العَوَّام",
+  "category": "person",
+  "meaning": "A brave young companion known for his skill with the sword.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Bab Bani Shaybah",
   "arabic": "باب بني شيبة",
   "category": "place",
@@ -2338,7 +2542,8 @@
    23,
    38,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -2436,7 +2641,8 @@
    17,
    20,
    24,
-   29
+   29,
+   41
   ]
  },
  {
@@ -2513,6 +2719,15 @@
   "meaning": "The Qurayshi clan traditionally entrusted with the keys and custody of the Ka'bah.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Bani Zuhrah",
+  "arabic": "بني زهرة",
+  "category": "tribe",
+  "meaning": "A clan of the Quraysh.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -2602,7 +2817,8 @@
    37,
    38,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -2630,6 +2846,15 @@
   "meaning": "Chief of Banu Sa'sa'ah who demanded political succession in exchange for allegiance.",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "bi'idhnillah",
+  "arabic": "بإذن الله",
+  "category": "phrase",
+  "meaning": "By the permission of Allah.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -2675,7 +2900,8 @@
    20,
    36,
    37,
-   40
+   40,
+   41
   ]
  },
  {
@@ -3048,7 +3274,8 @@
    23,
    28,
    30,
-   40
+   40,
+   41
   ]
  },
  {
@@ -3156,6 +3383,15 @@
   "meaning": "Persia or the Sasanian Persian Empire.",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "fastajaba lakum",
+  "arabic": "فَاسْتَجَابَ لَكُمْ",
+  "category": "phrase",
+  "meaning": "And He answered you.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -3477,6 +3713,15 @@
   ]
  },
  {
+  "translit": "Hal wajadtum ma wa'adakum Rabbukum haqqa? Fa-inni wajadtu ma wa'adani Rabbi haqqa",
+  "arabic": "هل وجدتم ما وعدكم ربكم حقا؟ فإني وجدت ما وعدني ربي حقا",
+  "category": "phrase",
+  "meaning": "Have you found what your Lord promised you to be true? For I have found what my Lord promised me to be true.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Halah bint Khuwaylid",
   "arabic": "هالة بنت خويلد",
   "category": "person",
@@ -3538,7 +3783,8 @@
    29,
    35,
    38,
-   39
+   39,
+   41
   ]
  },
  {
@@ -3579,6 +3825,15 @@
   "meaning": "The Sacrilegious War fought between Hawazin and Quraysh during sacred months.",
   "episodes": [
    12
+  ]
+ },
+ {
+  "translit": "Harithah ibn Suraqah",
+  "arabic": "حارثة بن سراقة",
+  "category": "person",
+  "meaning": "A young Muslim martyr at Badr.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -3634,6 +3889,15 @@
   "meaning": "An Ansar companion and famed poet of the Prophet ﷺ who witnessed the Jewish monk's declaration in Madinah as a child.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "Hatib ibn Abi Balta'ah",
+  "arabic": "حاطب بن أبي بلتعة",
+  "category": "person",
+  "meaning": "A companion who leaked information to Quraysh but was forgiven because he fought at Badr.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -3825,6 +4089,15 @@
   ]
  },
  {
+  "translit": "Hunayn",
+  "arabic": "حنين",
+  "category": "place",
+  "meaning": "Location of the Battle of Hunayn.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Huyayy ibn Akhtab",
   "arabic": "حيي بن أخطب",
   "category": "person",
@@ -3841,7 +4114,8 @@
   "episodes": [
    3,
    15,
-   19
+   19,
+   41
   ]
  },
  {
@@ -3850,7 +4124,8 @@
   "category": "person",
   "meaning": "Satan/Devil, leader of the disbelieving jinn.",
   "episodes": [
-   26
+   26,
+   41
   ]
  },
  {
@@ -3980,7 +4255,8 @@
    22,
    27,
    32,
-   34
+   34,
+   41
   ]
  },
  {
@@ -4047,6 +4323,24 @@
   ]
  },
  {
+  "translit": "Innaha jinanun kathirah, wa-innabnaki asabal-Firdaws al-A'la",
+  "arabic": "إنها جنان كثيرة وإن ابنك أصاب الفردوس الأعلى",
+  "category": "phrase",
+  "meaning": "Indeed there are many gardens, and your son has attained Al-Firdaws al-A'la.",
+  "episodes": [
+   41
+  ]
+ },
+ {
+  "translit": "Innahu shahida Badran, wa-ma yudrika la'allallaha-ttala'a 'ala ahli Badrin fa-qala: I'malu ma shi'tum fa-qad ghafartu lakum",
+  "arabic": "إنه شهد بدرا، وما يدريك لعل الله اطلع على أهل بدر فقال اعملوا ما شئتم فقد غفرت لكم",
+  "category": "phrase",
+  "meaning": "He witnessed Badr, and what makes you know, perhaps Allah looked upon the people of Badr and said: Do whatever you wish, for I have forgiven you.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Innallaha ma'ana",
   "arabic": "إن الله معنا",
   "category": "phrase",
@@ -4071,6 +4365,15 @@
   "meaning": "Indeed, Allah gives you a choice",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Innama qatalahu malak",
+  "arabic": "إِنَّمَا قَتَلَهُ مَلَكٌ",
+  "category": "phrase",
+  "meaning": "Verily, an angel killed him.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -4104,7 +4407,8 @@
    34,
    37,
    38,
-   40
+   40,
+   41
   ]
  },
  {
@@ -4228,7 +4532,8 @@
    21,
    28,
    32,
-   36
+   36,
+   41
   ]
  },
  {
@@ -4360,7 +4665,17 @@
    27,
    31,
    33,
-   35
+   35,
+   41
+  ]
+ },
+ {
+  "translit": "Jannat al-Firdaws",
+  "arabic": "جنة الفردوس",
+  "category": "term",
+  "meaning": "Paradise of Firdaws.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -4421,7 +4736,8 @@
    21,
    26,
    27,
-   37
+   37,
+   41
   ]
  },
  {
@@ -4550,7 +4866,8 @@
   "meaning": "A disbeliever (plural: kuffar)",
   "episodes": [
    18,
-   36
+   36,
+   41
   ]
  },
  {
@@ -4753,7 +5070,8 @@
   "category": "tribe",
   "meaning": "Arab tribe near Makkah that Quraysh feared would attack in their absence.",
   "episodes": [
-   40
+   40,
+   41
   ]
  },
  {
@@ -4806,7 +5124,8 @@
    31,
    32,
    37,
-   40
+   40,
+   41
   ]
  },
  {
@@ -4822,7 +5141,8 @@
    21,
    37,
    38,
-   40
+   40,
+   41
   ]
  },
  {
@@ -4883,6 +5203,24 @@
   ]
  },
  {
+  "translit": "La ilaha illallah",
+  "arabic": "لا إله إلا الله",
+  "category": "phrase",
+  "meaning": "There is no god but Allah.",
+  "episodes": [
+   41
+  ]
+ },
+ {
+  "translit": "La najawtu in naja",
+  "arabic": "لا نجوت إن نجا",
+  "category": "phrase",
+  "meaning": "I shall not be saved if he is saved.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "La tahzan",
   "arabic": "لا تحزن",
   "category": "phrase",
@@ -4907,6 +5245,15 @@
   "meaning": "A usurper who temporarily took control of the Yemeni kingdom during a period of civil war.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Lam ara mithla al-yawmi 'ajaban. Farru minhu kan-nisa'",
+  "arabic": "لم أر مثل اليوم عجبا. فروا منه كالنساؤ",
+  "category": "phrase",
+  "meaning": "I have never seen anything like today's wonder. They fled from it like women.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -5007,7 +5354,8 @@
    19,
    26,
    27,
-   30
+   30,
+   41
   ]
  },
  {
@@ -5142,7 +5490,8 @@
    37,
    38,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -5237,6 +5586,15 @@
   ]
  },
  {
+  "translit": "mashallah",
+  "arabic": "مَا شَاءَ اللَّهُ",
+  "category": "phrase",
+  "meaning": "As Allah has willed.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "mashsha'in bi-namim",
   "arabic": "مشاء بنميم",
   "category": "term",
@@ -5255,7 +5613,8 @@
    27,
    32,
    35,
-   38
+   38,
+   41
   ]
  },
  {
@@ -5326,6 +5685,15 @@
   ]
  },
  {
+  "translit": "Mihja'",
+  "arabic": "مهجع",
+  "category": "person",
+  "meaning": "Freed slave of Umar ibn al-Khattab and the first Muslim martyr at Badr.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Mikal",
   "arabic": "مِيكَال",
   "category": "person",
@@ -5372,6 +5740,24 @@
   ]
  },
  {
+  "translit": "Mu'adh ibn Afra'",
+  "arabic": "مُعَاذ بن عَفْرَاء",
+  "category": "person",
+  "meaning": "Young companion who participated in striking Abu Jahl.",
+  "episodes": [
+   41
+  ]
+ },
+ {
+  "translit": "Mu'adh ibn Amr ibn al-Jamuh",
+  "arabic": "مُعَاذ بْن عَمْرِو بْن الْجَمُوحِ",
+  "category": "person",
+  "meaning": "Young companion who participated in striking Abu Jahl.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Mu'awiyah",
   "arabic": "مُعَاوِيَة",
   "category": "person",
@@ -5381,12 +5767,30 @@
   ]
  },
  {
+  "translit": "Mu'awwidh ibn al-Harith",
+  "arabic": "معوذ بن الحارث",
+  "category": "person",
+  "meaning": "An An-sari companion.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "mu'tad",
   "arabic": "معتد",
   "category": "term",
   "meaning": "A transgressor; one who exceeds proper bounds.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "mubarazah",
+  "arabic": "مبارزة",
+  "category": "term",
+  "meaning": "Pre-battle single combat duels.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -5445,7 +5849,8 @@
    35,
    37,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -5509,7 +5914,8 @@
   "meaning": "A hypocrite; someone outwardly displaying piety while inwardly corrupt.",
   "episodes": [
    33,
-   36
+   36,
+   41
   ]
  },
  {
@@ -5549,7 +5955,8 @@
   "episodes": [
    22,
    28,
-   31
+   31,
+   41
   ]
  },
  {
@@ -5580,7 +5987,8 @@
    3,
    9,
    19,
-   37
+   37,
+   41
   ]
  },
  {
@@ -5608,6 +6016,15 @@
   "meaning": "Arabized Arabs; refers to the lineage of Ismail (AS) who adopted the Arabic language.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "mustajab",
+  "arabic": "مستجاب",
+  "category": "term",
+  "meaning": "Answered (regarding du'a).",
+  "episodes": [
+   41
   ]
  },
  {
@@ -5733,7 +6150,8 @@
   "category": "term",
   "meaning": "Hypocrisy in faith.",
   "episodes": [
-   34
+   34,
+   41
   ]
  },
  {
@@ -5837,12 +6255,30 @@
   ]
  },
  {
+  "translit": "Qala innaka minal-munzarin",
+  "arabic": "قَالَ فَإِنَّكَ مِنَ الْمُنظَرِينَ",
+  "category": "phrase",
+  "meaning": "He said: Indeed, you are of those given respite.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Qala inni Abdullahi ataniyal-kitaba wa-ja'alani nabiyya",
   "arabic": "قَالَ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا",
   "category": "phrase",
   "meaning": "He [Jesus] said: Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet (Quran 19:30).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Qatadah",
+  "arabic": "قَتَادَة",
+  "category": "person",
+  "meaning": "Companion whose eye was healed by the Prophet ﷺ at Badr.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -5887,6 +6323,15 @@
   ]
  },
  {
+  "translit": "Qubath ibn Ashyam",
+  "arabic": "قُبَاث بن أَشْيَم",
+  "category": "person",
+  "meaning": "Companion who observed the Quraysh fleeing Badr and later accepted Islam.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Qul",
   "arabic": "قُلْ",
   "category": "term",
@@ -5902,6 +6347,15 @@
   "meaning": "Stand up, O father of dust! (affectionate words spoken by the Prophet ﷺ to Ali).",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Qumu ila jannatin arduha as-samawatu wal-ard",
+  "arabic": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالأَرْضُ",
+  "category": "phrase",
+  "meaning": "Rise up to a Paradise whose width is the heavens and the earth.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -5951,7 +6405,8 @@
    37,
    38,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -5966,6 +6421,15 @@
    12,
    20,
    29
+  ]
+ },
+ {
+  "translit": "Rabbi anzhirni ila yawmi yub'athun",
+  "arabic": "رَبِّ فَأَنظِرْنِي إِلَىٰ يَوْمِ يُبْعَثُونَ",
+  "category": "phrase",
+  "meaning": "My Lord, give me respite until the Day they are resurrected.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -6085,7 +6549,8 @@
    29,
    31,
    34,
-   38
+   38,
+   41
   ]
  },
  {
@@ -6135,6 +6600,15 @@
    28,
    33,
    40
+  ]
+ },
+ {
+  "translit": "radiyallahu anhum ajma'in",
+  "arabic": "رضي الله عنهم أجمعين",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with all of them.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -6265,7 +6739,17 @@
    33,
    34,
    37,
-   38
+   38,
+   41
+  ]
+ },
+ {
+  "translit": "raḍiyallāhu 'anh",
+  "arabic": "رضي الله عنه",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -6342,7 +6826,8 @@
    15,
    24,
    38,
-   39
+   39,
+   41
   ]
  },
  {
@@ -6494,7 +6979,8 @@
    35,
    37,
    39,
-   40
+   40,
+   41
   ]
  },
  {
@@ -6503,7 +6989,8 @@
   "category": "term",
   "meaning": "An individual Companion of Prophet Muhammad ﷺ.",
   "episodes": [
-   28
+   28,
+   41
   ]
  },
  {
@@ -6634,7 +7121,8 @@
   "meaning": "A military expedition dispatched by the Prophet ﷺ without his personal participation.",
   "episodes": [
    38,
-   39
+   39,
+   41
   ]
  },
  {
@@ -6755,6 +7243,15 @@
   ]
  },
  {
+  "translit": "Shahat al-wujuh",
+  "arabic": "شاهَتِ الْوُجُوهُ",
+  "category": "phrase",
+  "meaning": "May faces be disfigured.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "shahid",
   "arabic": "شَهِيد",
   "category": "term",
@@ -6859,7 +7356,8 @@
   "meaning": "A chieftain of Quraysh killed at Badr",
   "episodes": [
    23,
-   37
+   37,
+   41
   ]
  },
  {
@@ -6890,7 +7388,8 @@
    18,
    23,
    29,
-   40
+   40,
+   41
   ]
  },
  {
@@ -7020,7 +7519,17 @@
    33,
    35,
    37,
-   40
+   40,
+   41
+  ]
+ },
+ {
+  "translit": "Subḥānahu wa-Taʿālā",
+  "arabic": "سُبْحَانَهُ وَتَعَالَى",
+  "category": "phrase",
+  "meaning": "Glorified and Exalted is He.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -7141,6 +7650,15 @@
   ]
  },
  {
+  "translit": "Surah al-Anfal",
+  "arabic": "سورة الأنفال",
+  "category": "term",
+  "meaning": "The eighth chapter of the Qur'an.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Surah al-Baqarah",
   "arabic": "سُورَة البَقَرَة",
   "category": "term",
@@ -7254,7 +7772,8 @@
   "category": "person",
   "meaning": "A skilled horseman from Banu Mudlij/Jush'um who pursued the Prophet ﷺ for the bounty.",
   "episodes": [
-   31
+   31,
+   41
   ]
  },
  {
@@ -7649,7 +8168,17 @@
   "category": "person",
   "meaning": "Cousin of the Prophet ﷺ and commander of the second military expedition in Islam.",
   "episodes": [
-   38
+   38,
+   41
+  ]
+ },
+ {
+  "translit": "Ubaydah ibn Sa'id ibn al-As",
+  "arabic": "عبيدة بن سعيد بن العاص",
+  "category": "person",
+  "meaning": "A heavily armored disbeliever killed by az-Zubayr ibn al-Awwam at Badr.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -7701,7 +8230,8 @@
    23,
    29,
    31,
-   40
+   40,
+   41
   ]
  },
  {
@@ -7711,6 +8241,15 @@
   "meaning": "Chieftain of Quraysh and former master who tortured Bilal.",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "Umayr ibn al-Humam",
+  "arabic": "عمير بن الحمام",
+  "category": "person",
+  "meaning": "A companion who joyfully rushed into battle at Badr after hearing about Paradise.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -7729,7 +8268,8 @@
   "meaning": "A chief of Quraysh who tortured Bilal ibn Rabah",
   "episodes": [
    21,
-   37
+   37,
+   41
   ]
  },
  {
@@ -7748,6 +8288,15 @@
   "meaning": "Mother of the Believers; a title given to each wife of the Prophet ﷺ.",
   "episodes": [
    36
+  ]
+ },
+ {
+  "translit": "Umm Harithah",
+  "arabic": "أم حارثة",
+  "category": "person",
+  "meaning": "Mother of Harithah ibn Suraqah.",
+  "episodes": [
+   41
   ]
  },
  {
@@ -7858,7 +8407,8 @@
    18,
    23,
    24,
-   40
+   40,
+   41
   ]
  },
  {
@@ -7917,7 +8467,8 @@
    17,
    18,
    22,
-   23
+   23,
+   41
   ]
  },
  {
@@ -7986,6 +8537,15 @@
   ]
  },
  {
+  "translit": "Wa Amrah",
+  "arabic": "وا عمراه",
+  "category": "phrase",
+  "meaning": "Alas, Amr!",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Wa lan nushrika bi-Rabbina ahada",
   "arabic": "وَلَن نُّشْرِكَ بِرَبِّنَا أَحَدًا",
   "category": "phrase",
@@ -8010,6 +8570,15 @@
   "meaning": "May Allah send blessings, peace, and grace upon our Prophet Muhammad and upon all his family and companions.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Wa waladah",
+  "arabic": "وا ولداه",
+  "category": "phrase",
+  "meaning": "Alas, my son!",
+  "episodes": [
+   41
   ]
  },
  {
@@ -8199,7 +8768,8 @@
   "category": "phrase",
   "meaning": "May the peace, blessings, and mercy of Allah be upon our Prophet Muhammad, his family, and all his companions.",
   "episodes": [
-   26
+   26,
+   41
   ]
  },
  {
@@ -8259,6 +8829,15 @@
   ]
  },
  {
+  "translit": "wal-i'adhubillah",
+  "arabic": "والعياذ بالله",
+  "category": "phrase",
+  "meaning": "And we seek refuge in Allah from that.",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "wal-iyadhu billah",
   "arabic": "وَالْعِيَاذُ بِاللَّهِ",
   "category": "phrase",
@@ -8305,7 +8884,8 @@
    32,
    33,
    35,
-   40
+   40,
+   41
   ]
  },
  {
@@ -8345,7 +8925,8 @@
    29,
    31,
    33,
-   38
+   38,
+   41
   ]
  },
  {
@@ -8397,6 +8978,15 @@
   ]
  },
  {
+  "translit": "Ya Aba al-Bukhtari",
+  "arabic": "يا أبا البختري",
+  "category": "phrase",
+  "meaning": "O Abu al-Bukhtari!",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "ya Hamzah",
   "arabic": "يا حمزة",
   "category": "phrase",
@@ -8415,6 +9005,15 @@
   ]
  },
  {
+  "translit": "Ya Quraysh",
+  "arabic": "يا قريش",
+  "category": "phrase",
+  "meaning": "O Quraysh!",
+  "episodes": [
+   41
+  ]
+ },
+ {
   "translit": "Ya Quraysh, ya Quraysh!",
   "arabic": "يَا قُرَيْشُ يَا قُرَيْشُ",
   "category": "phrase",
@@ -8430,6 +9029,24 @@
   "meaning": "O Messenger of Allah.",
   "episodes": [
    29
+  ]
+ },
+ {
+  "translit": "ya Umar",
+  "arabic": "يا عمر",
+  "category": "phrase",
+  "meaning": "O Umar!",
+  "episodes": [
+   41
+  ]
+ },
+ {
+  "translit": "Ya Umma Harithah",
+  "arabic": "يا أم حارثة",
+  "category": "phrase",
+  "meaning": "O mother of Harithah!",
+  "episodes": [
+   41
   ]
  },
  {
@@ -8559,7 +9176,8 @@
    15,
    16,
    23,
-   27
+   27,
+   41
   ]
  },
  {
