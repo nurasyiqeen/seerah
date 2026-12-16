@@ -714,16 +714,24 @@
    "Ka'b ibn al-Ashraf's Treachery and the Army's Return"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 43,
   "id": "kffqQ0-s224",
-  "title": "The Prisoners of Badr",
-  "duration": 2014,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Prisoners of Badr, Divine Counsel, and the Aftermath of Victory",
+  "duration": 2013,
+  "overview": "Following the decisive victory at the Battle of Badr, the Prophet Muhammad ﷺ and his companions faced unprecedented decisions regarding spoils of war and prisoners. This episode detail the execution of two key oppressors, the dispute and Quranic ruling on spoils, the compassionate yet firm handling of captives, and divine revelation addressing the ransom decision and secret believers who fought for Quraysh.",
+  "chapters": [
+   "Executions of Badr's Chief Oppressors and the Ruling on Spoils",
+   "The Captives' Journey: Jubayr ibn Mut'im and al-Abbas",
+   "Consultation on the Prisoners: Abu Bakr vs. Umar",
+   "Ransom Terms and the Story of Abu al-As ibn Rabi'",
+   "Divine Reprimand and al-Najashi's Humility in Abyssinia",
+   "The Fate of those Who Fought for Quraysh Despite Believing"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 44,
