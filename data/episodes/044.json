@@ -1328,5 +1328,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (97% of lines)"
+ "timing_source": "youtube-captions (97% of lines)",
+ "review": [
+  {
+   "q": "What motivated [[Umayr ibn Wahb|عمير بن وهب]] to plot to assassinate the Prophet ﷺ?",
+   "a": "He was prompted by [[Safwan ibn Umayyah|صفوان بن أمية]], who offered to pay off his debts and care for his family after the [[Quraysh|قريش]] defeat at [[Badr|بدر]].",
+   "chapter": 0
+  },
+  {
+   "q": "How did the Prophet ﷺ confirm his prophethood to [[Umayr ibn Wahb|عمير بن وهب]] in Madinah?",
+   "a": "The Prophet ﷺ miraculously recounted the secret, private conversation that [[Umayr ibn Wahb|عمير بن وهب]] had shared with [[Safwan ibn Umayyah|صفوان بن أمية]] in Makkah.",
+   "chapter": 1
+  },
+  {
+   "q": "What was the result of [[Umayr ibn Wahb|عمير بن وهب]] returning to Makkah after his conversion?",
+   "a": "He began preaching openly and successfully invited many of the people of Makkah to [[Islam|الإسلام]].",
+   "chapter": 2
+  },
+  {
+   "q": "Why was [[Zaynab|زينب]] attacked by [[Habbar ibn al-Aswad|هبار بن الأسود]] during her [[hijrah|هجرة]]?",
+   "a": "He and others from [[Quraysh|قريش]] attacked her camel, causing her to fall and sustain injuries, effectively obstructing her peaceful journey to Madinah.",
+   "chapter": 3
+  },
+  {
+   "q": "What role did [[Abu Sufyan|أبو سفيان]] play regarding the migration of [[Zaynab|زينب]]?",
+   "a": "He intervened to delay her public departure to save face for [[Quraysh|قريش]], which allowed her to eventually complete the journey secretly.",
+   "chapter": 3
+  },
+  {
+   "q": "How did the atmosphere in Madinah change following the victory at [[Badr|بدر]]?",
+   "a": "The [[munafiqin|منافقين]] became more active in their secret opposition, and the treachery of the Jewish tribes began to surface.",
+   "chapter": 4
+  },
+  {
+   "q": "What major lesson does the story of [[Umayr ibn Wahb|عمير بن وهب]] provide regarding the heart?",
+   "a": "It teaches that true guidance can transform even the hardest heart, turning a bitter enemy who intended to commit murder into a dedicated believer.",
+   "chapter": 1
+  }
+ ]
 }

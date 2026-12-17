@@ -719,28 +719,36 @@
  {
   "n": 43,
   "id": "kffqQ0-s224",
-  "title": "The Prisoners of Badr, Divine Counsel, and the Aftermath of Victory",
+  "title": "Aftermath of Badr: Captives, Spoils, and Divine Guidance",
   "duration": 2013,
-  "overview": "Following the decisive victory at the Battle of Badr, the Prophet Muhammad ﷺ and his companions faced unprecedented decisions regarding spoils of war and prisoners. This episode detail the execution of two key oppressors, the dispute and Quranic ruling on spoils, the compassionate yet firm handling of captives, and divine revelation addressing the ransom decision and secret believers who fought for Quraysh.",
+  "overview": "This episode details the immediate aftermath of the Battle of Badr, including the execution of two notorious oppressors and the divine resolution regarding the distribution of spoils of war. It explores the Prophet's ﷺ consultation with Abu Bakr and Umar regarding the fate of the prisoners, the ransom arrangements made, and the subsequent Qur'anic revelations reprimanding the choice of ransom over initial decisiveness. Additionally, the lecture covers King al-Najashi's humble reaction in Abyssinia to the Muslim victory and the divine condemnation of those who fought against the Muslims at Badr despite claiming belief in Islam.",
   "chapters": [
-   "Executions of Badr's Chief Oppressors and the Ruling on Spoils",
-   "The Captives' Journey: Jubayr ibn Mut'im and al-Abbas",
-   "Consultation on the Prisoners: Abu Bakr vs. Umar",
-   "Ransom Terms and the Story of Abu al-As ibn Rabi'",
-   "Divine Reprimand and al-Najashi's Humility in Abyssinia",
-   "The Fate of those Who Fought for Quraysh Despite Believing"
+   "Execution of Transgressors: Uqbah and An-Nadr",
+   "The Ruling on the Spoils of War",
+   "Recitation of Surah at-Tur and al-Abbas's Bound Ropes",
+   "Consultation on the Captives: Abu Bakr and Umar",
+   "Ransoming Abu al-As and Divine Reprimand",
+   "News Reaches Abyssinia: al-Najashi's Humility",
+   "Condemnation of those who Fought Believers despite Faith"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 44,
   "id": "GQnmdPyq9lc",
-  "title": "Umayr ibn Wahb Accepts Islam",
-  "duration": 1557,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Assassination Attempt on the Prophet ﷺ and the Hijrah of Zaynab",
+  "duration": 1556,
+  "overview": "This episode covers the events shortly after the Battle of Badr, detailing the failed assassination attempt on the Prophet Muhammad ﷺ by Umayr ibn Wahb which led to his dramatic conversion to Islam. It also discusses the migration of the Prophet's daughter Zaynab from Makkah to Madinah, the rising prominence of hypocrisy among the munafiqin, and the brewing tensions with the Jewish tribes of Madinah.",
+  "chapters": [
+   "The Assassination Plot of Umayr ibn Wahb",
+   "Umayr ibn Wahb Arrested and Embraces Islam",
+   "Umayr's Return to Makkah and Conversion of Safwan",
+   "The Hijrah of Zaynab bint Muhammad ﷺ",
+   "Rise of Hypocrisy and Tensions with Jewish Tribes"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 45,

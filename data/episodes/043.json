@@ -1736,5 +1736,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Why did the Prophet ﷺ order the execution of [[Uqbah ibn Abi Mu'ayt|عقبة بن أبي معيط]] and [[An-Nadr ibn al-Harith|النضر بن الحارث]] after [[Badr|بدر]]?",
+   "a": "They were among the most severe persecutors of Islam in [[Makkah|مكة]], with [[Uqbah|عقبة]] having placed animal filth on the Prophet ﷺ and [[An-Nadr|النضر]] having distracted people from the Qur'an.",
+   "chapter": 0
+  },
+  {
+   "q": "What did Surah al-Anfal (8:1) establish regarding the weapons and armor captured at [[Badr|بدر]]?",
+   "a": "It declared that all [[anfal|أنفال]] (spoils) belong to Allah and His Messenger ﷺ to distribute, settling disputes among the companions.",
+   "chapter": 1
+  },
+  {
+   "q": "What caused [[Jubayr ibn Mut'im|جبير بن مطعم]] to embrace Islam while held captive?",
+   "a": "He listened to the Prophet ﷺ recite [[at-Tur|الطور]] during [[Salat al-Maghrib|صلاة المغرب]], and its divine eloquence deeply affected his heart.",
+   "chapter": 2
+  },
+  {
+   "q": "Whose advice regarding the captives did the Prophet ﷺ ultimately choose, and what were some of the ransom conditions set?",
+   "a": "The Prophet ﷺ chose [[Abu Bakr|أبو بكر]]'s advice to accept ransom, which included financial payment, non-aggression pledges, or teaching ten Muslims to read and write.",
+   "chapter": 3
+  },
+  {
+   "q": "What revelation was sent down concerning the decision to accept ransom instead of executing the captive leaders?",
+   "a": "Surah al-Anfal (8:67) was revealed reprimanding the choice of ransom, aligning with [[Umar ibn al-Khattab|عمر بن الخطاب]]'s earlier counsel.",
+   "chapter": 4
+  },
+  {
+   "q": "How did King [[al-Najashi|النجاشي]] of [[al-Habashah|الحبشة]] react when he received news of the victory at [[Badr|بدر]]?",
+   "a": "He sat on the bare ground wearing tattered clothes to show extreme humility as an act of [[shukr|شكر]] for the blessing.",
+   "chapter": 5
+  },
+  {
+   "q": "Why were the five young Qurayshi men who fought at [[Badr|بدر]] against the Muslims condemned to [[Jahannam|جهنم]]?",
+   "a": "Their claim of being [[mustad'afin fil-ard|مستضعفين في الأرض]] was rejected because they actively fought against believers and failed to perform [[Hijrah|هجرة]] when able.",
+   "chapter": 6
+  }
+ ]
 }
