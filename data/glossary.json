@@ -456,6 +456,15 @@
   ]
  },
  {
+  "translit": "Abshiru",
+  "arabic": "أبشروا",
+  "category": "phrase",
+  "meaning": "Rejoice; receive glad tidings.",
+  "episodes": [
+   44
+  ]
+ },
+ {
   "translit": "abtar",
   "arabic": "أبتر",
   "category": "term",
@@ -480,7 +489,8 @@
   "category": "person",
   "meaning": "Son-in-law of Prophet Muhammad ﷺ and husband of Zaynab",
   "episodes": [
-   43
+   43,
+   44
   ]
  },
  {
@@ -660,7 +670,8 @@
    40,
    41,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -745,7 +756,8 @@
    39,
    40,
    41,
-   42
+   42,
+   44
   ]
  },
  {
@@ -1957,7 +1969,8 @@
    34,
    35,
    37,
-   41
+   41,
+   44
   ]
  },
  {
@@ -2307,7 +2320,8 @@
    38,
    40,
    41,
-   42
+   42,
+   44
   ]
  },
  {
@@ -2504,7 +2518,17 @@
    22,
    23,
    35,
-   41
+   41,
+   44
+  ]
+ },
+ {
+  "translit": "Ashhadu annaka Rasulullah",
+  "arabic": "أَشْهَدُ أَنَّكَ رَسُولُ اللَّهِ",
+  "category": "phrase",
+  "meaning": "I bear witness that you are the Messenger of Allah.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -2725,7 +2749,8 @@
    39,
    40,
    41,
-   43
+   43,
+   44
   ]
  },
  {
@@ -3069,7 +3094,8 @@
    32,
    35,
    37,
-   38
+   38,
+   44
   ]
  },
  {
@@ -3204,6 +3230,15 @@
   "meaning": "weak narration status",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "da'wah",
+  "arabic": "دعوة",
+  "category": "term",
+  "meaning": "Inviting people to the truth and to the religion of Islam.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -3753,6 +3788,15 @@
   ]
  },
  {
+  "translit": "Ghazwat Qaynuqa'",
+  "arabic": "غزوة قينقاع",
+  "category": "event",
+  "meaning": "The first military confrontation between the Muslims and the Jewish tribe of Banu Qaynuqa'.",
+  "episodes": [
+   44
+  ]
+ },
+ {
   "translit": "Ghazwat Waddan",
   "arabic": "غَزْوَة وَدَّان",
   "category": "event",
@@ -3798,6 +3842,15 @@
    21,
    24,
    26
+  ]
+ },
+ {
+  "translit": "Habbar ibn al-Aswad",
+  "arabic": "هبار بن الأسود",
+  "category": "person",
+  "meaning": "A Qurayshi man who attacked Zaynab's camel during her migration.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -4098,6 +4151,15 @@
   ]
  },
  {
+  "translit": "Hawwin 'alayk",
+  "arabic": "هون عليك",
+  "category": "phrase",
+  "meaning": "Calm down; take it easy.",
+  "episodes": [
+   44
+  ]
+ },
+ {
   "translit": "Hawwin 'alayka ya Aba Bakr, innallaha ma'ana",
   "arabic": "هَوِّنْ عَلَيْكَ يَا أَبَا بَكْرٍ إِنَّ اللَّهَ مَعَنَا",
   "category": "phrase",
@@ -4162,7 +4224,8 @@
    39,
    40,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -4610,7 +4673,8 @@
    38,
    40,
    41,
-   43
+   43,
+   44
   ]
  },
  {
@@ -4736,7 +4800,8 @@
    28,
    32,
    36,
-   41
+   41,
+   44
   ]
  },
  {
@@ -5305,7 +5370,8 @@
   "meaning": "Arab tribe near Makkah that Quraysh feared would attack in their absence.",
   "episodes": [
    40,
-   41
+   41,
+   44
   ]
  },
  {
@@ -5361,7 +5427,8 @@
    40,
    41,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -5446,6 +5513,15 @@
   "meaning": "There is no god but Allah.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "La khayra fil-'ayshi ba'dahum",
+  "arabic": "لا خير في العيش بعدهم",
+  "category": "phrase",
+  "meaning": "There is no good in living after them.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -5593,7 +5669,8 @@
    27,
    30,
    41,
-   43
+   43,
+   44
   ]
  },
  {
@@ -5731,7 +5808,8 @@
    40,
    41,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -6100,7 +6178,8 @@
    39,
    40,
    41,
-   42
+   42,
+   44
   ]
  },
  {
@@ -6133,7 +6212,8 @@
    29,
    31,
    32,
-   40
+   40,
+   44
   ]
  },
  {
@@ -6195,7 +6275,8 @@
    34,
    37,
    38,
-   42
+   42,
+   44
   ]
  },
  {
@@ -6449,7 +6530,8 @@
   "meaning": "Hypocrisy in faith.",
   "episodes": [
    34,
-   41
+   41,
+   44
   ]
  },
  {
@@ -6715,7 +6797,8 @@
    40,
    41,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -7069,7 +7152,8 @@
    37,
    38,
    41,
-   43
+   43,
+   44
   ]
  },
  {
@@ -7290,6 +7374,15 @@
   "meaning": "A valley near Badr reached during the pursuit of Kurz ibn Jabir (referred to as the First Badr).",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Safwan ibn Umayyah",
+  "arabic": "صفوان بن أمية",
+  "category": "person",
+  "meaning": "A disbelieving leader of Quraysh who financed Umayr's assassination plot.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -7573,7 +7666,8 @@
    22,
    24,
    33,
-   35
+   35,
+   44
   ]
  },
  {
@@ -8606,7 +8700,8 @@
    31,
    40,
    41,
-   43
+   43,
+   44
   ]
  },
  {
@@ -8633,7 +8728,8 @@
   "category": "person",
   "meaning": "Quraysh scout sent to estimate the Muslim force at Badr.",
   "episodes": [
-   40
+   40,
+   44
   ]
  },
  {
@@ -8865,7 +8961,8 @@
    23,
    41,
    42,
-   43
+   43,
+   44
   ]
  },
  {
@@ -9189,6 +9286,15 @@
   ]
  },
  {
+  "translit": "Wahb",
+  "arabic": "وهب",
+  "category": "person",
+  "meaning": "Son of Umayr ibn Wahb, captured as a prisoner of war at Badr.",
+  "episodes": [
+   44
+  ]
+ },
+ {
   "translit": "Wahriz",
   "arabic": "وهرز",
   "category": "person",
@@ -9283,7 +9389,17 @@
    33,
    35,
    40,
-   41
+   41,
+   44
+  ]
+ },
+ {
+  "translit": "Wallahi lan ukallimaka abadan",
+  "arabic": "وَاللَّهِ لَنْ أُكَلِّمَكَ أَبَدًا",
+  "category": "phrase",
+  "meaning": "By Allah, I will never speak to you again.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -9302,6 +9418,15 @@
   "meaning": "'I swear by Allah that Allah did not replace her with someone better than her'.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Wallahi sadaqt",
+  "arabic": "والله صدقت",
+  "category": "phrase",
+  "meaning": "By Allah, you have spoken the truth.",
+  "episodes": [
+   44
   ]
  },
  {
@@ -9708,7 +9833,8 @@
   "category": "person",
   "meaning": "The adopted son and beloved companion of the Prophet ﷺ.",
   "episodes": [
-   35
+   35,
+   44
   ]
  },
  {
@@ -9727,7 +9853,8 @@
   "meaning": "The eldest daughter of Prophet Muhammad ⌨ and Khadijah رنها.",
   "episodes": [
    13,
-   15
+   15,
+   44
   ]
  },
  {
