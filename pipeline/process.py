@@ -209,7 +209,8 @@ GARBLE = re.compile(r"[\u1000-\u109F\u0250-\u02AF]|#\d{4,};|&#\d+;|\ufffd")
 LEAKED_TS = re.compile(r"(?:^\s*\d+\s*)?\[\d{1,2}:\d{2}(?::\d{2})?\]\s*")   # "[05:00]" anywhere, "1 [00:13]" at start
 LOOP = re.compile(r"(.{2,30}?)\1{4,}")                                         # same fragment 5+ times in a row
 FILE_EXT = re.compile(r"\.(?:json|csv|txt|xml|docx?|pdf|zip|tar|gz|bz2|7z|rar)\b", re.I)
-EN_TAG = re.compile(r"\s*\.?\s*\ben:\s*", re.I)
+EN_TAG = re.compile(r"\ben:\s*", re.I)   # linear: no nested \s* (a whitespace-flooded field once hung the run)
+MAX_FIELD_CHARS = 4000                     # a single line this long is a runaway/looping response
 
 
 def clean_text(v):
@@ -226,10 +227,13 @@ def clean_segments(segs):
     """Repair small artefacts; reject output that is visibly garbled so it gets retried."""
     bad = 0
     for s in segs:
+        if any(isinstance(s.get(k), str) and len(s[k]) > MAX_FIELD_CHARS for k in ("text", "translit", "en", "ar")):
+            bad += 1
+            continue
         # a recitation whose transliteration swallowed the English ("... al-Quran.en: His character ...")
         if s.get("kind") == "arabic" and isinstance(s.get("translit"), str) and EN_TAG.search(s["translit"]):
             tl, en = EN_TAG.split(s["translit"], 1)
-            s["translit"] = tl.rstrip(" .")
+            s["translit"] = tl.rstrip(" .\t\n")
             if not s.get("en"):
                 s["en"] = en
         for k in ("text", "translit", "en", "ar"):
