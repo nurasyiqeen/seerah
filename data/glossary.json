@@ -672,7 +672,8 @@
    41,
    42,
    43,
-   44
+   44,
+   46
   ]
  },
  {
@@ -758,7 +759,8 @@
    40,
    41,
    42,
-   44
+   44,
+   46
   ]
  },
  {
@@ -834,7 +836,8 @@
   "category": "person",
   "meaning": "Brother of Huyayy ibn Akhtab and a prominent Jewish leader in Madinah",
   "episodes": [
-   32
+   32,
+   46
   ]
  },
  {
@@ -1205,6 +1208,15 @@
   ]
  },
  {
+  "translit": "al-Baqi'",
+  "arabic": "الْبَقِيع",
+  "category": "place",
+  "meaning": "The main graveyard of Madinah established near al-Masjid al-Nabawi",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "al-Bara' ibn Ma'rur",
   "arabic": "البراء بن معرور",
   "category": "person",
@@ -1481,7 +1493,8 @@
    39,
    40,
    42,
-   45
+   45,
+   46
   ]
  },
  {
@@ -1956,7 +1969,8 @@
    27,
    32,
    41,
-   43
+   43,
+   46
   ]
  },
  {
@@ -2009,7 +2023,8 @@
    30,
    35,
    38,
-   41
+   41,
+   46
   ]
  },
  {
@@ -2326,7 +2341,8 @@
    41,
    42,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -2446,6 +2462,15 @@
   ]
  },
  {
+  "translit": "as-Sawiq",
+  "arabic": "السَّوِيق",
+  "category": "term",
+  "meaning": "A roasted barley or date meal/porridge; also referring to date palms in the context of Ghazwat as-Sawiq",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "as-Sayf",
   "arabic": "الصيف",
   "category": "term",
@@ -2511,7 +2536,8 @@
   "category": "place",
   "meaning": "Greater Syria/the Levant region north of Arabia",
   "episodes": [
-   45
+   45,
+   46
   ]
  },
  {
@@ -2767,7 +2793,8 @@
    41,
    43,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -2894,7 +2921,8 @@
    37,
    38,
    39,
-   40
+   40,
+   46
   ]
  },
  {
@@ -2946,6 +2974,15 @@
   ]
  },
  {
+  "translit": "Bani Sulaym",
+  "arabic": "بَنِي سُلَيْم",
+  "category": "tribe",
+  "meaning": "An Arabian tribe targeted by the Prophet ﷺ in a preemptive strike",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "Bani Zuhrah",
   "arabic": "بني زهرة",
   "category": "tribe",
@@ -2969,7 +3006,8 @@
   "category": "tribe",
   "meaning": "One of the three major Jewish tribes in Madinah",
   "episodes": [
-   45
+   45,
+   46
   ]
  },
  {
@@ -2997,6 +3035,24 @@
   "meaning": "The Jewish tribe of Madinah known for goldsmithing and military aggression, exiled after Badr",
   "episodes": [
    45
+  ]
+ },
+ {
+  "translit": "Banu Qaynuqa'",
+  "arabic": "بَنُو قَيْنُقَاع",
+  "category": "tribe",
+  "meaning": "The Jewish goldsmith tribe exiled from Madinah after Badr",
+  "episodes": [
+   46
+  ]
+ },
+ {
+  "translit": "Banu Quraydhah",
+  "arabic": "بَنُو قُرَيْظَة",
+  "category": "tribe",
+  "meaning": "One of the three main Jewish tribes in Madinah",
+  "episodes": [
+   46
   ]
  },
  {
@@ -3101,6 +3157,15 @@
   ]
  },
  {
+  "translit": "Bayt al-Mal",
+  "arabic": "بَيْت الْمَال",
+  "category": "term",
+  "meaning": "The public treasury of the Islamic state",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "bi'idhnillah",
   "arabic": "بإذن الله",
   "category": "phrase",
@@ -3139,7 +3204,8 @@
    35,
    37,
    38,
-   44
+   44,
+   46
   ]
  },
  {
@@ -3469,6 +3535,15 @@
   ]
  },
  {
+  "translit": "Dhul-Hijjah",
+  "arabic": "ذُو الحِجَّة",
+  "category": "term",
+  "meaning": "The twelfth month of the Islamic lunar calendar",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "dhulm",
   "arabic": "ظُلْم",
   "category": "term",
@@ -3651,6 +3726,15 @@
   ]
  },
  {
+  "translit": "Faris an-Nabi",
+  "arabic": "فَارِس النَّبِيِّ",
+  "category": "term",
+  "meaning": "The Knight of the Prophet ﷺ, honorific nickname given to Uthman ibn Maz'un",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "fastajaba lakum",
   "arabic": "فَاسْتَجَابَ لَكُمْ",
   "category": "phrase",
@@ -3795,6 +3879,15 @@
   ]
  },
  {
+  "translit": "Ghatafan",
+  "arabic": "غَطَفَان",
+  "category": "tribe",
+  "meaning": "A powerful Arab tribe allied with Bani Sulaym against Madinah",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "ghazwah",
   "arabic": "غَزْوَة",
   "category": "term",
@@ -3820,6 +3913,15 @@
   "meaning": "Early military campaign led by the Prophet ﷺ in Jumada al-Ula 2 AH.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Ghazwat as-Sawiq",
+  "arabic": "غَزْوَة السَّوِيق",
+  "category": "event",
+  "meaning": "The Raid of Sawiq in 2 AH in pursuit of Abu Sufyan's forces",
+  "episodes": [
+   46
   ]
  },
  {
@@ -4270,7 +4372,8 @@
    42,
    43,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -4410,7 +4513,8 @@
   "category": "person",
   "meaning": "A chief leader of the Jewish tribe of Banu al-Nadir in Madinah who fiercely opposed the Prophet ﷺ",
   "episodes": [
-   32
+   32,
+   46
   ]
  },
  {
@@ -4719,7 +4823,8 @@
    40,
    41,
    43,
-   44
+   44,
+   46
   ]
  },
  {
@@ -4823,6 +4928,15 @@
   ]
  },
  {
+  "translit": "Ishaq",
+  "arabic": "إِسْحَاق",
+  "category": "person",
+  "meaning": "Prophet Isaac, son of Prophet Ibrahim",
+  "episodes": [
+   46
+  ]
+ },
+ {
   "translit": "ishfini",
   "arabic": "اشْفِنِي",
   "category": "phrase",
@@ -4848,6 +4962,15 @@
    41,
    44,
    45
+  ]
+ },
+ {
+  "translit": "Isma'il",
+  "arabic": "إِسْمَاعِيل",
+  "category": "person",
+  "meaning": "Prophet Ishmael, elder son of Prophet Ibrahim and ancestor of Prophet Muhammad ﷺ",
+  "episodes": [
+   46
   ]
  },
  {
@@ -5857,7 +5980,8 @@
    41,
    42,
    43,
-   44
+   44,
+   46
   ]
  },
  {
@@ -6261,7 +6385,8 @@
    31,
    32,
    40,
-   44
+   44,
+   46
   ]
  },
  {
@@ -6325,7 +6450,8 @@
    38,
    42,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -6581,7 +6707,8 @@
   "episodes": [
    34,
    41,
-   44
+   44,
+   46
   ]
  },
  {
@@ -6849,7 +6976,8 @@
    42,
    43,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -7043,7 +7171,8 @@
   "episodes": [
    28,
    33,
-   40
+   40,
+   46
   ]
  },
  {
@@ -7162,7 +7291,8 @@
    27,
    38,
    39,
-   45
+   45,
+   46
   ]
  },
  {
@@ -7465,7 +7595,8 @@
    39,
    40,
    41,
-   43
+   43,
+   46
   ]
  },
  {
@@ -7587,6 +7718,15 @@
   "episodes": [
    20,
    21
+  ]
+ },
+ {
+  "translit": "Sallam ibn Mishkam",
+  "arabic": "سَلاَّم بن مِشْكَم",
+  "category": "person",
+  "meaning": "Leader of Banu al-Nadir who betrayed the Muslims by giving intelligence to Abu Sufyan",
+  "episodes": [
+   46
   ]
  },
  {
@@ -7826,7 +7966,8 @@
   "episodes": [
    38,
    39,
-   45
+   45,
+   46
   ]
  },
  {
@@ -8009,7 +8150,8 @@
   "category": "phrase",
   "meaning": "Glorified and Exalted is He (Allah).",
   "episodes": [
-   28
+   28,
+   46
   ]
  },
  {
@@ -8032,7 +8174,8 @@
    40,
    41,
    43,
-   45
+   45,
+   46
   ]
  },
  {
@@ -8736,7 +8879,8 @@
   "category": "place",
   "meaning": "A mountain north of Madinah.",
   "episodes": [
-   16
+   16,
+   46
   ]
  },
  {
@@ -8962,7 +9106,8 @@
    24,
    40,
    41,
-   43
+   43,
+   46
   ]
  },
  {
@@ -9034,7 +9179,8 @@
    41,
    42,
    43,
-   44
+   44,
+   46
   ]
  },
  {
@@ -9072,7 +9218,8 @@
   "category": "person",
   "meaning": "An early devout Companion who migrated to Abyssinia and was the first person buried in al-Baqi'.",
   "episodes": [
-   22
+   22,
+   46
   ]
  },
  {
@@ -9463,7 +9610,8 @@
    40,
    41,
    44,
-   45
+   45,
+   46
   ]
  },
  {
@@ -9625,7 +9773,8 @@
   "meaning": "O Messenger of Allah.",
   "episodes": [
    29,
-   43
+   43,
+   46
   ]
  },
  {
