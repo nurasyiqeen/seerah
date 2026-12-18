@@ -58,6 +58,33 @@
   ]
  },
  {
+  "translit": "A-fikum Ibn Abi Quhafah?",
+  "arabic": "أَفِيكُمُ ابْنُ أَبِي قُحَافَةَ؟",
+  "category": "phrase",
+  "meaning": "Is the son of Abu Quhafah (Abu Bakr) amongst you?",
+  "episodes": [
+   48
+  ]
+ },
+ {
+  "translit": "A-fikum Ibn al-Khattab?",
+  "arabic": "أَفِيكُمُ ابْنُ الخَطَّابِ؟",
+  "category": "phrase",
+  "meaning": "Is the son of al-Khattab (Umar) amongst you?",
+  "episodes": [
+   48
+  ]
+ },
+ {
+  "translit": "A-fikum Muhammad?",
+  "arabic": "أَفِيكُمْ مُحَمَّدٌ؟",
+  "category": "phrase",
+  "meaning": "Is Muhammad amongst you?",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "a-habilti",
   "arabic": "أهبلت",
   "category": "phrase",
@@ -334,7 +361,8 @@
   "category": "person",
   "meaning": "Companion appointed by the Prophet ﷺ as leader of the 50 archers at Uhud",
   "episodes": [
-   47
+   47,
+   48
   ]
  },
  {
@@ -354,6 +382,15 @@
   "episodes": [
    16,
    26
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Qami'ah",
+  "arabic": "عبد الله بن قميئة",
+  "category": "person",
+  "meaning": "A Meccan soldier who injured the Prophet ﷺ and spread the false rumor of his death.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -618,7 +655,8 @@
    32,
    37,
    40,
-   43
+   43,
+   48
   ]
  },
  {
@@ -656,7 +694,8 @@
   "category": "person",
   "meaning": "Brave Ansar companion (Sammak ibn Kharashah) who took the Prophet's ﷺ sword and wore a red headband in battle",
   "episodes": [
-   47
+   47,
+   48
   ]
  },
  {
@@ -781,7 +820,8 @@
    42,
    44,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -1070,6 +1110,15 @@
    15,
    19,
    43
+  ]
+ },
+ {
+  "translit": "Akhzākallāhu yā ʿaduwwallāh!",
+  "arabic": "أخزاك الله يا عدو الله",
+  "category": "phrase",
+  "meaning": "May Allah humiliate you, O enemy of Allah!",
+  "episodes": [
+   48
   ]
  },
  {
@@ -1907,7 +1956,8 @@
   "episodes": [
    11,
    18,
-   23
+   23,
+   48
   ]
  },
  {
@@ -1940,6 +1990,15 @@
   "meaning": "Son of Utbah ibn Rabi'ah, killed in duels at Badr.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "al-Yaman",
+  "arabic": "اليمان",
+  "category": "person",
+  "meaning": "The title/nickname of Husayl ibn Jabir, the father of Hudhayfah, accidentally killed at Uhud.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -2066,7 +2125,8 @@
    38,
    41,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -2088,6 +2148,15 @@
   ]
  },
  {
+  "translit": "Allahu A'la wa-Ajal",
+  "arabic": "الله أعلى وأجل",
+  "category": "phrase",
+  "meaning": "Allah is Most High and Most Glorious.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "Allahu Akbar",
   "arabic": "اللَّهُ أَكْبَر",
   "category": "phrase",
@@ -2095,6 +2164,15 @@
   "episodes": [
    22,
    35
+  ]
+ },
+ {
+  "translit": "Allahu Mawlana wa-la mawla lakum",
+  "arabic": "الله مولانا ولا مولى لكم",
+  "category": "phrase",
+  "meaning": "Allah is our Guardian and you have no guardian.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -2355,7 +2433,8 @@
   "category": "person",
   "meaning": "Companion who missed Badr and vowed to fight courageously at Uhud",
   "episodes": [
-   47
+   47,
+   48
   ]
  },
  {
@@ -2394,7 +2473,8 @@
    44,
    45,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -2572,7 +2652,8 @@
   "episodes": [
    38,
    41,
-   47
+   47,
+   48
   ]
  },
  {
@@ -2851,7 +2932,17 @@
    44,
    45,
    46,
-   47
+   47,
+   48
+  ]
+ },
+ {
+  "translit": "Bal ana sa-aqtuluka in sha' Allah",
+  "arabic": "بل أنا سأقتلك إن شاء الله",
+  "category": "phrase",
+  "meaning": "Rather I will kill you, if Allah wills.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -3854,6 +3945,15 @@
   ]
  },
  {
+  "translit": "fidaka abi wa ummi",
+  "arabic": "فِدَاكَ أَبِي وَأُمِّي",
+  "category": "phrase",
+  "meaning": "May my father and mother be ransomed for you.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "fidaka abi wa-ummi",
   "arabic": "فداك أبي وأمي",
   "category": "phrase",
@@ -4249,7 +4349,8 @@
    38,
    39,
    41,
-   47
+   47,
+   48
   ]
  },
  {
@@ -4453,7 +4554,8 @@
    44,
    45,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -4513,7 +4615,8 @@
   "category": "person",
   "meaning": "Wife of Abu Sufyan who joined the Quraysh army seeking revenge for relatives killed at Badr",
   "episodes": [
-   47
+   47,
+   48
   ]
  },
  {
@@ -4551,7 +4654,17 @@
   "category": "other",
   "meaning": "A major idol worshipped at the Ka'bah during Jahiliyyah",
   "episodes": [
-   23
+   23,
+   48
+  ]
+ },
+ {
+  "translit": "Hudhayfah",
+  "arabic": "حذيفة",
+  "category": "person",
+  "meaning": "Hudhayfah ibn al-Yaman, a close companion of the Prophet ﷺ known for his wisdom.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -4710,6 +4823,15 @@
   "meaning": "Scholarly disagreement or variation in opinions.",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "Ilayya ya Ibadallah!",
+  "arabic": "إلي يا عباد الله",
+  "category": "phrase",
+  "meaning": "To me, O servants of Allah!",
+  "episodes": [
+   48
   ]
  },
  {
@@ -4971,6 +5093,15 @@
   "episodes": [
    33,
    47
+  ]
+ },
+ {
+  "translit": "Irmi ya Sa'd",
+  "arabic": "ارْمِ يَا سَعْدُ",
+  "category": "phrase",
+  "meaning": "Throw/shoot, O Sa'd!",
+  "episodes": [
+   48
   ]
  },
  {
@@ -5332,7 +5463,8 @@
   "meaning": "Qurayshi chief captured at Badr who accepted Islam upon hearing Surah at-Tur",
   "episodes": [
    43,
-   47
+   47,
+   48
   ]
  },
  {
@@ -5548,7 +5680,8 @@
   "meaning": "The renowned Muslim general, son of Al-Walid ibn al-Mughirah.",
   "episodes": [
    13,
-   47
+   47,
+   48
   ]
  },
  {
@@ -5623,7 +5756,8 @@
   "category": "term",
   "meaning": "Caliphate; Islamic governance following the Prophet ﷺ",
   "episodes": [
-   21
+   21,
+   48
   ]
  },
  {
@@ -5741,7 +5875,8 @@
    42,
    43,
    44,
-   45
+   45,
+   48
   ]
  },
  {
@@ -5853,6 +5988,15 @@
   "meaning": "do not grieve",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "la-yarayannallahu ma af'al",
+  "arabic": "ليرين الله ما أفعل",
+  "category": "phrase",
+  "meaning": "Allah will surely see what I will do.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -5984,7 +6128,8 @@
    41,
    43,
    44,
-   47
+   47,
+   48
   ]
  },
  {
@@ -6125,7 +6270,8 @@
    43,
    44,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -6515,7 +6661,8 @@
   "meaning": "The 'Emigrants'; the early Muslims who migrated from Makkah to Madinah.",
   "episodes": [
    36,
-   38
+   38,
+   48
   ]
  },
  {
@@ -6637,7 +6784,8 @@
    28,
    31,
    41,
-   47
+   47,
+   48
   ]
  },
  {
@@ -6658,6 +6806,15 @@
    40,
    43,
    45
+  ]
+ },
+ {
+  "translit": "Musaylimah al-Kadhdhab",
+  "arabic": "مسيلمة الكذاب",
+  "category": "person",
+  "meaning": "A false prophet who emerged during the life of the Prophet ﷺ and was killed in the Ridda wars.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -7013,6 +7170,24 @@
   ]
  },
  {
+  "translit": "Qatalani Muhammad",
+  "arabic": "قتلني محمد",
+  "category": "phrase",
+  "meaning": "Muhammad has killed me.",
+  "episodes": [
+   48
+  ]
+ },
+ {
+  "translit": "Qataltu Muhammada",
+  "arabic": "قتلت محمدا",
+  "category": "phrase",
+  "meaning": "I have killed Muhammad.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "Qaysar",
   "arabic": "قيصر",
   "category": "term",
@@ -7143,7 +7318,8 @@
    44,
    45,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -7503,7 +7679,8 @@
    41,
    43,
    44,
-   47
+   47,
+   48
   ]
  },
  {
@@ -7592,7 +7769,8 @@
    38,
    39,
    41,
-   47
+   47,
+   48
   ]
  },
  {
@@ -7766,7 +7944,8 @@
    41,
    43,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -7969,6 +8148,15 @@
   ]
  },
  {
+  "translit": "Sayyid ash-Shuhada",
+  "arabic": "سيد الشهداء",
+  "category": "term",
+  "meaning": "The Leader of the Martyrs; a title specifically given to Hamzah.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "sayyiduna",
   "arabic": "سيدنا",
   "category": "term",
@@ -8066,7 +8254,8 @@
   "category": "term",
   "meaning": "A martyr; one who dies in the cause of Allah.",
   "episodes": [
-   20
+   20,
+   48
   ]
  },
  {
@@ -8249,6 +8438,15 @@
   "meaning": "Gratitude and thankfulness to Allah",
   "episodes": [
    43
+  ]
+ },
+ {
+  "translit": "siddiq",
+  "arabic": "صديق",
+  "category": "term",
+  "meaning": "A truthful person; a title specifically given to Abu Bakr.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -8832,6 +9030,15 @@
   ]
  },
  {
+  "translit": "Talhah ibn Ubaydillah",
+  "arabic": "طلحة بن عبيد الله",
+  "category": "person",
+  "meaning": "A major companion who valiantly defended the Prophet ﷺ at Uhud.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "Talhah ibn Ubaydullah",
   "arabic": "طَلْحَة بن عُبَيْد الله",
   "category": "person",
@@ -9039,6 +9246,15 @@
   ]
  },
  {
+  "translit": "U'lu Hubal",
+  "arabic": "اعل هبل",
+  "category": "phrase",
+  "meaning": "Be high, O Hubal (a pagan idol).",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "Ubadah ibn al-Samit",
   "arabic": "عُبَادَة بن الصَّامِت",
   "category": "person",
@@ -9072,7 +9288,8 @@
   "category": "person",
   "meaning": "A fierce enemy of Islam from Quraysh",
   "episodes": [
-   23
+   23,
+   48
   ]
  },
  {
@@ -9083,7 +9300,8 @@
   "episodes": [
    16,
    46,
-   47
+   47,
+   48
   ]
  },
  {
@@ -9121,7 +9339,8 @@
    41,
    43,
    44,
-   47
+   47,
+   48
   ]
  },
  {
@@ -9367,6 +9586,15 @@
   "episodes": [
    16,
    17
+  ]
+ },
+ {
+  "translit": "Utbah ibn Abi Waqqas",
+  "arabic": "عتبة بن أبي وقاص",
+  "category": "person",
+  "meaning": "The brother of Sa'd ibn Abi Waqqas who fought for the Quraysh and struck the Prophet ﷺ.",
+  "episodes": [
+   48
   ]
  },
  {
@@ -9741,7 +9969,8 @@
   "category": "person",
   "meaning": "Ethiopian slave of Jubayr ibn Mut'im tasked with killing Hamzah in exchange for freedom",
   "episodes": [
-   47
+   47,
+   48
   ]
  },
  {
@@ -9833,7 +10062,8 @@
    41,
    44,
    45,
-   46
+   46,
+   48
   ]
  },
  {
@@ -10074,6 +10304,15 @@
   ]
  },
  {
+  "translit": "Yaghfirullāhu lakum",
+  "arabic": "يَغْفِرُ اللَّهُ لَكُمْ",
+  "category": "phrase",
+  "meaning": "May Allah forgive you.",
+  "episodes": [
+   48
+  ]
+ },
+ {
   "translit": "Yahdi ilar-rushd",
   "arabic": "يَهْدِي إِلَى الرُّشْدِ",
   "category": "phrase",
@@ -10147,6 +10386,15 @@
    23,
    27,
    41
+  ]
+ },
+ {
+  "translit": "Yawmun bi-yawmi Badr",
+  "arabic": "يوم بيوم بدر",
+  "category": "phrase",
+  "meaning": "A day for the day of Badr.",
+  "episodes": [
+   48
   ]
  },
  {
