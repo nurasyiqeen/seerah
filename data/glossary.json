@@ -329,6 +329,15 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Jubayr",
+  "arabic": "عبد الله بن جبير",
+  "category": "person",
+  "meaning": "Companion appointed by the Prophet ﷺ as leader of the 50 archers at Uhud",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Abdullah ibn Jud'an",
   "arabic": "عبد الله بن جدعان",
   "category": "person",
@@ -375,7 +384,8 @@
   "episodes": [
    34,
    38,
-   45
+   45,
+   47
   ]
  },
  {
@@ -384,7 +394,8 @@
   "category": "person",
   "meaning": "The son of Umar ibn al-Khattab, who became a leading jurist and prolific narrator of Hadith.",
   "episodes": [
-   22
+   22,
+   47
   ]
  },
  {
@@ -640,6 +651,15 @@
   ]
  },
  {
+  "translit": "Abu Dujanah",
+  "arabic": "أبو دجانة",
+  "category": "person",
+  "meaning": "Brave Ansar companion (Sammak ibn Kharashah) who took the Prophet's ﷺ sword and wore a red headband in battle",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Abu Hudhayfah",
   "arabic": "أَبُو حُذَيْفَة",
   "category": "person",
@@ -760,7 +780,8 @@
    41,
    42,
    44,
-   46
+   46,
+   47
   ]
  },
  {
@@ -957,7 +978,8 @@
   "category": "term",
   "meaning": "The household of the Prophet Muhammad ﷺ.",
   "episodes": [
-   41
+   41,
+   47
   ]
  },
  {
@@ -1566,6 +1588,15 @@
   ]
  },
  {
+  "translit": "Al-Miqdad",
+  "arabic": "المقداد",
+  "category": "person",
+  "meaning": "Prominent companion and warrior (Al-Miqdad ibn al-Aswad)",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "al-Miqdad ibn al-Aswad",
   "arabic": "المَقْدَاد بن الأَسْوَد",
   "category": "person",
@@ -1741,6 +1772,15 @@
   ]
  },
  {
+  "translit": "al-Ruba'i ibn al-Qayzi",
+  "arabic": "الربيع بن القيظي",
+  "category": "person",
+  "meaning": "Hypocrite in Madinah who objected to the Muslim army passing through his farm",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "al-Rukn al-Yamani",
   "arabic": "الركن اليماني",
   "category": "place",
@@ -1910,7 +1950,8 @@
   "episodes": [
    15,
    22,
-   36
+   36,
+   47
   ]
  },
  {
@@ -2024,7 +2065,8 @@
    35,
    38,
    41,
-   46
+   46,
+   47
   ]
  },
  {
@@ -2308,6 +2350,15 @@
   ]
  },
  {
+  "translit": "Anas ibn al-Nadr",
+  "arabic": "أنس بن النضر",
+  "category": "person",
+  "meaning": "Companion who missed Badr and vowed to fight courageously at Uhud",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Anas ibn Malik",
   "arabic": "أنس بن مالك",
   "category": "person",
@@ -2342,7 +2393,8 @@
    42,
    44,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -2508,7 +2560,8 @@
   "meaning": "Lion of His Messenger, honorific title of Hamzah ibn Abdul Muttalib.",
   "episodes": [
    38,
-   41
+   41,
+   47
   ]
  },
  {
@@ -2518,7 +2571,8 @@
   "meaning": "Lion of Allah, honorific title bestowed upon Hamzah ibn Abdul Muttalib.",
   "episodes": [
    38,
-   41
+   41,
+   47
   ]
  },
  {
@@ -2537,7 +2591,8 @@
   "meaning": "Greater Syria/the Levant region north of Arabia",
   "episodes": [
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -2587,7 +2642,8 @@
   "category": "person",
   "meaning": "Companion instructed to execute Uqbah ibn Abi Mu'ayt.",
   "episodes": [
-   41
+   41,
+   47
   ]
  },
  {
@@ -2794,7 +2850,8 @@
    43,
    44,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -2834,13 +2891,23 @@
   ]
  },
  {
+  "translit": "Bani Abd al-Dar",
+  "arabic": "بني عبد الدار",
+  "category": "tribe",
+  "meaning": "Sub-tribe of Quraysh traditionally responsible for carrying the battle flag",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Bani Abd al-Muttalib",
   "arabic": "بَنِي عَبْد المُطَّلِب",
   "category": "tribe",
   "meaning": "The clan descended from Abd al-Muttalib within Quraysh, the immediate family of the Prophet ﷺ.",
   "episodes": [
    22,
-   30
+   30,
+   47
   ]
  },
  {
@@ -3205,7 +3272,8 @@
    37,
    38,
    44,
-   46
+   46,
+   47
   ]
  },
  {
@@ -3786,6 +3854,15 @@
   ]
  },
  {
+  "translit": "fidaka abi wa-ummi",
+  "arabic": "فداك أبي وأمي",
+  "category": "phrase",
+  "meaning": "May my father and mother be ransomed for you, an expression of ultimate devotion",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Fihr",
   "arabic": "فِهْر",
   "category": "person",
@@ -4171,7 +4248,8 @@
    35,
    38,
    39,
-   41
+   41,
+   47
   ]
  },
  {
@@ -4180,7 +4258,8 @@
   "category": "term",
   "meaning": "Truth, reality, or divine right.",
   "episodes": [
-   33
+   33,
+   47
   ]
  },
  {
@@ -4373,7 +4452,8 @@
    43,
    44,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -4425,6 +4505,15 @@
   "meaning": "The major tribe/kingdom of Yemen (Ahl Yemen) during the pre-Islamic period.",
   "episodes": [
    3
+  ]
+ },
+ {
+  "translit": "Hind bint Utbah",
+  "arabic": "هند بنت عتبة",
+  "category": "person",
+  "meaning": "Wife of Abu Sufyan who joined the Quraysh army seeking revenge for relatives killed at Badr",
+  "episodes": [
+   47
   ]
  },
  {
@@ -4486,7 +4575,8 @@
    11,
    16,
    17,
-   29
+   29,
+   47
   ]
  },
  {
@@ -4505,6 +4595,15 @@
   "meaning": "Location of the Battle of Hunayn.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "huwa a'ma al-basar wa a'ma al-basirah",
+  "arabic": "هُوَ أَعْمَى الْبَصَرِ أَعْمَى الْبَصِيرَةِ",
+  "category": "phrase",
+  "meaning": "He is blind in sight and blind in heart",
+  "episodes": [
+   47
   ]
  },
  {
@@ -4824,7 +4923,8 @@
    41,
    43,
    44,
-   46
+   46,
+   47
   ]
  },
  {
@@ -4869,7 +4969,17 @@
   "category": "place",
   "meaning": "Historic Mesopotamian region through which Salman traveled.",
   "episodes": [
-   33
+   33,
+   47
+  ]
+ },
+ {
+  "translit": "Irmi ya Sa'd, fidaka abi wa-ummi",
+  "arabic": "اِرْمِ يَا سَعْدُ فِدَاكَ أَبِي وَأُمِّي",
+  "category": "phrase",
+  "meaning": "Shoot, O Sa'd! May my father and mother be ransomed for you",
+  "episodes": [
+   47
   ]
  },
  {
@@ -5051,7 +5161,8 @@
    8,
    12,
    13,
-   23
+   23,
+   47
   ]
  },
  {
@@ -5220,7 +5331,8 @@
   "category": "person",
   "meaning": "Qurayshi chief captured at Badr who accepted Islam upon hearing Surah at-Tur",
   "episodes": [
-   43
+   43,
+   47
   ]
  },
  {
@@ -5272,6 +5384,15 @@
   ]
  },
  {
+  "translit": "Ka'b ibn Malik",
+  "arabic": "كعب بن مالك",
+  "category": "person",
+  "meaning": "Companion who observed Abu Dujanah fighting with the Prophet's ﷺ sword",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Ka'bah",
   "arabic": "كعبة",
   "category": "place",
@@ -5301,6 +5422,15 @@
   ]
  },
  {
+  "translit": "Kabah",
+  "arabic": "كعبة",
+  "category": "place",
+  "meaning": "The sacred house of Allah in Makkah",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "kadu yakununa 'alayhi libada",
   "arabic": "كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا",
   "category": "phrase",
@@ -5326,7 +5456,8 @@
   "episodes": [
    18,
    36,
-   41
+   41,
+   47
   ]
  },
  {
@@ -5402,12 +5533,22 @@
   ]
  },
  {
+  "translit": "khalas",
+  "arabic": "خلاص",
+  "category": "phrase",
+  "meaning": "Finished / settled",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Khalid ibn Al-Walid",
   "arabic": "خالد بن الوليد",
   "category": "person",
   "meaning": "The renowned Muslim general, son of Al-Walid ibn al-Mughirah.",
   "episodes": [
-   13
+   13,
+   47
   ]
  },
  {
@@ -5568,7 +5709,8 @@
    2,
    4,
    7,
-   13
+   13,
+   47
   ]
  },
  {
@@ -5841,7 +5983,8 @@
    30,
    41,
    43,
-   44
+   44,
+   47
   ]
  },
  {
@@ -5981,7 +6124,8 @@
    42,
    43,
    44,
-   46
+   46,
+   47
   ]
  },
  {
@@ -6000,6 +6144,15 @@
   "meaning": "The Arabic translation of Shahanshah (King of Kings).",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "man ya'khudhu hadha as-sayfa bi-haqqih",
+  "arabic": "مَنْ يَأْخُذُ هَذَا السَّيْفَ بِحَقِّهِ",
+  "category": "phrase",
+  "meaning": "Who will take this sword and fulfill its right?",
+  "episodes": [
+   47
   ]
  },
  {
@@ -6289,7 +6442,8 @@
   "category": "term",
   "meaning": "Pre-battle single combat duels.",
   "episodes": [
-   41
+   41,
+   47
   ]
  },
  {
@@ -6451,7 +6605,8 @@
    42,
    44,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -6481,7 +6636,8 @@
    22,
    28,
    31,
-   41
+   41,
+   47
   ]
  },
  {
@@ -6610,6 +6766,15 @@
    1,
    8,
    19
+  ]
+ },
+ {
+  "translit": "Na'im ibn Mas'ud",
+  "arabic": "نعيم بن مسعود",
+  "category": "person",
+  "meaning": "Qurayshi who revealed the secret trade route to Sulayt while intoxicated",
+  "episodes": [
+   47
   ]
  },
  {
@@ -6977,7 +7142,8 @@
    43,
    44,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -7292,7 +7458,8 @@
    38,
    39,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -7335,7 +7502,8 @@
    38,
    41,
    43,
-   44
+   44,
+   47
   ]
  },
  {
@@ -7423,7 +7591,8 @@
    24,
    38,
    39,
-   41
+   41,
+   47
   ]
  },
  {
@@ -7596,7 +7765,8 @@
    40,
    41,
    43,
-   46
+   46,
+   47
   ]
  },
  {
@@ -7757,7 +7927,8 @@
   "episodes": [
    38,
    39,
-   41
+   41,
+   47
   ]
  },
  {
@@ -7967,7 +8138,8 @@
    38,
    39,
    45,
-   46
+   46,
+   47
   ]
  },
  {
@@ -8141,7 +8313,8 @@
    33,
    34,
    38,
-   43
+   43,
+   47
   ]
  },
  {
@@ -8255,12 +8428,30 @@
   ]
  },
  {
+  "translit": "Sulafah bint Abi Talhah",
+  "arabic": "سلافة بنت أبي طلحة",
+  "category": "person",
+  "meaning": "Qurayshi woman who offered gold for Asim ibn Thabit's skull after her brothers were killed",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Sulayman",
   "arabic": "سُلَيْمَان",
   "category": "person",
   "meaning": "Prophet Solomon alayhis-salam.",
   "episodes": [
    37
+  ]
+ },
+ {
+  "translit": "Sulayt",
+  "arabic": "سليط",
+  "category": "person",
+  "meaning": "Muslim companion who extracted the secret trade route information from Na'im ibn Mas'ud",
+  "episodes": [
+   47
   ]
  },
  {
@@ -8609,7 +8800,8 @@
   "category": "term",
   "meaning": "Arrogance or pride.",
   "episodes": [
-   6
+   6,
+   47
   ]
  },
  {
@@ -8628,6 +8820,15 @@
   "meaning": "The chant recited by pilgrims during Hajj.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "Talhah ibn Abi Talhah",
+  "arabic": "طلحة بن أبي طلحة",
+  "category": "person",
+  "meaning": "First flag bearer of the Quraysh from Bani Abd al-Dar killed at Uhud",
+  "episodes": [
+   47
   ]
  },
  {
@@ -8705,7 +8906,8 @@
   "category": "term",
   "meaning": "Complete reliance upon Allah.",
   "episodes": [
-   37
+   37,
+   47
   ]
  },
  {
@@ -8880,7 +9082,8 @@
   "meaning": "A mountain north of Madinah.",
   "episodes": [
    16,
-   46
+   46,
+   47
   ]
  },
  {
@@ -8917,7 +9120,8 @@
    40,
    41,
    43,
-   44
+   44,
+   47
   ]
  },
  {
@@ -9459,6 +9663,15 @@
   ]
  },
  {
+  "translit": "wa-ma haqquh",
+  "arabic": "وما حقه",
+  "category": "phrase",
+  "meaning": "And what is its right?",
+  "episodes": [
+   47
+  ]
+ },
+ {
   "translit": "Wa-ma radda 'alayhi ahad",
   "arabic": "وَمَا رَدَّ عَلَيْهِ أَحَدٌ",
   "category": "phrase",
@@ -9520,6 +9733,15 @@
   "meaning": "The Persian general who led the force that conquered Yemen from the Ethiopians.",
   "episodes": [
    6
+  ]
+ },
+ {
+  "translit": "Wahshi",
+  "arabic": "وحشي",
+  "category": "person",
+  "meaning": "Ethiopian slave of Jubayr ibn Mut'im tasked with killing Hamzah in exchange for freedom",
+  "episodes": [
+   47
   ]
  },
  {
@@ -9670,7 +9892,8 @@
    31,
    33,
    38,
-   41
+   41,
+   47
   ]
  },
  {
@@ -10026,7 +10249,8 @@
   "meaning": "Beloved companion and adopted son of Prophet Muhammad ﷺ.",
   "episodes": [
    15,
-   42
+   42,
+   47
   ]
  },
  {
