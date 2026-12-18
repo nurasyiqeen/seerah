@@ -1561,5 +1561,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (94% of lines)"
+ "timing_source": "youtube-captions (94% of lines)",
+ "review": [
+  {
+   "q": "Why did hypocrisy ([[nifaq|نِفَاق]]) and the presence of [[munafiqin|مُنَافِقِين]] increase in [[al-Madinah|الْمَدِينَة]] after the Battle of [[Badr|بَدْر]]?",
+   "a": "The elevated status and victory of the Muslims led individuals to feign acceptance of Islam to gain social honor while secretly harboring disbelief and plotting from within.",
+   "chapter": 0
+  },
+  {
+   "q": "Which leader from [[Banu al-Nadir|بَنُو النَّضِير]] committed treason by assisting [[Abu Sufyan|أَبُو سُفْيَان]]?",
+   "a": "[[Sallam ibn Mishkam|سَلاَّم بن مِشْكَم]] betrayed the treaty by welcoming [[Abu Sufyan|أَبُو سُفْيَان]] and giving him tactical intelligence on unguarded areas.",
+   "chapter": 1
+  },
+  {
+   "q": "How did [[Ghazwat as-Sawiq|غَزْوَة السَّوِيق]] get its name?",
+   "a": "It was named after [[as-Sawiq|السَّوِيق]], the bags of roasted barley and date meal dropped by the fleeing Meccans to lighten their load during the Muslim pursuit.",
+   "chapter": 1
+  },
+  {
+   "q": "Who was the first companion of the Prophet ﷺ to be buried in [[al-Baqi'|الْبَقِيع]]?",
+   "a": "[[Uthman ibn Maz'un|عُثْمَان بن مَظْعُون]], also known as [[Faris an-Nabi|فَارِس النَّبِيِّ]], was the first Sahabi buried there.",
+   "chapter": 2
+  },
+  {
+   "q": "What spiritual lesson did the speaker highlight from the dream of the wife of [[Uthman ibn Maz'un|عُثْمَان بن مَظْعُون]]?",
+   "a": "The vision of a flowing river under him emphasizes that sincere worship and righteous deeds are a person's true lasting legacy after death.",
+   "chapter": 2
+  },
+  {
+   "q": "Who carried the standard for the Muslims during the preemptive expedition against [[Bani Sulaym|بَنِي سُلَيْم]]?",
+   "a": "[[Ali ibn Abi Talib|عَلِيّ بن أَبِي طَالِب]] carried the Muslim banner during the expedition.",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson did the speaker draw from the Muslim expedition against [[Bani Sulaym|بَنِي سُلَيْم]] and [[Ghatafan|غَطَفَان]]?",
+   "a": "The expedition shows the importance of taking proactive measures to neutralize hostile forces before they can complete preparations and launch an attack.",
+   "chapter": 3
+  }
+ ]
 }

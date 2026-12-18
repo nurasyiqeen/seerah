@@ -1097,5 +1097,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (99% of lines)"
+ "timing_source": "youtube-captions (99% of lines)",
+ "review": [
+  {
+   "q": "What were the three Jewish tribes residing in [[al-Madinah|الْمَدِينَة]] alongside the Arab tribes of [[Aws|الأوس]] and [[Khazraj|الخزرج]]?",
+   "a": "The three Jewish tribes were [[Banu Qaynuqa|بنو قينقاع]], [[Banu al-Nadir|بنو النضير]], and [[Banu Qurayzah|بنو قريظة]]. They comprised approximately one-third of the city's population.",
+   "chapter": 0
+  },
+  {
+   "q": "Why were verses in [[Surah Ali 'Imran|سورة آل عمران]] revealed regarding [[Banu Qaynuqa|بنو قينقاع]]?",
+   "a": "They were revealed after [[Banu Qaynuqa|بنو قينقاع]] arrogantly dismissed the Prophet's warning, boasting of their 700 fighters and mocking [[Quraysh|قريش]]. The verses foretold their defeat and reminded them of the victory at [[Badr|بدر]].",
+   "chapter": 1
+  },
+  {
+   "q": "What incident in the gold market escalated tensions into an armed confrontation with [[Banu Qaynuqa|بنو قينقاع]]?",
+   "a": "A Muslim woman was publicly exposed by a goldsmith, leading a Muslim man to kill him in her defense before being killed himself. When [[Banu Qaynuqa|بنو قينقاع]] refused to surrender the killers, war was declared.",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson did the speaker draw from the Muslims mobilizing for war over the incident at the market?",
+   "a": "The sanctity and honor of a single Muslim woman is of supreme importance. It justifies full military mobilization to defend it.",
+   "chapter": 2
+  },
+  {
+   "q": "What were the consequences for [[Banu Qaynuqa|بنو قينقاع]] following their surrender after the fifteen-day siege?",
+   "a": "Their lives were spared, but their weapons were confiscated and they were exiled to [[ash-Sham|الشام]].",
+   "chapter": 3
+  },
+  {
+   "q": "How did [[Ubadah ibn al-Samit|عُبَادَة بن الصَّامِت]] and [[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]] differ during the siege of [[Banu Qaynuqa|بنو قينقاع]]?",
+   "a": "[[Ubadah ibn al-Samit|عُبَادَة بن الصَّامِت]] renounced his alliance with them for Allah and His Messenger. Conversely, [[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]] aggressively pressured the Prophet ﷺ to spare and protect them.",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson does the behavior of [[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]] during the crisis illustrate about hypocrisy?",
+   "a": "Hypocrisy often reveals itself through eagerness to protect and ally with enemies of the faith against the Muslim community.",
+   "chapter": 3
+  }
+ ]
 }

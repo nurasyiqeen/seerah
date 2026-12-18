@@ -2307,5 +2307,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (96% of lines)"
+ "timing_source": "youtube-captions (96% of lines)",
+ "review": [
+  {
+   "q": "Why did [[Quraysh|قريش]] attempt an eastern detour through [[Iraq|العراق]], and who intercepted their caravan?",
+   "a": "They took the detour to avoid Muslim ambushes along their normal trade route to [[ash-Sham|الشام]]. A [[sariyyah|سرية]] led by [[Zayd ibn al-Harithah|زيد بن حارثة]] successfully intercepted and captured the caravan.",
+   "chapter": 0
+  },
+  {
+   "q": "What lesson did the speaker draw from the Prophet ﷺ refusing to remove his armor after consultation?",
+   "a": "Once consultation has occurred and a decision is finalized, a leader must act with firm resolve and [[tawakkul|توكل]] without second-guessing.",
+   "chapter": 1
+  },
+  {
+   "q": "How did the size of the Muslim army change on the way to [[Uhud|أحد]], and why?",
+   "a": "The Muslim army was reduced from 1,000 to 700 men. This happened because [[Abdullah ibn Ubayy ibn Salul|عبد الله بن أُبي بن سلول]] deserted with 300 [[munafiqin|منافقين]].",
+   "chapter": 2
+  },
+  {
+   "q": "Which companion received the Prophet's ﷺ sword at [[Uhud|أحد]], and how did he prepare for battle?",
+   "a": "[[Abu Dujanah|أبو دجانة]] took the sword to fulfill its [[haqq|حق]]. He tied a red cloth around his head and walked before the battle ranks with righteous pride.",
+   "chapter": 2
+  },
+  {
+   "q": "Which sub-tribe held the battle banner for [[Quraysh|قريش]], and what happened to them during the assault?",
+   "a": "The banner was assigned to [[Bani Abd al-Dar|بني عبد الدار]]. Nine consecutive flag bearers were killed by Muslim champions, including [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]], [[Ali ibn Abi Talib|علي بن أبي طالب]], and [[Asim ibn Thabit|عاصم بن ثابت]].",
+   "chapter": 3
+  },
+  {
+   "q": "What unique honor did the Prophet ﷺ bestow upon [[Sa'd ibn Abi Waqqas|سعد بن أبي وقاص]] during the fighting?",
+   "a": "The Prophet ﷺ praised and encouraged his archery by saying, \"[[Irmi ya Sa'd, fidaka abi wa-ummi|اِرْمِ يَا سَعْدُ فِدَاكَ أَبِي وَأُمِّي]]\" (\"Shoot, O Sa'd! May my father and mother be ransomed for you\").",
+   "chapter": 3
+  },
+  {
+   "q": "Why did the archers stationed under [[Abdullah ibn Jubayr|عبد الله بن جبير]] leave the hill?",
+   "a": "Seeing the enemy retreat and the Muslims gathering spoils of war, 40 of the 50 archers believed the battle was over and abandoned their positions despite explicit orders to stay.",
+   "chapter": 4
+  }
+ ]
 }

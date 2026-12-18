@@ -753,38 +753,65 @@
  {
   "n": 45,
   "id": "VOvm3OD6LhU",
-  "title": "The Expulsion of Banu Qaynuqaa",
-  "duration": 1453,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Siege and Exile of Banu Qaynuqa",
+  "duration": 1452,
+  "overview": "Following the historic victory at Badr, tensions escalated in Madinah between the Muslim community and the Jewish tribe of Banu Qaynuqa, who grew hostile and defiant. When a Jewish goldsmith publicly humiliated a Muslim woman in their market—leading to a fatal brawl—the Prophet ﷺ laid siege to their fortresses. After fifteen days of blockade, Banu Qaynuqa surrendered unconditionally and were subsequently exiled from Madinah.",
+  "chapters": [
+   "Post-Badr Demographics and Tensions in Madinah",
+   "The Prophet's Warning and the Defiance of Banu Qaynuqa",
+   "The Incident at the Gold Market",
+   "The Siege and Exile of Banu Qaynuqa"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 46,
   "id": "AwdXAW6cyRY",
-  "title": "Between Badr and Uhud",
-  "duration": 1458,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Events Between Badr and Uhud: Ghazwat as-Sawiq and the Expedition of Bani Sulaym",
+  "duration": 1457,
+  "overview": "This episode covers key developments in Madinah during the year between the Battle of Badr and the Battle of Uhud. It details the growing internal threat of hypocrisy, Abu Sufyan's retaliatory raid during Ghazwat as-Sawiq aided by treachery from Banu al-Nadir, the passing of Uthman ibn Maz'un and the establishment of al-Baqi' cemetery, and the preemptive military strike against Bani Sulaym.",
+  "chapters": [
+   "The Expulsion of Banu Qaynuqa' and the Rise of Hypocrisy",
+   "Abu Sufyan's Oath and Ghazwat as-Sawiq",
+   "The Passing of Uthman ibn Maz'un and the Establishment of al-Baqi'",
+   "The Preemptive Expedition of Bani Sulaym"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 47,
   "id": "V_YXBfd1BbY",
-  "title": "The Battle of Uhud (Part 1)",
-  "duration": 2601,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Road to Uhud: Pre-Battle Strategy, Positioning, and the Initial Assault",
+  "duration": 2600,
+  "overview": "Following their defeat at Badr, the Quraysh attempt to bypass Madinah via an eastern trade route to Syria, but their secret caravan is intercepted by Zayd ibn al-Harithah. In response, Quraysh mobilizes a 3,000-man army to march on Madinah, prompting the Prophet ﷺ to consult his companions and position his forces strategically at Mount Uhud. The Muslims launch a dominant initial charge, slaying nine successive Qurayshi flag bearers and driving the enemy back, until 40 archers mistakenly abandon their key post on the hill.",
+  "chapters": [
+   "Intercepting the Iraq Trade Route",
+   "Council of War and the Prophet's ﷺ Vision",
+   "Tactical Positioning and the Sword of the Prophet ﷺ",
+   "The Fall of the Qurayshi Flag Bearers",
+   "Initial Victory and the Abandonment of the Hill"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 48,
   "id": "gzAsjBLRahc",
-  "title": "The Battle of Uhud (Part 2)",
-  "duration": 2297,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Turning Point at Uhud: The Martyrdom of Hamzah and the Defense of the Prophet ﷺ",
+  "duration": 2296,
+  "overview": "This episode covers the reversal of fortunes at the Battle of Uhud caused by the archers abandoning their post on the hill, allowing Khalid ibn al-Walid's cavalry to surround the Muslims from behind. Amidst the ensuing chaos and friendly fire, the Prophet's uncle Hamzah ibn Abdul Muttalib was martyred by Wahshi, and the Prophet ﷺ himself was injured while a small circle of devoted companions shielded him with their lives. The Muslims eventually retreated up Mount Uhud, where the Prophet ﷺ eliminated Ubayy ibn Khalaf, and Umar ibn al-Khattab answered the boasts of Abu Sufyan with affirmations of Islamic monotheism.",
+  "chapters": [
+   "The Archers Abandon Their Post and Khalid's Counterattack",
+   "Chaos, Friendly Fire, and the Martyrdom of Hamzah",
+   "The Assault on the Prophet ﷺ and the Human Shields",
+   "The Stand of Anas ibn al-Nadr and Retreat to the Mountain",
+   "The Death of Ubayy ibn Khalaf and Ascending Uhud",
+   "The Dialogue with Abu Sufyan and the Aftermath"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 49,
