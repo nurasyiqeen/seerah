@@ -1,11 +1,29 @@
 [
  {
+  "translit": "'aqd",
+  "arabic": "عَقْد",
+  "category": "term",
+  "meaning": "Contract or solemn pact.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "'ayb",
   "arabic": "عيب",
   "category": "term",
   "meaning": "Shame, fault, or social disgrace.",
   "episodes": [
    19
+  ]
+ },
+ {
+  "translit": "'iddah",
+  "arabic": "عِدَّة",
+  "category": "term",
+  "meaning": "Prescribed waiting period for a woman after divorce or bereavement.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -437,6 +455,15 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Unays",
+  "arabic": "عَبْد اللَّه بن أُنَيْس",
+  "category": "person",
+  "meaning": "Brave companion sent on a single-person mission to assassinate Sufyan ibn Khalid.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Abdullah ibn Urayqit",
   "arabic": "عبد الله بن أريقط",
   "category": "person",
@@ -657,7 +684,8 @@
    37,
    40,
    43,
-   48
+   48,
+   50
   ]
  },
  {
@@ -805,7 +833,8 @@
   "category": "person",
   "meaning": "Abdullah ibn Abd al-Asad, early convert, foster brother and cousin of the Prophet ﷺ.",
   "episodes": [
-   22
+   22,
+   50
   ]
  },
  {
@@ -823,7 +852,8 @@
    46,
    47,
    48,
-   49
+   49,
+   50
   ]
  },
  {
@@ -1387,7 +1417,8 @@
   "episodes": [
    22,
    23,
-   43
+   43,
+   50
   ]
  },
  {
@@ -1417,7 +1448,8 @@
   "meaning": "Praise be to Allah",
   "episodes": [
    43,
-   45
+   45,
+   50
   ]
  },
  {
@@ -1567,7 +1599,8 @@
    40,
    42,
    45,
-   46
+   46,
+   50
   ]
  },
  {
@@ -1763,7 +1796,8 @@
   "category": "person",
   "meaning": "Negus, righteous Christian king of Abyssinia who accepted Islam secretly",
   "episodes": [
-   43
+   43,
+   50
   ]
  },
  {
@@ -1773,6 +1807,15 @@
   "meaning": "The Greatest Secret/Law; a term used by Waraqah to refer to the Angel Jibril.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "al-Qadisiyyah",
+  "arabic": "القَادِسِيَّة",
+  "category": "event",
+  "meaning": "Major historic battle between the Muslims and the Sasanian Persian Empire.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -1889,7 +1932,8 @@
   "category": "term",
   "meaning": "The Truthful One / Devout Affirming Believer; title of Abu Bakr",
   "episodes": [
-   27
+   27,
+   50
   ]
  },
  {
@@ -2160,6 +2204,15 @@
   ]
  },
  {
+  "translit": "Allahu a'lam",
+  "arabic": "اللَّهُ أَعْلَم",
+  "category": "phrase",
+  "meaning": "Allah knows best.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Allahu Akbar",
   "arabic": "اللَّهُ أَكْبَر",
   "category": "phrase",
@@ -2372,7 +2425,8 @@
   "category": "person",
   "meaning": "Qurayshi diplomat sent to Abyssinia; later accepted Islam and became a famous commander.",
   "episodes": [
-   26
+   26,
+   50
   ]
  },
  {
@@ -2409,6 +2463,15 @@
    8,
    12,
    19
+  ]
+ },
+ {
+  "translit": "Amr ibn Umayyah al-Damri",
+  "arabic": "عَمْرو بن أُمَيَّة الضَّمْرِيّ",
+  "category": "person",
+  "meaning": "Companion sent by the Prophet ﷺ as an envoy to Abyssinia.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -2537,7 +2600,8 @@
    29,
    33,
    38,
-   45
+   45,
+   50
   ]
  },
  {
@@ -3190,6 +3254,15 @@
   ]
  },
  {
+  "translit": "Banu Asad",
+  "arabic": "بَنُو أَسَد",
+  "category": "tribe",
+  "meaning": "An Arab tribe that attempted to attack al-Madinah after the Battle of Uhud.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Banu Makhzum",
   "arabic": "بنو مخزوم",
   "category": "tribe",
@@ -3296,7 +3369,8 @@
    39,
    40,
    41,
-   42
+   42,
+   50
   ]
  },
  {
@@ -3345,6 +3419,15 @@
   ]
  },
  {
+  "translit": "Bi'r Ma'unah",
+  "arabic": "بِئْر مَعُونَة",
+  "category": "place",
+  "meaning": "Well of Ma'unah, site of a tragic massacre of Muslim Quran reciters.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Bi'thah",
   "arabic": "بِعْثَة",
   "category": "term",
@@ -3376,7 +3459,8 @@
    38,
    44,
    46,
-   47
+   47,
+   50
   ]
  },
  {
@@ -3528,7 +3612,8 @@
   "category": "term",
   "meaning": "Inviting people to the truth and to the religion of Islam.",
   "episodes": [
-   44
+   44,
+   50
   ]
  },
  {
@@ -3795,7 +3880,8 @@
    30,
    40,
    41,
-   43
+   43,
+   50
   ]
  },
  {
@@ -4405,7 +4491,8 @@
    15,
    16,
    27,
-   37
+   37,
+   50
   ]
  },
  {
@@ -4596,7 +4683,8 @@
    45,
    46,
    47,
-   48
+   48,
+   50
   ]
  },
  {
@@ -4714,7 +4802,8 @@
   "category": "tribe",
   "meaning": "A tribe in the Hijaz region that attempted to trick Tibban As'ad into attacking the Ka'bah.",
   "episodes": [
-   2
+   2,
+   50
   ]
  },
  {
@@ -4989,6 +5078,15 @@
   ]
  },
  {
+  "translit": "Inna lillahi wa-inna ilayhi raji'un, Allahumma'-jurni fi musibati wa-akhlif li khayran minha",
+  "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+  "category": "phrase",
+  "meaning": "Indeed to Allah we belong and to Him we return; O Allah reward me in my affliction and replace it with better.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Inna sami'na quranan 'ajaba",
   "arabic": "إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا",
   "category": "phrase",
@@ -5087,7 +5185,8 @@
    43,
    44,
    46,
-   47
+   47,
+   50
   ]
  },
  {
@@ -5722,7 +5821,17 @@
   "episodes": [
    13,
    47,
-   48
+   48,
+   50
+  ]
+ },
+ {
+  "translit": "Khalid ibn Sa'id",
+  "arabic": "خَالِد بن سَعِيد",
+  "category": "person",
+  "meaning": "Early companion in Abyssinia who acted as wali for Umm Habibah.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -5917,7 +6026,8 @@
    43,
    44,
    45,
-   48
+   48,
+   50
   ]
  },
  {
@@ -6321,7 +6431,8 @@
    44,
    46,
    47,
-   48
+   48,
+   50
   ]
  },
  {
@@ -6431,6 +6542,15 @@
   "episodes": [
    10,
    22
+  ]
+ },
+ {
+  "translit": "masha'Allah",
+  "arabic": "مَا شَاءَ اللَّهُ",
+  "category": "phrase",
+  "meaning": "As Allah has willed.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -6816,6 +6936,15 @@
   ]
  },
  {
+  "translit": "murtaddin",
+  "arabic": "مُرْتَدِّين",
+  "category": "term",
+  "meaning": "Apostates who rebelled against Islam after the death of the Prophet ﷺ.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Mus'ab ibn Umair",
   "arabic": "مصعب بن عمير",
   "category": "person",
@@ -6855,7 +6984,8 @@
    35,
    40,
    43,
-   45
+   45,
+   50
   ]
  },
  {
@@ -7089,7 +7219,8 @@
   "category": "term",
   "meaning": "The Islamic marriage contract.",
   "episodes": [
-   36
+   36,
+   50
   ]
  },
  {
@@ -7369,7 +7500,8 @@
    45,
    46,
    47,
-   48
+   48,
+   50
   ]
  },
  {
@@ -7494,7 +7626,17 @@
    13,
    15,
    26,
-   30
+   30,
+   50
+  ]
+ },
+ {
+  "translit": "radiyallahu 'anha wa-ardaha",
+  "arabic": "رَضِيَ اللَّهُ عَنْهَا وَأَرْضَاهَا",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with her and make her pleased.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -7514,7 +7656,17 @@
    34,
    38,
    41,
-   43
+   43,
+   50
+  ]
+ },
+ {
+  "translit": "radiyallahu 'anhu wa-ardah",
+  "arabic": "رَضِيَ اللَّهُ عَنْهُ وَأَرْضَاهُ",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him and make him pleased.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -7730,7 +7882,8 @@
    43,
    44,
    47,
-   48
+   48,
+   50
   ]
  },
  {
@@ -8166,7 +8319,8 @@
    38,
    39,
    41,
-   47
+   47,
+   50
   ]
  },
  {
@@ -8573,7 +8727,8 @@
    34,
    38,
    43,
-   47
+   47,
+   50
   ]
  },
  {
@@ -8607,7 +8762,8 @@
    41,
    43,
    45,
-   46
+   46,
+   50
   ]
  },
  {
@@ -8617,6 +8773,15 @@
   "meaning": "Glorified and Exalted is He.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Sufyan ibn Khalid al-Hudhali",
+  "arabic": "سُفْيَان بن خَالِد الهُذَلِيّ",
+  "category": "person",
+  "meaning": "Leader of the Hudhayl tribe assassinated by Abdullah ibn Unays.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -9298,6 +9463,15 @@
   ]
  },
  {
+  "translit": "Tulayhah ibn Khuwaylid al-Asadi",
+  "arabic": "طُلَيْحَة بن خُوَيْلِد الأَسَدِيّ",
+  "category": "person",
+  "meaning": "Leader of Banu Asad who later claimed prophethood after the Prophet's death, repented, and died a martyr.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "U'idhuhu bi-Llahil-Wahid min sharri kulli hasid",
   "arabic": "أُعِيذُهُ بِاللَّهِ الْوَاحِدِ مِنْ شَرِّ كُلِّ حَاسِدٍ",
   "category": "phrase",
@@ -9344,6 +9518,15 @@
   ]
  },
  {
+  "translit": "Ubaydullah ibn Jahsh",
+  "arabic": "عُبَيْد اللَّه بن جَحْش",
+  "category": "person",
+  "meaning": "First husband of Umm Habibah who traveled to Abyssinia.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Ubayy ibn Khalaf",
   "arabic": "أُبَيّ بن خَلَف",
   "category": "person",
@@ -9362,7 +9545,8 @@
    16,
    46,
    47,
-   48
+   48,
+   50
   ]
  },
  {
@@ -9468,7 +9652,17 @@
   "category": "phrase",
   "meaning": "Mother of the Believers; a title given to each wife of the Prophet ﷺ.",
   "episodes": [
-   36
+   36,
+   50
+  ]
+ },
+ {
+  "translit": "Umm Habibah bint Abi Sufyan",
+  "arabic": "أُمّ حَبِيبَة بِنْت أَبِي سُفْيَان",
+  "category": "person",
+  "meaning": "Ramlah bint Abi Sufyan, wife of the Prophet ﷺ and Mother of the Believers.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -9515,7 +9709,8 @@
   "category": "person",
   "meaning": "Hind bint Abi Umayyah, early migrant to Abyssinia and later a Mother of the Believers as wife of the Prophet ﷺ.",
   "episodes": [
-   22
+   22,
+   50
   ]
  },
  {
@@ -10041,7 +10236,8 @@
   "meaning": "Divine revelation.",
   "episodes": [
    6,
-   13
+   13,
+   50
   ]
  },
  {
@@ -10054,13 +10250,23 @@
   ]
  },
  {
+  "translit": "wakil",
+  "arabic": "وَكِيل",
+  "category": "term",
+  "meaning": "Legal representative or agent.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "wal-'iyadhu billah",
   "arabic": "والعياذ بالله",
   "category": "phrase",
   "meaning": "We seek refuge in Allah.",
   "episodes": [
    19,
-   22
+   22,
+   50
   ]
  },
  {
@@ -10089,6 +10295,24 @@
   "meaning": "and praise be to Allah",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "wali",
+  "arabic": "وَلِي",
+  "category": "term",
+  "meaning": "Legal guardian in marriage.",
+  "episodes": [
+   50
+  ]
+ },
+ {
+  "translit": "walimah",
+  "arabic": "وَلِيمَة",
+  "category": "term",
+  "meaning": "Wedding feast.",
+  "episodes": [
+   50
   ]
  },
  {
@@ -10328,6 +10552,15 @@
   ]
  },
  {
+  "translit": "Ya Zayd",
+  "arabic": "يَا زَيْد",
+  "category": "phrase",
+  "meaning": "O Zayd.",
+  "episodes": [
+   50
+  ]
+ },
+ {
   "translit": "Ya'budunani la yushrikuna bi shay'a",
   "arabic": "يَعْبُدُونَنِي لَا يُشْرِكُونَ بِي شَيْئًا",
   "category": "phrase",
@@ -10431,7 +10664,8 @@
   "category": "term",
   "meaning": "Orphan.",
   "episodes": [
-   10
+   10,
+   50
   ]
  },
  {
@@ -10589,7 +10823,8 @@
   "meaning": "The adopted son and beloved companion of the Prophet ﷺ.",
   "episodes": [
    35,
-   44
+   44,
+   50
   ]
  },
  {
@@ -10610,6 +10845,15 @@
    13,
    15,
    44
+  ]
+ },
+ {
+  "translit": "Zaynab bint Jahsh",
+  "arabic": "زَيْنَب بِنْت جَحْش",
+  "category": "person",
+  "meaning": "Cousin and wife of the Prophet ﷺ and Mother of the Believers.",
+  "episodes": [
+   50
   ]
  },
  {
