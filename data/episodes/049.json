@@ -1314,5 +1314,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What honorific title was given to [[Hamzah ibn Abdul Muttalib|حمزة بن عبد المطلب]] after his martyrdom at Uhud?",
+   "a": "He was honored with the title [[Asadullah wa Asadu Rasulih|أَسَدُ اللَّهِ وَأَسَدُ رَسُولِهِ]], meaning the Lion of Allah and the Lion of His Messenger.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was strictly barred by the Prophet ﷺ from participating in the mobilization for [[Hamra' al-Asad|حمراء الأسد]]?",
+   "a": "[[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]], the leader of the hypocrites, was forbidden from joining.",
+   "chapter": 1
+  },
+  {
+   "q": "How did the [[Sahabah]] respond when ordered to pursue the enemy despite their physical injuries and exhaustion?",
+   "a": "They responded with [[sam'an wa ta'atah|سمعا وطاعة]], demonstrating unwavering obedience and readiness.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did the Prophet ﷺ immediately mobilize the believers for [[Hamra' al-Asad|حمراء الأسد]] the morning after Uhud?",
+   "a": "It served as a military tactic to preempt any Makkan attack on Madinah, restore Muslim morale, and regain the initiative.",
+   "chapter": 2
+  },
+  {
+   "q": "Who was used by the Quraysh to spread false and exaggerated rumors of a massive reinforcement army?",
+   "a": "[[Ma'bad al-Khuza'i|معبد الخزاعي]] was sent to intimidate the Muslims with false news.",
+   "chapter": 3
+  },
+  {
+   "q": "What phrase did the [[Sahabah]] declare upon hearing the intimidation rumors at [[Hamra' al-Asad|حمراء الأسد]]?",
+   "a": "They replied with [[Hasbunallahu wa ni'mal wakil|حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ]], placing their complete trust in Allah.",
+   "chapter": 3
+  },
+  {
+   "q": "Which chapter of the Qur'an provides the definitive commentary and wisdom regarding the events of Uhud?",
+   "a": "[[Ali 'Imran|آل عِمْرَان]], the third chapter of the Qur'an, discusses Uhud in detail.",
+   "chapter": 4
+  },
+  {
+   "q": "What lesson does the speaker draw from the Prophet's immediate mobilization after the setback at Uhud?",
+   "a": "Proactivity in the face of setbacks is essential, ensuring believers do not wallow in grief.",
+   "chapter": 1
+  }
+ ]
 }

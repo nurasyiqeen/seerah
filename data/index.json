@@ -816,20 +816,34 @@
  {
   "n": 49,
   "id": "7buGub9wK9o",
-  "title": "The Expedition of Hamraa Al-Asad",
+  "title": "The Expedition of Hamra' al-Asad and Lessons from Uhud",
   "duration": 1724,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following the conclusion of the Battle of Uhud, the Prophet ﷺ mourns the martyrs and his uncle Hamzah before leading a strategic pursuit of the Quraysh to Hamra' al-Asad. This episode details the psychological and military tactics used to restore Muslim morale and deter further attacks, concluded by a deep analysis of Quranic reflections on the battle's spiritual lessons.",
+  "chapters": [
+   "Mourning the Martyrs of Uhud",
+   "The Mobilization for Hamra' al-Asad",
+   "Psychological Warfare and Strategic Preemption",
+   "The Stand at Hamra' al-Asad",
+   "Quranic Lessons from the Battle of Uhud"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 50,
   "id": "QgUaFyPpPGw",
-  "title": "Events After Uhud",
-  "duration": 1454,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Post-Uhud Expeditions and Marriages of the Prophet ﷺ",
+  "duration": 1453,
+  "overview": "Following the Battle of Uhud, neighboring tribes attempted to exploit the perceived weakness of the Muslims in al-Madinah, prompting the Prophet ﷺ to dispatch strategic preemptive expeditions led by Abu Salamah and Abdullah ibn Unays. During this post-Uhud period, key personal and political developments took place, including Amr ibn al-As's encounter with al-Najashi in Abyssinia, and the marriages of the Prophet ﷺ to Umm Habibah, Umm Salamah, and Zaynab bint Jahsh. The episode also highlights the Islamic rulings regarding adoption and lineage.",
+  "chapters": [
+   "Expedition of Abu Salamah against Banu Asad",
+   "Expedition of Abdullah ibn Unays against Hudhayl",
+   "Amr ibn al-As in Abyssinia and Marriage to Umm Habibah",
+   "The Marriage of the Prophet ﷺ to Umm Salamah",
+   "Marriage to Zaynab bint Jahsh and Rulings on Adoption"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 51,
