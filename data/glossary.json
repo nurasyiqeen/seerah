@@ -422,7 +422,8 @@
    34,
    38,
    45,
-   47
+   47,
+   49
   ]
  },
  {
@@ -821,7 +822,8 @@
    44,
    46,
    47,
-   48
+   48,
+   49
   ]
  },
  {
@@ -2106,7 +2108,8 @@
   "category": "other",
   "meaning": "The third chapter of the Qur'an, which discusses the delegation from Najran.",
   "episodes": [
-   3
+   3,
+   49
   ]
  },
  {
@@ -2654,6 +2657,15 @@
    41,
    47,
    48
+  ]
+ },
+ {
+  "translit": "Asadullah wa Asadu Rasulih",
+  "arabic": "أَسَدُ اللَّهِ وَأَسَدُ رَسُولِهِ",
+  "category": "phrase",
+  "meaning": "The Lion of Allah and the Lion of His Messenger; an honorific for Hamzah.",
+  "episodes": [
+   49
   ]
  },
  {
@@ -3368,6 +3380,15 @@
   ]
  },
  {
+  "translit": "bil-mu'minina ra'ufun rahim",
+  "arabic": "بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ",
+  "category": "phrase",
+  "meaning": "To the believers, he is kind and merciful; a description of the Prophet ﷺ.",
+  "episodes": [
+   49
+  ]
+ },
+ {
   "translit": "Bilal",
   "arabic": "بلال",
   "category": "person",
@@ -4071,7 +4092,8 @@
   "meaning": "A military campaign led personally by Prophet Muhammad ﷺ.",
   "episodes": [
    38,
-   39
+   39,
+   49
   ]
  },
  {
@@ -4325,6 +4347,15 @@
   ]
  },
  {
+  "translit": "Hamra' al-Asad",
+  "arabic": "حمراء الأسد",
+  "category": "place",
+  "meaning": "An area a few miles outside Madinah where the Prophet ﷺ camped to deter the Quraysh.",
+  "episodes": [
+   49
+  ]
+ },
+ {
   "translit": "Hamzah",
   "arabic": "حمزة",
   "category": "person",
@@ -4350,7 +4381,8 @@
    39,
    41,
    47,
-   48
+   48,
+   49
   ]
  },
  {
@@ -4428,6 +4460,15 @@
   "meaning": "good and acceptable narration status",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "Hasbunallahu wa ni'mal wakil",
+  "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+  "category": "phrase",
+  "meaning": "Allah is sufficient for us, and He is the best Disposer of affairs.",
+  "episodes": [
+   49
   ]
  },
  {
@@ -6097,6 +6138,15 @@
   "meaning": "I am not a reader / I cannot read; the Prophet's ﷺ response to Jibril.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Ma'bad al-Khuza'i",
+  "arabic": "معبد الخزاعي",
+  "category": "person",
+  "meaning": "A messenger used during the expedition to Hamra' al-Asad to convey news between the camps.",
+  "episodes": [
+   49
   ]
  },
  {
@@ -8090,6 +8140,15 @@
   ]
  },
  {
+  "translit": "sam'an wa ta'atah",
+  "arabic": "سمعا وطاعة",
+  "category": "phrase",
+  "meaning": "To hear and to obey.",
+  "episodes": [
+   49
+  ]
+ },
+ {
   "translit": "San'a",
   "arabic": "صنعاء",
   "category": "place",
@@ -8218,7 +8277,8 @@
    24,
    33,
    35,
-   44
+   44,
+   49
   ]
  },
  {
@@ -8255,7 +8315,8 @@
   "meaning": "A martyr; one who dies in the cause of Allah.",
   "episodes": [
    20,
-   48
+   48,
+   49
   ]
  },
  {
