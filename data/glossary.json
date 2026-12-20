@@ -432,6 +432,15 @@
   ]
  },
  {
+  "translit": "Abdullah ibn Tariq",
+  "arabic": "عبد الله بن طارق",
+  "category": "person",
+  "meaning": "Companion captured at ar-Raji' who broke free and fought until martyrdom.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Abdullah ibn Ubayy ibn Salul",
   "arabic": "عَبْد اللَّهِ بن أُبَيّ بن سَلُول",
   "category": "person",
@@ -460,7 +469,8 @@
   "category": "person",
   "meaning": "Brave companion sent on a single-person mission to assassinate Sufyan ibn Khalid.",
   "episodes": [
-   50
+   50,
+   51
   ]
  },
  {
@@ -699,6 +709,15 @@
   ]
  },
  {
+  "translit": "Abu Bara",
+  "arabic": "أبو براء",
+  "category": "person",
+  "meaning": "Chieftain of Banu Amir (Amir ibn Malik) who requested teachers for his tribe and guaranteed their safety.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Abu Dawud al-Harithi",
   "arabic": "أَبُو دَاوُد الحَارِثِيّ",
   "category": "person",
@@ -853,7 +872,8 @@
    47,
    48,
    49,
-   50
+   50,
+   51
   ]
  },
  {
@@ -969,6 +989,15 @@
   "meaning": "Etiquette, good manners, and refined behavior.",
   "episodes": [
    16
+  ]
+ },
+ {
+  "translit": "Adal",
+  "arabic": "عضل",
+  "category": "tribe",
+  "meaning": "An Arab tribe that conspired with al-Qarah to betray the Muslim teachers.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -1128,7 +1157,8 @@
   "episodes": [
    15,
    23,
-   34
+   34,
+   51
   ]
  },
  {
@@ -1141,7 +1171,8 @@
    12,
    15,
    19,
-   43
+   43,
+   51
   ]
  },
  {
@@ -1530,7 +1561,8 @@
    29,
    31,
    35,
-   38
+   38,
+   51
   ]
  },
  {
@@ -1600,7 +1632,8 @@
    42,
    45,
    46,
-   50
+   50,
+   51
   ]
  },
  {
@@ -1737,6 +1770,15 @@
   ]
  },
  {
+  "translit": "al-Mundhir ibn Amr",
+  "arabic": "المنذر بن عمرو",
+  "category": "person",
+  "meaning": "Companion appointed leader of the 70 reciters sent to Banu Amir.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "al-Murzuban",
   "arabic": "المرزبان",
   "category": "person",
@@ -1828,6 +1870,15 @@
   ]
  },
  {
+  "translit": "al-Qarah",
+  "arabic": "القارة",
+  "category": "tribe",
+  "meaning": "An Arab tribe allied with Adal in the betrayal at ar-Raji'.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "al-Qasim",
   "arabic": "القاسم",
   "category": "person",
@@ -1863,6 +1914,15 @@
   "meaning": "The grand church built by Abrahah in Sana'a, Yemen.",
   "episodes": [
    5
+  ]
+ },
+ {
+  "translit": "al-Qurra'",
+  "arabic": "القراء",
+  "category": "term",
+  "meaning": "The reciters and scholars of the Qur'an among the companions.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -2134,7 +2194,8 @@
    35,
    37,
    41,
-   44
+   44,
+   51
   ]
  },
  {
@@ -2331,7 +2392,8 @@
   "category": "term",
   "meaning": "A trust or something given to someone to be kept safe.",
   "episodes": [
-   3
+   3,
+   51
   ]
  },
  {
@@ -2383,12 +2445,30 @@
   ]
  },
  {
+  "translit": "Amir ibn al-Tufayl",
+  "arabic": "عامر بن الطفيل",
+  "category": "person",
+  "meaning": "Chieftain of Banu Amir and nephew of Abu Bara who betrayed the companions at Bi'r Ma'unah.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Amir ibn Fuhayrah",
   "arabic": "عامر بن فهيرة",
   "category": "person",
   "meaning": "freed slave and servant of Abu Bakr who assisted in the migration",
   "episodes": [
    30
+  ]
+ },
+ {
+  "translit": "Amir ibn Malik",
+  "arabic": "عامر بن مالك",
+  "category": "person",
+  "meaning": "Leader of the Banu Amir tribe, known by his kunyah Abu Bara.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -2471,7 +2551,8 @@
   "category": "person",
   "meaning": "Companion sent by the Prophet ﷺ as an envoy to Abyssinia.",
   "episodes": [
-   50
+   50,
+   51
   ]
  },
  {
@@ -2581,12 +2662,30 @@
   ]
  },
  {
+  "translit": "ar-Raji'",
+  "arabic": "الرجيع",
+  "category": "place",
+  "meaning": "A water spring area between Makkah and Usfan where the ambush took place.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "ar-Ruh",
   "arabic": "الرُّوح",
   "category": "term",
   "meaning": "The Spirit, referring to the Archangel Jibril (Gabriel).",
   "episodes": [
    37
+  ]
+ },
+ {
+  "translit": "Arab",
+  "arabic": "عربي",
+  "category": "term",
+  "meaning": "An Arab person or member of the Arab peoples.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -2800,7 +2899,8 @@
   "meaning": "Companion instructed to execute Uqbah ibn Abi Mu'ayt.",
   "episodes": [
    41,
-   47
+   47,
+   51
   ]
  },
  {
@@ -3254,6 +3354,15 @@
   ]
  },
  {
+  "translit": "Banu Amir",
+  "arabic": "بنو عامر",
+  "category": "tribe",
+  "meaning": "An Arab tribe residing between Madinah and Najd.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Banu Asad",
   "arabic": "بَنُو أَسَد",
   "category": "tribe",
@@ -3263,12 +3372,30 @@
   ]
  },
  {
+  "translit": "Banu Damrah",
+  "arabic": "بنو ضمرة",
+  "category": "tribe",
+  "meaning": "The tribe to which Amr ibn Umayyah belonged.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Banu Makhzum",
   "arabic": "بنو مخزوم",
   "category": "tribe",
   "meaning": "A powerful sub-tribe of Quraysh involved in the dispute over placing the Black Stone.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Banu Nadir",
+  "arabic": "بنو النضير",
+  "category": "tribe",
+  "meaning": "A Jewish tribe residing in Madinah.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -3415,7 +3542,8 @@
   "category": "phrase",
   "meaning": "By the permission of Allah.",
   "episodes": [
-   41
+   41,
+   51
   ]
  },
  {
@@ -3424,7 +3552,8 @@
   "category": "place",
   "meaning": "Well of Ma'unah, site of a tragic massacre of Muslim Quran reciters.",
   "episodes": [
-   50
+   50,
+   51
   ]
  },
  {
@@ -3613,7 +3742,17 @@
   "meaning": "Inviting people to the truth and to the religion of Islam.",
   "episodes": [
    44,
-   50
+   50,
+   51
+  ]
+ },
+ {
+  "translit": "Dafinullah",
+  "arabic": "دفين الله",
+  "category": "term",
+  "meaning": "'The one buried by Allah' (Title given to Asim ibn Thabit radiyallahu 'anhu).",
+  "episodes": [
+   51
   ]
  },
  {
@@ -3715,6 +3854,15 @@
   ]
  },
  {
+  "translit": "Dhakwan",
+  "arabic": "ذكوان",
+  "category": "tribe",
+  "meaning": "An Arab tribe allied with Amir ibn al-Tufayl in the massacre at Bi'r Ma'unah.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "dhalim",
   "arabic": "ظالم",
   "category": "term",
@@ -3729,7 +3877,8 @@
   "category": "term",
   "meaning": "Remembrance and mention of Allah.",
   "episodes": [
-   31
+   31,
+   51
   ]
  },
  {
@@ -3860,7 +4009,8 @@
   "category": "term",
   "meaning": "Blood money paid as compensation for killing or wounding.",
   "episodes": [
-   8
+   8,
+   51
   ]
  },
  {
@@ -3881,7 +4031,8 @@
    40,
    41,
    43,
-   50
+   50,
+   51
   ]
  },
  {
@@ -3971,6 +4122,15 @@
   ]
  },
  {
+  "translit": "Faji'at Bi'r Ma'unah",
+  "arabic": "فاجعة بئر معونة",
+  "category": "event",
+  "meaning": "The Tragedy of Bi'r Ma'unah in which 70 reciters were martyred.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Fajr",
   "arabic": "فَجْر",
   "category": "term",
@@ -4048,7 +4208,8 @@
   "meaning": "In the path of Allah",
   "episodes": [
    7,
-   38
+   38,
+   51
   ]
  },
  {
@@ -4151,6 +4312,15 @@
   "meaning": "Surah 41 of the Qur'an ('Explained in Detail').",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Fuztu wa-Rabbi l-Ka'bah",
+  "arabic": "فزت ورب الكعبة",
+  "category": "phrase",
+  "meaning": "'I have succeeded, by the Lord of the Ka'bah!' (Uttered by Haram ibn Milhan upon being speared).",
+  "episodes": [
+   51
   ]
  },
  {
@@ -4339,6 +4509,15 @@
   ]
  },
  {
+  "translit": "Hadithat ar-Raji'",
+  "arabic": "حادثة الرجيع",
+  "category": "event",
+  "meaning": "The Incident of ar-Raji' where six companions were betrayed by Adal and al-Qarah.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Hadramawt",
   "arabic": "حضرموت",
   "category": "place",
@@ -4493,6 +4672,15 @@
    27,
    37,
    50
+  ]
+ },
+ {
+  "translit": "Haram ibn Milhan",
+  "arabic": "حرام بن ملحان",
+  "category": "person",
+  "meaning": "Companion sent with a letter to Amir ibn al-Tufayl and martyred at Bi'r Ma'unah.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -4803,7 +4991,8 @@
   "meaning": "A tribe in the Hijaz region that attempted to trick Tibban As'ad into attacking the Ka'bah.",
   "episodes": [
    2,
-   50
+   50,
+   51
   ]
  },
  {
@@ -4868,7 +5057,8 @@
    3,
    15,
    19,
-   41
+   41,
+   51
   ]
  },
  {
@@ -5186,7 +5376,8 @@
    44,
    46,
    47,
-   50
+   50,
+   51
   ]
  },
  {
@@ -5760,6 +5951,15 @@
   ]
  },
  {
+  "translit": "karamat",
+  "arabic": "كرامات",
+  "category": "term",
+  "meaning": "Miraculous favors or honors granted by Allah to righteous believers.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Kayfa anta ya Suraqah wa-fi yadayka siwaray Kisra?",
   "arabic": "كَيْفَ أَنْتَ يَا سُرَاقَةُ وَفِي يَدَيْكَ سِوَارَا كِسْرَى؟",
   "category": "phrase",
@@ -5811,6 +6011,15 @@
   "meaning": "Finished / settled",
   "episodes": [
    47
+  ]
+ },
+ {
+  "translit": "Khalid ibn al-Bukayr",
+  "arabic": "خالد بن البكير",
+  "category": "person",
+  "meaning": "Companion martyred in the ambush at ar-Raji'.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -5908,6 +6117,15 @@
   "episodes": [
    21,
    48
+  ]
+ },
+ {
+  "translit": "Khubayb ibn Adiy",
+  "arabic": "خبيب بن عدي",
+  "category": "person",
+  "meaning": "Companion captured at ar-Raji' and martyred by Quraysh in Makkah.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -6027,7 +6245,8 @@
    44,
    45,
    48,
-   50
+   50,
+   51
   ]
  },
  {
@@ -6432,7 +6651,8 @@
    46,
    47,
    48,
-   50
+   50,
+   51
   ]
  },
  {
@@ -6505,6 +6725,15 @@
   "meaning": "The Coptic mother of the Prophet's son Ibrahim.",
   "episodes": [
    13
+  ]
+ },
+ {
+  "translit": "Marthad ibn Abi Marthad",
+  "arabic": "مرثد بن أبي مرثد",
+  "category": "person",
+  "meaning": "Companion martyred in the ambush at ar-Raji'.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -6731,7 +6960,8 @@
   "category": "person",
   "meaning": "The first Umayyad Khalifah",
   "episodes": [
-   7
+   7,
+   51
   ]
  },
  {
@@ -6923,7 +7153,8 @@
    44,
    45,
    46,
-   47
+   47,
+   51
   ]
  },
  {
@@ -6995,6 +7226,15 @@
   "meaning": "A false prophet who emerged during the life of the Prophet ﷺ and was killed in the Ridda wars.",
   "episodes": [
    48
+  ]
+ },
+ {
+  "translit": "mushrikeen",
+  "arabic": "مشركين",
+  "category": "term",
+  "meaning": "Polytheists / idolaters.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -7446,6 +7686,15 @@
   ]
  },
  {
+  "translit": "qunut",
+  "arabic": "قنوت",
+  "category": "term",
+  "meaning": "Special supplication offered during prayer, especially during times of calamity.",
+  "episodes": [
+   51
+  ]
+ },
+ {
   "translit": "Qur'an",
   "arabic": "القرآن",
   "category": "term",
@@ -7501,7 +7750,8 @@
    46,
    47,
    48,
-   50
+   50,
+   51
   ]
  },
  {
@@ -7821,7 +8071,8 @@
   "meaning": "Plural of rak'ah, units of prayer in Islamic ritual worship",
   "episodes": [
    32,
-   36
+   36,
+   51
   ]
  },
  {
@@ -7893,6 +8144,15 @@
   "meaning": "May Allah be pleased with him.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Ri'l",
+  "arabic": "رعل",
+  "category": "tribe",
+  "meaning": "An Arab tribe allied with Amir ibn al-Tufayl in the massacre at Bi'r Ma'unah.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -8148,7 +8408,8 @@
    43,
    46,
    47,
-   48
+   48,
+   51
   ]
  },
  {
@@ -8203,7 +8464,8 @@
    36,
    37,
    40,
-   43
+   43,
+   51
   ]
  },
  {
@@ -8728,7 +8990,8 @@
    38,
    43,
    47,
-   50
+   50,
+   51
   ]
  },
  {
@@ -8781,7 +9044,8 @@
   "category": "person",
   "meaning": "Leader of the Hudhayl tribe assassinated by Abdullah ibn Unays.",
   "episodes": [
-   50
+   50,
+   51
   ]
  },
  {
@@ -8857,7 +9121,8 @@
   "category": "person",
   "meaning": "Qurayshi woman who offered gold for Asim ibn Thabit's skull after her brothers were killed",
   "episodes": [
-   47
+   47,
+   51
   ]
  },
  {
@@ -9360,7 +9625,8 @@
    19,
    22,
    24,
-   34
+   34,
+   51
   ]
  },
  {
@@ -9546,7 +9812,8 @@
    46,
    47,
    48,
-   50
+   50,
+   51
   ]
  },
  {
@@ -9823,6 +10090,15 @@
   "meaning": "Son of Zayd ibn al-Harithah and Umm Ayman, deeply beloved by the Prophet ﷺ.",
   "episodes": [
    42
+  ]
+ },
+ {
+  "translit": "Usayyah",
+  "arabic": "عصية",
+  "category": "tribe",
+  "meaning": "An Arab tribe allied with Amir ibn al-Tufayl in the massacre at Bi'r Ma'unah.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -10348,7 +10624,8 @@
    44,
    45,
    46,
-   48
+   48,
+   51
   ]
  },
  {
@@ -10408,7 +10685,8 @@
    33,
    38,
    41,
-   47
+   47,
+   51
   ]
  },
  {
@@ -10502,6 +10780,15 @@
   "meaning": "Urgent call: 'O Quraysh, O Quraysh!'",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "Ya Rasulallah",
+  "arabic": "يا رسول الله",
+  "category": "phrase",
+  "meaning": "'O Messenger of Allah'.",
+  "episodes": [
+   51
   ]
  },
  {
@@ -10783,6 +11070,15 @@
   "meaning": "Of illegitimate birth; a bastard whose lineage is falsely attributed.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Zayd ibn ad-Dathinnah",
+  "arabic": "زيد بن الدثنة",
+  "category": "person",
+  "meaning": "Companion captured at ar-Raji' and martyred by Quraysh in Makkah.",
+  "episodes": [
+   51
   ]
  },
  {
