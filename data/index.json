@@ -843,16 +843,24 @@
    "Marriage to Zaynab bint Jahsh and Rulings on Adoption"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 51,
   "id": "v27f65g3BFs",
-  "title": "The Tragedies of Bir Ma’unah and Al-Rajee’",
-  "duration": 1987,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Tragedies of Bi'r Ma'unah and ar-Raji'",
+  "duration": 1986,
+  "overview": "Approximately four months after the Battle of Uhud, the Muslim community suffered two devastating betrayals that resulted in the martyrdom of many elite companions. At Bi'r Ma'unah, seventy reciters of the Qur'an (al-Qurra') were ambushed and killed by Amir ibn al-Tufayl and allied tribes despite a pledge of protection given by Abu Bara. Shortly thereafter, six companions dispatched to teach Islam to the tribes of Adal and al-Qarah were betrayed at ar-Raji', leading to the martyrdom of companions including Asim ibn Thabit, Zayd ibn ad-Dathinnah, and Khubayb ibn Adiy.",
+  "chapters": [
+   "Abu Bara's Request and the Delegation of al-Qurra'",
+   "The Betrayal and Massacre at Bi'r Ma'unah",
+   "Aftermath of Bi'r Ma'unah and the Prophet's Qunut",
+   "The Deceitful Scheme of Adal and al-Qarah",
+   "The Ambush at ar-Raji' and the Divine Protection of Asim ibn Thabit",
+   "The Martyrdom of Zayd ibn ad-Dathinnah and Khubayb ibn Adiy"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 52,
