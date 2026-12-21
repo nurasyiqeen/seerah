@@ -224,6 +224,15 @@
   ]
  },
  {
+  "translit": "Abbad ibn Bishr",
+  "arabic": "عباد بن بشر",
+  "category": "person",
+  "meaning": "An Ansari companion known for his deep love of praying and reciting the Qur'an.",
+  "episodes": [
+   52
+  ]
+ },
+ {
   "translit": "Abd al-Dar",
   "arabic": "عَبْد الدَّار",
   "category": "person",
@@ -329,7 +338,8 @@
   "category": "person",
   "meaning": "The cousin of the Prophet ﷺ and foremost early Qur'anic exegete to whom Salman narrated his life story.",
   "episodes": [
-   33
+   33,
+   52
   ]
  },
  {
@@ -450,7 +460,8 @@
    38,
    45,
    47,
-   49
+   49,
+   52
   ]
  },
  {
@@ -695,7 +706,8 @@
    40,
    43,
    48,
-   50
+   50,
+   52
   ]
  },
  {
@@ -1633,7 +1645,8 @@
    45,
    46,
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -1974,7 +1987,8 @@
   "episodes": [
    38,
    39,
-   40
+   40,
+   52
   ]
  },
  {
@@ -2176,7 +2190,8 @@
    32,
    41,
    43,
-   46
+   46,
+   52
   ]
  },
  {
@@ -2204,7 +2219,8 @@
   "category": "person",
   "meaning": "Ali ibn Abi Talib, cousin and son-in-law of the Prophet ﷺ, fourth Caliph",
   "episodes": [
-   43
+   43,
+   52
   ]
  },
  {
@@ -2280,7 +2296,8 @@
   "meaning": "'Allah is the Greatest'.",
   "episodes": [
    22,
-   35
+   35,
+   52
   ]
  },
  {
@@ -2450,7 +2467,8 @@
   "category": "person",
   "meaning": "Chieftain of Banu Amir and nephew of Abu Bara who betrayed the companions at Bi'r Ma'unah.",
   "episodes": [
-   51
+   51,
+   52
   ]
  },
  {
@@ -2478,7 +2496,8 @@
   "meaning": "An early companion who suffered severe persecution in Makkah.",
   "episodes": [
    16,
-   21
+   21,
+   52
   ]
  },
  {
@@ -2532,6 +2551,15 @@
   ]
  },
  {
+  "translit": "Amr ibn Jahhash",
+  "arabic": "عمرو بن جحاش",
+  "category": "person",
+  "meaning": "A member of Banu al-Nadir who volunteered to drop a boulder onto the Prophet ﷺ.",
+  "episodes": [
+   52
+  ]
+ },
+ {
   "translit": "Amr ibn Luhayy",
   "arabic": "عمرو بن لحي",
   "category": "person",
@@ -2552,7 +2580,8 @@
   "meaning": "Companion sent by the Prophet ﷺ as an envoy to Abyssinia.",
   "episodes": [
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -3021,7 +3050,8 @@
    36,
    37,
    38,
-   45
+   45,
+   52
   ]
  },
  {
@@ -3109,7 +3139,8 @@
    45,
    46,
    47,
-   48
+   48,
+   52
   ]
  },
  {
@@ -3381,6 +3412,15 @@
   ]
  },
  {
+  "translit": "Banu Dumrah",
+  "arabic": "بنو ضمرة",
+  "category": "tribe",
+  "meaning": "An Arab tribe allied with or related to Amr ibn Umayyah al-Damri.",
+  "episodes": [
+   52
+  ]
+ },
+ {
   "translit": "Banu Makhzum",
   "arabic": "بنو مخزوم",
   "category": "tribe",
@@ -3395,7 +3435,8 @@
   "category": "tribe",
   "meaning": "A Jewish tribe residing in Madinah.",
   "episodes": [
-   51
+   51,
+   52
   ]
  },
  {
@@ -3404,7 +3445,8 @@
   "category": "tribe",
   "meaning": "The Jewish tribe of Madinah known for goldsmithing and military aggression, exiled after Badr",
   "episodes": [
-   45
+   45,
+   52
   ]
  },
  {
@@ -3431,7 +3473,8 @@
   "category": "tribe",
   "meaning": "One of the three major Jewish tribes in Madinah",
   "episodes": [
-   45
+   45,
+   52
   ]
  },
  {
@@ -3553,7 +3596,8 @@
   "meaning": "Well of Ma'unah, site of a tragic massacre of Muslim Quran reciters.",
   "episodes": [
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -3589,7 +3633,8 @@
    44,
    46,
    47,
-   50
+   50,
+   52
   ]
  },
  {
@@ -4010,7 +4055,8 @@
   "meaning": "Blood money paid as compensation for killing or wounding.",
   "episodes": [
    8,
-   51
+   51,
+   52
   ]
  },
  {
@@ -4338,7 +4384,8 @@
   "category": "tribe",
   "meaning": "A powerful Arab tribe allied with Bani Sulaym against Madinah",
   "episodes": [
-   46
+   46,
+   52
   ]
  },
  {
@@ -4349,7 +4396,8 @@
   "episodes": [
    38,
    39,
-   49
+   49,
+   52
   ]
  },
  {
@@ -4386,6 +4434,15 @@
   "meaning": "Military expedition led by the Prophet ﷺ in Rabi' al-Awwal 2 AH against a large Makkan caravan.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Ghazwat Dhat al-Riqa'",
+  "arabic": "غزوة ذات الرقاع",
+  "category": "event",
+  "meaning": "The Expedition of the Rags, named after the rags wrapped around the soldiers' worn feet.",
+  "episodes": [
+   52
   ]
  },
  {
@@ -5045,7 +5102,8 @@
   "meaning": "A chief leader of the Jewish tribe of Banu al-Nadir in Madinah who fiercely opposed the Prophet ﷺ",
   "episodes": [
    32,
-   46
+   46,
+   52
   ]
  },
  {
@@ -5377,7 +5435,8 @@
    46,
    47,
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -5750,7 +5809,8 @@
    26,
    27,
    37,
-   41
+   41,
+   52
   ]
  },
  {
@@ -5920,7 +5980,8 @@
    18,
    36,
    41,
-   47
+   47,
+   52
   ]
  },
  {
@@ -6054,6 +6115,15 @@
   ]
  },
  {
+  "translit": "Khandaq",
+  "arabic": "خندق",
+  "category": "event",
+  "meaning": "The Battle of the Trench (Ahzab).",
+  "episodes": [
+   52
+  ]
+ },
+ {
   "translit": "Khatam al-Nubuwwah",
   "arabic": "خاتم النبوة",
   "category": "term",
@@ -6079,7 +6149,8 @@
   "episodes": [
    2,
    3,
-   8
+   8,
+   52
   ]
  },
  {
@@ -6106,7 +6177,8 @@
    36,
    37,
    38,
-   45
+   45,
+   52
   ]
  },
  {
@@ -7087,7 +7159,17 @@
    32,
    40,
    44,
-   46
+   46,
+   52
+  ]
+ },
+ {
+  "translit": "Muhammad ibn Maslamah",
+  "arabic": "محمد بن مسلمة",
+  "category": "person",
+  "meaning": "An Ansari companion sent by the Prophet ﷺ to deliver the expulsion ultimatum to Banu al-Nadir.",
+  "episodes": [
+   52
   ]
  },
  {
@@ -7154,7 +7236,8 @@
    45,
    46,
    47,
-   51
+   51,
+   52
   ]
  },
  {
@@ -7966,7 +8049,8 @@
    28,
    33,
    40,
-   46
+   46,
+   52
   ]
  },
  {
@@ -7993,7 +8077,8 @@
   "category": "phrase",
   "meaning": "'May Allah be pleased with them both'.",
   "episodes": [
-   33
+   33,
+   52
   ]
  },
  {
@@ -8409,7 +8494,8 @@
    46,
    47,
    48,
-   51
+   51,
+   52
   ]
  },
  {
@@ -8465,7 +8551,8 @@
    37,
    40,
    43,
-   51
+   51,
+   52
   ]
  },
  {
@@ -8513,6 +8600,15 @@
   "episodes": [
    34,
    36
+  ]
+ },
+ {
+  "translit": "Salat al-Khawf",
+  "arabic": "صلاة الخوف",
+  "category": "term",
+  "meaning": "The prescribed Fear Prayer performed in shifts during active military danger.",
+  "episodes": [
+   52
   ]
  },
  {
@@ -8662,7 +8758,8 @@
    36,
    38,
    42,
-   43
+   43,
+   52
   ]
  },
  {
@@ -8991,7 +9088,8 @@
    43,
    47,
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -9026,7 +9124,8 @@
    43,
    45,
    46,
-   50
+   50,
+   52
   ]
  },
  {
@@ -9349,6 +9448,15 @@
   ]
  },
  {
+  "translit": "Surat al-Hashr",
+  "arabic": "سورة الحشر",
+  "category": "term",
+  "meaning": "The 59th chapter of the Qur'an, revealed regarding the expulsion of Banu al-Nadir.",
+  "episodes": [
+   52
+  ]
+ },
+ {
   "translit": "Surat al-Ikhlas",
   "arabic": "سُورَة الإِخْلَاص",
   "category": "term",
@@ -9471,7 +9579,8 @@
   "category": "term",
   "meaning": "Exegesis or interpretation of the Qur'an.",
   "episodes": [
-   3
+   3,
+   52
   ]
  },
  {
@@ -9499,7 +9608,8 @@
   "category": "term",
   "meaning": "The proclamation of 'Allahu Akbar'.",
   "episodes": [
-   22
+   22,
+   52
   ]
  },
  {
@@ -9813,7 +9923,8 @@
    47,
    48,
    50,
-   51
+   51,
+   52
   ]
  },
  {
@@ -9833,6 +9944,15 @@
   "episodes": [
    9,
    30
+  ]
+ },
+ {
+  "translit": "Umar",
+  "arabic": "عمر",
+  "category": "person",
+  "meaning": "Umar ibn al-Khattab, a senior companion and the second Caliph of Islam.",
+  "episodes": [
+   52
   ]
  },
  {
@@ -10562,6 +10682,15 @@
   "episodes": [
    18,
    30
+  ]
+ },
+ {
+  "translit": "wal-iyadhubillah",
+  "arabic": "والعياذ بالله",
+  "category": "phrase",
+  "meaning": "And with Allah we seek refuge.",
+  "episodes": [
+   52
   ]
  },
  {
