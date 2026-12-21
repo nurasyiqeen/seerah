@@ -860,16 +860,24 @@
    "The Martyrdom of Zayd ibn ad-Dathinnah and Khubayb ibn Adiy"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 52,
   "id": "bCYLsqsRzJY",
-  "title": "The Expulsion of Banu An-Nadeer",
-  "duration": 1476,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Siege of Banu al-Nadir and Ghazwat Dhat al-Riqa'",
+  "duration": 1475,
+  "overview": "This episode covers the confrontation between the Muslims and the Jewish tribe of Banu al-Nadir following their plot to assassinate the Prophet ﷺ, culminating in their six-night siege and eventual exile from al-Madinah. The lecture also details the revelation of Surat al-Hashr regarding this event, the expedition of Ghazwat Dhat al-Riqa' against the tribe of Ghatafan, the revelation of Salat al-Khawf, and the remarkable devotion of Abbad ibn Bishr during night guard duty.",
+  "chapters": [
+   "The Aftermath of Bi'r Ma'unah and the Blood Money Obligation",
+   "Banu al-Nadir's Treason and Assassination Plot",
+   "The Siege and Expulsion of Banu al-Nadir",
+   "Revelation of Surat al-Hashr",
+   "Ghazwat Dhat al-Riqa' and the Revelation of Salat al-Khawf",
+   "The Devotion of Abbad ibn Bishr During Guard Duty"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 53,
