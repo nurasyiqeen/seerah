@@ -2137,5 +2137,42 @@
    "kind": "speech",
    "text": "[[Wallahu a'lam|الله أعلم]] wa [[ṣallallāhu wa sallama wa bāraka ʿalā nabiyyinā Muḥammad wa-ʿalā ālihī wa-ṣaḥbihī ajmaʿīn|صلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين]]."
   }
+ ],
+ "review": [
+  {
+   "q": "Which companion suggested digging a trench ([[khandaq|الخندق]]) to defend [[al-Madinah|المدينة]]?",
+   "a": "[[Salman al-Farisi|سلمان الفارسي]] suggested the trench based on Persian military tactics.",
+   "chapter": 3
+  },
+  {
+   "q": "Why was the trench ([[khandaq|الخندق]]) dug specifically on the northern side of [[al-Madinah|المدينة]]?",
+   "a": "The other sides of the city were naturally protected by lava fields and dense orchards.",
+   "chapter": 4
+  },
+  {
+   "q": "Who orchestrated the grand coalition ([[al-Ahzab|الأحزاب]]) against [[al-Madinah|المدينة]] after their exile?",
+   "a": "The exiled leaders of [[Banu al-Nadir|بنو النضير]] in [[Khaybar|خيبر]], including [[Huyayy ibn Akhtab|حيي بن أخطب]], orchestrated the coalition.",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson does the speaker draw from the adoption of the Persian trench strategy?",
+   "a": "The value of consultation ([[shura|شورى]]) and being open to expertise and good ideas from other cultures.",
+   "chapter": 3
+  },
+  {
+   "q": "How did the [[munafiqin|منافقين]] behave while the believers were digging the trench?",
+   "a": "They were lazy and made excuses to leave, claiming their houses were exposed.",
+   "chapter": 4
+  },
+  {
+   "q": "What miracle occurred during the digging of the trench regarding [[Jabir ibn Abdullah|جابر بن عبد الله]]'s feast?",
+   "a": "A small lamb and a little grain were blessed to feed one thousand starving men until they were full.",
+   "chapter": 5
+  },
+  {
+   "q": "What future conquests did the Prophet ﷺ prophesy while striking a massive rock in the trench?",
+   "a": "He foresaw the Muslim conquests of [[al-Sham|الشَّام]], Persia, and Yemen.",
+   "chapter": 6
+  }
  ]
 }

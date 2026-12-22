@@ -877,16 +877,25 @@
    "The Devotion of Abbad ibn Bishr During Guard Duty"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 53,
   "id": "atEWUCXFiUw",
-  "title": "Preparing for the Battle of Al-Khandaq",
-  "duration": 2233,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Preparation for the Battle of the Trench",
+  "duration": 2232,
+  "overview": "Following the events of Uhud, the Prophet ﷺ led expeditions to Dawmat al-Jandal and Badr al-Maw'id, asserting Muslim strength. Meanwhile, the exiled Banu al-Nadir forged a massive confederation of tribes to besiege Madinah, prompting the Muslims to adopt a novel defensive strategy by digging a trench around the city.",
+  "chapters": [
+   "The Expedition to Dawmat al-Jandal",
+   "Ghazwat Badr al-Maw'id: The Broken Appointment",
+   "The Formation of the Confederation (al-Ahzab)",
+   "The Strategy of the Trench",
+   "Logistics and the Hypocrites",
+   "The Miracle of Jabir's Feast",
+   "The Rock and Prophecies of Global Conquest"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 54,
