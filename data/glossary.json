@@ -885,7 +885,8 @@
    48,
    49,
    50,
-   51
+   51,
+   53
   ]
  },
  {
@@ -1092,7 +1093,8 @@
   "meaning": "The household of the Prophet Muhammad ﷺ.",
   "episodes": [
    41,
-   47
+   47,
+   53
   ]
  },
  {
@@ -1102,7 +1104,8 @@
   "meaning": "People of the Book; followers of previous monotheistic scriptures (Jews and Christians).",
   "episodes": [
    15,
-   28
+   28,
+   53
   ]
  },
  {
@@ -1236,6 +1239,15 @@
    15,
    19,
    41
+  ]
+ },
+ {
+  "translit": "al-Ahzab",
+  "arabic": "الأحزاب",
+  "category": "event",
+  "meaning": "The Confederates; also refers to the Battle of the Trench.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -1622,6 +1634,15 @@
   ]
  },
  {
+  "translit": "al-Mada'in",
+  "arabic": "المدائن",
+  "category": "place",
+  "meaning": "The Sasanian capital of Persia (Ctesiphon).",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "al-Madinah",
   "arabic": "الْمَدِينَة",
   "category": "place",
@@ -1646,7 +1667,8 @@
    46,
    50,
    51,
-   52
+   52,
+   53
   ]
  },
  {
@@ -1870,7 +1892,8 @@
   "category": "event",
   "meaning": "Major historic battle between the Muslims and the Sasanian Persian Empire.",
   "episodes": [
-   50
+   50,
+   53
   ]
  },
  {
@@ -1988,7 +2011,8 @@
    38,
    39,
    40,
-   52
+   52,
+   53
   ]
  },
  {
@@ -2118,7 +2142,17 @@
   "category": "person",
   "meaning": "The title/nickname of Husayl ibn Jabir, the father of Hudhayfah, accidentally killed at Uhud.",
   "episodes": [
-   48
+   48,
+   53
+  ]
+ },
+ {
+  "translit": "al-Yarmuk",
+  "arabic": "اليرموك",
+  "category": "event",
+  "meaning": "A decisive battle in the conquest of al-Sham.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -2210,7 +2244,8 @@
    37,
    41,
    44,
-   51
+   51,
+   53
   ]
  },
  {
@@ -2297,7 +2332,8 @@
   "episodes": [
    22,
    35,
-   52
+   52,
+   53
   ]
  },
  {
@@ -2515,7 +2551,8 @@
   "category": "person",
   "meaning": "The brother of Hassan who assassinated him and subsequently suffered from severe insomnia.",
   "episodes": [
-   3
+   3,
+   53
   ]
  },
  {
@@ -2650,7 +2687,8 @@
    45,
    46,
    47,
-   48
+   48,
+   53
   ]
  },
  {
@@ -3140,7 +3178,8 @@
    46,
    47,
    48,
-   52
+   52,
+   53
   ]
  },
  {
@@ -3372,7 +3411,8 @@
   "meaning": "One of the three major Jewish tribes in Madinah",
   "episodes": [
    45,
-   46
+   46,
+   53
   ]
  },
  {
@@ -3430,6 +3470,15 @@
   ]
  },
  {
+  "translit": "Banu Murrah",
+  "arabic": "بنو مرة",
+  "category": "tribe",
+  "meaning": "One of the tribes involved in the confederation.",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "Banu Nadir",
   "arabic": "بنو النضير",
   "category": "tribe",
@@ -3455,7 +3504,8 @@
   "category": "tribe",
   "meaning": "The Jewish goldsmith tribe exiled from Madinah after Badr",
   "episodes": [
-   46
+   46,
+   53
   ]
  },
  {
@@ -3474,7 +3524,8 @@
   "meaning": "One of the three major Jewish tribes in Madinah",
   "episodes": [
    45,
-   52
+   52,
+   53
   ]
  },
  {
@@ -3503,6 +3554,15 @@
   "meaning": "An influential Arab tribe that had a non-aggression pact with Persia.",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "Banu Sulaym",
+  "arabic": "بنو سليم",
+  "category": "tribe",
+  "meaning": "A tribe that participated in the siege of Madinah.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -3876,6 +3936,15 @@
    32,
    33,
    35
+  ]
+ },
+ {
+  "translit": "Dawmat al-Jandal",
+  "arabic": "دومة الجندل",
+  "category": "place",
+  "meaning": "A strategic location in the northern Arabian Peninsula.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -4385,7 +4454,8 @@
   "meaning": "A powerful Arab tribe allied with Bani Sulaym against Madinah",
   "episodes": [
    46,
-   52
+   52,
+   53
   ]
  },
  {
@@ -4397,7 +4467,8 @@
    38,
    39,
    49,
-   52
+   52,
+   53
   ]
  },
  {
@@ -4407,6 +4478,24 @@
   "meaning": "The first ghazwah led personally by Prophet Muhammad ﷺ in Safar 2 AH, also known as Ghazwat Waddan.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Ghazwat al-Ahzab",
+  "arabic": "غزوة الأحزاب",
+  "category": "event",
+  "meaning": "The Battle of the Confederates.",
+  "episodes": [
+   53
+  ]
+ },
+ {
+  "translit": "Ghazwat al-Khandaq",
+  "arabic": "غزوة الخندق",
+  "category": "event",
+  "meaning": "The Battle of the Trench.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -4428,12 +4517,57 @@
   ]
  },
  {
+  "translit": "Ghazwat Badr al-Akhirah",
+  "arabic": "غزوة بدر الآخرة",
+  "category": "event",
+  "meaning": "The last expedition of Badr, occurring a year after Uhud.",
+  "episodes": [
+   53
+  ]
+ },
+ {
+  "translit": "Ghazwat Badr al-Kubra",
+  "arabic": "غزوة بدر الكبرى",
+  "category": "event",
+  "meaning": "The major Battle of Badr in the 2nd year of Hijrah.",
+  "episodes": [
+   53
+  ]
+ },
+ {
+  "translit": "Ghazwat Badr al-Maw'id",
+  "arabic": "غزوة بدر الموعد",
+  "category": "event",
+  "meaning": "The Battle of the Appointment at Badr.",
+  "episodes": [
+   53
+  ]
+ },
+ {
+  "translit": "Ghazwat Badr al-Sughra",
+  "arabic": "غزوة بدر الصغرى",
+  "category": "event",
+  "meaning": "The minor battle/expedition of Badr involving Kurz ibn Jabir al-Fihri.",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "Ghazwat Buwat",
   "arabic": "غَزْوَة بُوَاط",
   "category": "event",
   "meaning": "Military expedition led by the Prophet ﷺ in Rabi' al-Awwal 2 AH against a large Makkan caravan.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Ghazwat Dawmat al-Jandal",
+  "arabic": "غزوة دومة الجندل",
+  "category": "event",
+  "meaning": "The expedition to the northern border of the peninsula to intercept tribes planning to attack Madinah.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -4929,7 +5063,8 @@
    46,
    47,
    48,
-   50
+   50,
+   53
   ]
  },
  {
@@ -5103,7 +5238,8 @@
   "episodes": [
    32,
    46,
-   52
+   52,
+   53
   ]
  },
  {
@@ -5268,7 +5404,8 @@
    32,
    34,
    41,
-   43
+   43,
+   53
   ]
  },
  {
@@ -5592,7 +5729,8 @@
    36,
    41,
    44,
-   45
+   45,
+   53
   ]
  },
  {
@@ -5646,6 +5784,15 @@
   "meaning": "The Mountain of Light; the mountain in Makkah where the Cave of Hira is located.",
   "episodes": [
    14
+  ]
+ },
+ {
+  "translit": "Jabir ibn Abdullah",
+  "arabic": "جابر بن عبد الله",
+  "category": "person",
+  "meaning": "A young companion known for the miracle of the meal during the digging of the trench.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -5845,6 +5992,15 @@
    17,
    20,
    26
+  ]
+ },
+ {
+  "translit": "Ju'ayl",
+  "arabic": "جُعَيْل",
+  "category": "person",
+  "meaning": "A companion whose name meant 'dung beetle' and was changed by the Prophet ﷺ.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -6120,7 +6276,8 @@
   "category": "event",
   "meaning": "The Battle of the Trench (Ahzab).",
   "episodes": [
-   52
+   52,
+   53
   ]
  },
  {
@@ -6150,7 +6307,8 @@
    2,
    3,
    8,
-   52
+   52,
+   53
   ]
  },
  {
@@ -6256,7 +6414,17 @@
   "episodes": [
    40,
    41,
-   44
+   44,
+   53
+  ]
+ },
+ {
+  "translit": "Kinanah ibn Abi al-Huqayq",
+  "arabic": "كنانة بن أبي الحقيق",
+  "category": "person",
+  "meaning": "A Jewish leader from Khaybar involved in the confederation.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -6318,7 +6486,8 @@
    45,
    48,
    50,
-   51
+   51,
+   53
   ]
  },
  {
@@ -6364,7 +6533,8 @@
   "category": "person",
   "meaning": "Pagan warrior who raided Madinah's pastures before later accepting Islam.",
   "episodes": [
-   38
+   38,
+   53
   ]
  },
  {
@@ -6724,7 +6894,8 @@
    47,
    48,
    50,
-   51
+   51,
+   53
   ]
  },
  {
@@ -7046,6 +7217,15 @@
   ]
  },
  {
+  "translit": "mu'jizah",
+  "arabic": "معجزة",
+  "category": "term",
+  "meaning": "A miracle performed by a Prophet.",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "mu'tad",
   "arabic": "معتد",
   "category": "term",
@@ -7123,7 +7303,8 @@
    40,
    41,
    42,
-   44
+   44,
+   53
   ]
  },
  {
@@ -7237,7 +7418,8 @@
    46,
    47,
    51,
-   52
+   52,
+   53
   ]
  },
  {
@@ -7574,6 +7756,15 @@
   ]
  },
  {
+  "translit": "Nu'aym ibn Mas'ud",
+  "arabic": "نعيم بن مسعود",
+  "category": "person",
+  "meaning": "A man used by Abu Sufyan to intimidate the Muslims; he later became Muslim.",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "nubuwwah",
   "arabic": "نبوة",
   "category": "term",
@@ -7626,6 +7817,15 @@
   "meaning": "City/locality from where the group of jinn originated.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Nusirtu bir-ru'bi masirata shahr",
+  "arabic": "نصرت بالرعب مسيرة شهر",
+  "category": "phrase",
+  "meaning": "A Prophetic statement: 'I have been given victory through awe for the distance of one month'.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -7834,7 +8034,8 @@
    47,
    48,
    50,
-   51
+   51,
+   53
   ]
  },
  {
@@ -7876,7 +8077,8 @@
   "meaning": "The third month of the Islamic lunar calendar, during which the Prophet ﷺ was born.",
   "episodes": [
    9,
-   12
+   12,
+   53
   ]
  },
  {
@@ -8219,7 +8421,8 @@
    44,
    47,
    48,
-   50
+   50,
+   53
   ]
  },
  {
@@ -8640,6 +8843,15 @@
   ]
  },
  {
+  "translit": "Sallam ibn Mushkim",
+  "arabic": "سلام بن مشكم",
+  "category": "person",
+  "meaning": "A prominent leader of the Jews in Khaybar.",
+  "episodes": [
+   53
+  ]
+ },
+ {
   "translit": "Salman al-Farisi",
   "arabic": "سلمان الفارسي",
   "category": "person",
@@ -8647,7 +8859,8 @@
   "episodes": [
    32,
    33,
-   34
+   34,
+   53
   ]
  },
  {
@@ -8666,6 +8879,15 @@
   "meaning": "Historic capital city in Yemen",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Sana",
+  "arabic": "صنعاء",
+  "category": "place",
+  "meaning": "The capital of Yemen.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -8777,7 +8999,8 @@
   "category": "term",
   "meaning": "The eighth month of the Islamic calendar",
   "episodes": [
-   39
+   39,
+   53
   ]
  },
  {
@@ -8902,7 +9125,8 @@
    39,
    45,
    46,
-   47
+   47,
+   53
   ]
  },
  {
@@ -8975,6 +9199,15 @@
   "meaning": "The mountain valley near Makkah where Banu Hashim was boycotted.",
   "episodes": [
    24
+  ]
+ },
+ {
+  "translit": "Shibh al-Jazirah al-Arabiyyah",
+  "arabic": "شبه الجزيرة العربية",
+  "category": "place",
+  "meaning": "The Arabian Peninsula.",
+  "episodes": [
+   53
   ]
  },
  {
@@ -9089,7 +9322,8 @@
    47,
    50,
    51,
-   52
+   52,
+   53
   ]
  },
  {
@@ -9736,7 +9970,8 @@
    22,
    24,
    34,
-   51
+   51,
+   53
   ]
  },
  {
@@ -9924,7 +10159,8 @@
    48,
    50,
    51,
-   52
+   52,
+   53
   ]
  },
  {
@@ -10815,7 +11051,8 @@
    38,
    41,
    47,
-   51
+   51,
+   53
   ]
  },
  {
@@ -10917,7 +11154,8 @@
   "category": "phrase",
   "meaning": "'O Messenger of Allah'.",
   "episodes": [
-   51
+   51,
+   53
   ]
  },
  {
