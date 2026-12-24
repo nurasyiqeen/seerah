@@ -707,7 +707,8 @@
    43,
    48,
    50,
-   52
+   52,
+   54
   ]
  },
  {
@@ -886,7 +887,8 @@
    49,
    50,
    51,
-   53
+   53,
+   54
   ]
  },
  {
@@ -1010,7 +1012,8 @@
   "category": "tribe",
   "meaning": "An Arab tribe that conspired with al-Qarah to betray the Muslim teachers.",
   "episodes": [
-   51
+   51,
+   54
   ]
  },
  {
@@ -1504,7 +1507,17 @@
   "episodes": [
    43,
    45,
-   50
+   50,
+   54
+  ]
+ },
+ {
+  "translit": "Al-harbu khud'ah",
+  "arabic": "الحرب خدعة",
+  "category": "phrase",
+  "meaning": "War is deception.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -1668,7 +1681,8 @@
    50,
    51,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -1699,6 +1713,15 @@
   "meaning": "Those who have earned Allah's anger (by knowing the truth but rejecting it).",
   "episodes": [
    35
+  ]
+ },
+ {
+  "translit": "al-Masajid al-Sab'ah",
+  "arabic": "المساجد السبعة",
+  "category": "place",
+  "meaning": "The Seven Mosques, a historic location in al-Madinah marking the guard stations along the trench.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -1911,7 +1934,8 @@
   "category": "tribe",
   "meaning": "An Arab tribe allied with Adal in the betrayal at ar-Raji'.",
   "episodes": [
-   51
+   51,
+   54
   ]
  },
  {
@@ -2012,7 +2036,8 @@
    39,
    40,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -2164,7 +2189,8 @@
    15,
    22,
    36,
-   47
+   47,
+   54
   ]
  },
  {
@@ -2285,7 +2311,8 @@
    41,
    46,
    47,
-   48
+   48,
+   54
   ]
  },
  {
@@ -2370,6 +2397,15 @@
   "meaning": "Supplication of the Prophet ﷺ: 'O Allah, if this group of Muslims is destroyed, You will not be worshipped on earth.'",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "Allahumma munzilal-kitab, sarial-hisab, Allahummahzimil-ahzab, Allahummahzimhum wa-zalzilhum!",
+  "arabic": "اللهم منزل الكتاب سريع الحساب اللهم اهزم الأحزاب اللهم اهزمهم وزلزلهم",
+  "category": "phrase",
+  "meaning": "O Allah, Revealer of the Book, Swift in calling to account, defeat the confederates; O Allah, defeat them and shake them!",
+  "episodes": [
+   54
   ]
  },
  {
@@ -2553,6 +2589,15 @@
   "episodes": [
    3,
    53
+  ]
+ },
+ {
+  "translit": "Amr ibn Abd Wudd",
+  "arabic": "عمرو بن عبد ود",
+  "category": "person",
+  "meaning": "Renowned Qurayshi champion reputed to equal 1,000 knights, killed by Ali ibn Abi Talib in a duel.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -2942,6 +2987,15 @@
   ]
  },
  {
+  "translit": "Ashhadu an la ilaha illallah wa ashhadu anna Muhammadan Rasūlullāh",
+  "arabic": "أشهد أن لا إله إلا الله وأشهد أن محمدا رسول الله",
+  "category": "phrase",
+  "meaning": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Ashhadu annaka Rasulullah",
   "arabic": "أَشْهَدُ أَنَّكَ رَسُولُ اللَّهِ",
   "category": "phrase",
@@ -3089,7 +3143,8 @@
    37,
    38,
    45,
-   52
+   52,
+   54
   ]
  },
  {
@@ -3179,7 +3234,17 @@
    47,
    48,
    52,
-   53
+   53,
+   54
+  ]
+ },
+ {
+  "translit": "bakhil",
+  "arabic": "بخيل",
+  "category": "term",
+  "meaning": "Miserly; ungenerous.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -3412,7 +3477,8 @@
   "episodes": [
    45,
    46,
-   53
+   53,
+   54
   ]
  },
  {
@@ -3439,7 +3505,8 @@
   "category": "tribe",
   "meaning": "An Arab tribe that attempted to attack al-Madinah after the Battle of Uhud.",
   "episodes": [
-   50
+   50,
+   54
   ]
  },
  {
@@ -3475,7 +3542,8 @@
   "category": "tribe",
   "meaning": "One of the tribes involved in the confederation.",
   "episodes": [
-   53
+   53,
+   54
   ]
  },
  {
@@ -3495,7 +3563,8 @@
   "meaning": "The Jewish tribe of Madinah known for goldsmithing and military aggression, exiled after Badr",
   "episodes": [
    45,
-   52
+   52,
+   54
   ]
  },
  {
@@ -3525,7 +3594,8 @@
   "episodes": [
    45,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -3562,7 +3632,8 @@
   "category": "tribe",
   "meaning": "A tribe that participated in the siege of Madinah.",
   "episodes": [
-   53
+   53,
+   54
   ]
  },
  {
@@ -3694,7 +3765,8 @@
    46,
    47,
    50,
-   52
+   52,
+   54
   ]
  },
  {
@@ -3996,6 +4068,15 @@
   ]
  },
  {
+  "translit": "Dhirar ibn al-Khattab",
+  "arabic": "ضرار بن الخطاب",
+  "category": "person",
+  "meaning": "Qurayshi warrior who crossed the trench with Amr ibn Abd Wudd.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Dhu al-Hijjah",
   "arabic": "ذو الحجة",
   "category": "term",
@@ -4114,7 +4195,8 @@
   "category": "term",
   "meaning": "Silver currency coins.",
   "episodes": [
-   40
+   40,
+   54
   ]
  },
  {
@@ -4147,7 +4229,8 @@
    41,
    43,
    50,
-   51
+   51,
+   54
   ]
  },
  {
@@ -4455,7 +4538,8 @@
   "episodes": [
    46,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -4495,7 +4579,8 @@
   "category": "event",
   "meaning": "The Battle of the Trench.",
   "episodes": [
-   53
+   53,
+   54
   ]
  },
  {
@@ -4862,7 +4947,8 @@
    16,
    27,
    37,
-   50
+   50,
+   54
   ]
  },
  {
@@ -4962,7 +5048,8 @@
   "category": "person",
   "meaning": "An Ansar companion and famed poet of the Prophet ﷺ who witnessed the Jewish monk's declaration in Madinah as a child.",
   "episodes": [
-   9
+   9,
+   54
   ]
  },
  {
@@ -5064,7 +5151,8 @@
    47,
    48,
    50,
-   53
+   53,
+   54
   ]
  },
  {
@@ -5168,6 +5256,15 @@
   ]
  },
  {
+  "translit": "Hubayrah ibn Abi Wahb",
+  "arabic": "هبيرة بن أبي وهب",
+  "category": "person",
+  "meaning": "Qurayshi warrior who crossed the trench alongside Amr ibn Abd Wudd.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Hudhayfah",
   "arabic": "حذيفة",
   "category": "person",
@@ -5239,7 +5336,8 @@
    32,
    46,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -5340,6 +5438,15 @@
   ]
  },
  {
+  "translit": "Ikrimah ibn Abi Jahl",
+  "arabic": "عكرمة بن أبي جهل",
+  "category": "person",
+  "meaning": "Pagan commander who temporarily crossed the trench with Amr ibn Abd Wudd.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Ilayya ya Ibadallah!",
   "arabic": "إلي يا عباد الله",
   "category": "phrase",
@@ -5405,7 +5512,8 @@
    34,
    41,
    43,
-   53
+   53,
+   54
   ]
  },
  {
@@ -5573,7 +5681,8 @@
    47,
    50,
    51,
-   52
+   52,
+   54
   ]
  },
  {
@@ -5638,6 +5747,15 @@
   "meaning": "Shoot, O Sa'd! May my father and mother be ransomed for you",
   "episodes": [
    47
+  ]
+ },
+ {
+  "translit": "Irtahilu fa-inni murtahil",
+  "arabic": "ارتحلوا فإني مرتحل",
+  "category": "phrase",
+  "meaning": "Depart, for I am departing (Abu Sufyan's retreat command).",
+  "episodes": [
+   54
   ]
  },
  {
@@ -5849,7 +5967,8 @@
   "meaning": "Congregational prayer or the community of believers.",
   "episodes": [
    36,
-   37
+   37,
+   54
   ]
  },
  {
@@ -6060,6 +6179,15 @@
   "meaning": "A wealthy Jewish leader and poet in Madinah fiercely hostile to the Prophet ﷺ and Islam.",
   "episodes": [
    42
+  ]
+ },
+ {
+  "translit": "Ka'b ibn Asad",
+  "arabic": "كعب بن أسد",
+  "category": "person",
+  "meaning": "Leader of Banu Qurayzah who yielded to Huyayy's persuasion and broke the covenant with the Muslims.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -6277,7 +6405,8 @@
   "meaning": "The Battle of the Trench (Ahzab).",
   "episodes": [
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -6336,7 +6465,8 @@
    37,
    38,
    45,
-   52
+   52,
+   54
   ]
  },
  {
@@ -6487,7 +6617,8 @@
    48,
    50,
    51,
-   53
+   53,
+   54
   ]
  },
  {
@@ -6895,7 +7026,8 @@
    48,
    50,
    51,
-   53
+   53,
+   54
   ]
  },
  {
@@ -7007,6 +7139,15 @@
   ]
  },
  {
+  "translit": "masajid",
+  "arabic": "مساجد",
+  "category": "term",
+  "meaning": "Mosques (plural of masjid).",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "masakin",
   "arabic": "مَسَاكِين",
   "category": "term",
@@ -7058,12 +7199,40 @@
   ]
  },
  {
+  "translit": "Masjid Abu Bakr al-Siddiq",
+  "arabic": "مسجد أبي بكر الصديق",
+  "category": "place",
+  "meaning": "Mosque built at Abu Bakr's guard station along the trench line.",
+  "episodes": [
+   54
+  ]
+ },
+ {
+  "translit": "Masjid al-Fath",
+  "arabic": "مسجد الفتح",
+  "category": "place",
+  "meaning": "The Mosque of Victory, located where the Prophet ﷺ prayed for help during Khandaq.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Masjid al-Qiblatayn",
   "arabic": "مسجد القبلتين",
   "category": "place",
   "meaning": "The mosque in al-Madinah where the Qiblah was changed mid-prayer",
   "episodes": [
-   39
+   39,
+   54
+  ]
+ },
+ {
+  "translit": "Masjid Ali ibn Abi Talib",
+  "arabic": "مسجد علي بن أبي طالب",
+  "category": "place",
+  "meaning": "Mosque built at Ali's post along the trench line.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -7086,6 +7255,33 @@
    34,
    35,
    37
+  ]
+ },
+ {
+  "translit": "Masjid Sa'd ibn Mu'adh",
+  "arabic": "مسجد سعد بن معاذ",
+  "category": "place",
+  "meaning": "Mosque built at Sa'd ibn Mu'adh's guard post along the trench line.",
+  "episodes": [
+   54
+  ]
+ },
+ {
+  "translit": "Masjid Salman al-Farisi",
+  "arabic": "مسجد سلمان الفارسي",
+  "category": "place",
+  "meaning": "Mosque built at Salman al-Farisi's position along the trench line.",
+  "episodes": [
+   54
+  ]
+ },
+ {
+  "translit": "Masjid Umar ibn al-Khattab",
+  "arabic": "مسجد عمر بن الخطاب",
+  "category": "place",
+  "meaning": "Mosque built at Umar's guard station along the trench line.",
+  "episodes": [
+   54
   ]
  },
  {
@@ -7241,7 +7437,8 @@
   "meaning": "Pre-battle single combat duels.",
   "episodes": [
    41,
-   47
+   47,
+   54
   ]
  },
  {
@@ -7419,7 +7616,8 @@
    47,
    51,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -7689,6 +7887,15 @@
   ]
  },
  {
+  "translit": "Nawfal ibn Abdillah",
+  "arabic": "نوفل بن عبد الله",
+  "category": "person",
+  "meaning": "Qurayshi warrior who crossed the trench and was killed by Zubayr ibn al-Awwam while attempting to flee.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Ni'ma ar-ra'y",
   "arabic": "نِعْمَ الرَّأْيُ",
   "category": "phrase",
@@ -7761,7 +7968,8 @@
   "category": "person",
   "meaning": "A man used by Abu Sufyan to intimidate the Muslims; he later became Muslim.",
   "episodes": [
-   53
+   53,
+   54
   ]
  },
  {
@@ -8035,7 +8243,8 @@
    48,
    50,
    51,
-   53
+   53,
+   54
   ]
  },
  {
@@ -8435,6 +8644,15 @@
   ]
  },
  {
+  "translit": "raḍiyallāhu ʿanhu",
+  "arabic": "رضي الله عنه",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Ri'l",
   "arabic": "رعل",
   "category": "tribe",
@@ -8510,6 +8728,15 @@
   ]
  },
  {
+  "translit": "Sa'd ibn 'Ubadah",
+  "arabic": "سعد بن عبادة",
+  "category": "person",
+  "meaning": "Chieftain of the Khazraj tribe in al-Madinah.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Sa'd ibn Abi Waqqas",
   "arabic": "سَعْد بن أَبِي وَقَّاص",
   "category": "person",
@@ -8548,7 +8775,8 @@
   "category": "person",
   "meaning": "Chief leader of the Aws tribe among the Ansar in Madinah.",
   "episodes": [
-   40
+   40,
+   54
   ]
  },
  {
@@ -8630,6 +8858,15 @@
   ]
  },
  {
+  "translit": "Safiyyah bint Abd al-Muttalib",
+  "arabic": "صفية بنت عبد المطلب",
+  "category": "person",
+  "meaning": "Paternal aunt of the Prophet ﷺ who killed a spy outside the women's fortress.",
+  "episodes": [
+   54
+  ]
+ },
+ {
   "translit": "Safiyyah bint Abdul Muttalib",
   "arabic": "صفية بنت عبد المطلب",
   "category": "person",
@@ -8698,7 +8935,8 @@
    47,
    48,
    51,
-   52
+   52,
+   54
   ]
  },
  {
@@ -8755,7 +8993,8 @@
    40,
    43,
    51,
-   52
+   52,
+   54
   ]
  },
  {
@@ -8774,7 +9013,8 @@
   "category": "term",
   "meaning": "The afternoon prayer",
   "episodes": [
-   39
+   39,
+   54
   ]
  },
  {
@@ -8783,7 +9023,8 @@
   "category": "term",
   "meaning": "The night ritual prayer",
   "episodes": [
-   23
+   23,
+   54
   ]
  },
  {
@@ -8860,7 +9101,8 @@
    32,
    33,
    34,
-   53
+   53,
+   54
   ]
  },
  {
@@ -9323,7 +9565,8 @@
    50,
    51,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -10160,7 +10403,8 @@
    50,
    51,
    52,
-   53
+   53,
+   54
   ]
  },
  {
@@ -10208,7 +10452,8 @@
    43,
    44,
    47,
-   48
+   48,
+   54
   ]
  },
  {
@@ -11166,7 +11411,8 @@
   "episodes": [
    29,
    43,
-   46
+   46,
+   54
   ]
  },
  {
