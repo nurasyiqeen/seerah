@@ -547,8 +547,10 @@ def process(out_dir, ep_no, vid):
     analysis = analyse(ep_no, segs, glossary)
     for c in analysis.get("corrections") or []:
         if 0 <= c["index"] < len(segs) and segs[c["index"]]["kind"] == "speech" and c["text"].strip():
-            segs[c["index"]]["orig"] = segs[c["index"]]["text"]
-            segs[c["index"]]["text"] = c["text"]
+            fixed = clean_text(c["text"])   # the analysis sees "N [mm:ss] text" lines and sometimes echoes the stamp
+            if not is_garbled(fixed):
+                segs[c["index"]]["orig"] = segs[c["index"]]["text"]
+                segs[c["index"]]["text"] = fixed
     normalise(segs, glossary + analysis["glossary"])
     chapters = []
     for c in sorted(analysis["chapters"], key=lambda c: c["start_index"]):
