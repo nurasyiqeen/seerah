@@ -9,6 +9,15 @@
   ]
  },
  {
+  "translit": "'Asr",
+  "arabic": "عصر",
+  "category": "term",
+  "meaning": "The afternoon prayer.",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "'ayb",
   "arabic": "عيب",
   "category": "term",
@@ -54,7 +63,8 @@
    24,
    30,
    36,
-   37
+   37,
+   55
   ]
  },
  {
@@ -461,7 +471,8 @@
    45,
    47,
    49,
-   52
+   52,
+   55
   ]
  },
  {
@@ -814,6 +825,15 @@
   ]
  },
  {
+  "translit": "Abu Lubabah",
+  "arabic": "أبو لبابة",
+  "category": "person",
+  "meaning": "A companion who inadvertently revealed a secret and then tied himself to a pillar in repentance.",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "Abu Ma'bad",
   "arabic": "أبو معبد",
   "category": "person",
@@ -888,7 +908,8 @@
    50,
    51,
    53,
-   54
+   54,
+   55
   ]
  },
  {
@@ -1003,7 +1024,8 @@
   "category": "term",
   "meaning": "Etiquette, good manners, and refined behavior.",
   "episodes": [
-   16
+   16,
+   55
   ]
  },
  {
@@ -1982,7 +2004,8 @@
   "category": "term",
   "meaning": "The reciters and scholars of the Qur'an among the companions.",
   "episodes": [
-   51
+   51,
+   55
   ]
  },
  {
@@ -2251,7 +2274,8 @@
    41,
    43,
    46,
-   52
+   52,
+   55
   ]
  },
  {
@@ -2312,7 +2336,8 @@
    46,
    47,
    48,
-   54
+   54,
+   55
   ]
  },
  {
@@ -2360,7 +2385,8 @@
    22,
    35,
    52,
-   53
+   53,
+   55
   ]
  },
  {
@@ -2607,7 +2633,8 @@
   "meaning": "Qurayshi diplomat sent to Abyssinia; later accepted Islam and became a famous commander.",
   "episodes": [
    26,
-   50
+   50,
+   55
   ]
  },
  {
@@ -2653,6 +2680,15 @@
    8,
    12,
    19
+  ]
+ },
+ {
+  "translit": "Amr ibn Sa'di",
+  "arabic": "عمرو بن سعدي",
+  "category": "person",
+  "meaning": "A Jewish man who refused to join the treachery against the Prophet ﷺ.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -2860,6 +2896,15 @@
   "meaning": "The foremost early converts to Islam",
   "episodes": [
    32
+  ]
+ },
+ {
+  "translit": "as-Sabt",
+  "arabic": "السبت",
+  "category": "term",
+  "meaning": "The Sabbath (Saturday).",
+  "episodes": [
+   55
   ]
  },
  {
@@ -3144,7 +3189,8 @@
    38,
    45,
    52,
-   54
+   54,
+   55
   ]
  },
  {
@@ -3195,7 +3241,8 @@
   "category": "person",
   "meaning": "A brave young companion known for his skill with the sword.",
   "episodes": [
-   41
+   41,
+   55
   ]
  },
  {
@@ -3290,6 +3337,15 @@
   "meaning": "'Yes, indeed' or 'nay, of course'.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "baligh",
+  "arabic": "بالغ",
+  "category": "term",
+  "meaning": "Reaching puberty or maturity.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -3391,7 +3447,8 @@
    38,
    39,
    40,
-   46
+   46,
+   55
   ]
  },
  {
@@ -3421,7 +3478,8 @@
   "category": "tribe",
   "meaning": "One of the major Jewish tribes settled in the southern part of Madinah.",
   "episodes": [
-   33
+   33,
+   55
   ]
  },
  {
@@ -3478,7 +3536,8 @@
    45,
    46,
    53,
-   54
+   54,
+   55
   ]
  },
  {
@@ -3564,7 +3623,8 @@
   "episodes": [
    45,
    52,
-   54
+   54,
+   55
   ]
  },
  {
@@ -3656,6 +3716,15 @@
   "meaning": "Patriarchs, generals, or high religious authorities of Abyssinia.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Battle of al-Khandaq",
+  "arabic": "غزوة الخندق",
+  "category": "event",
+  "meaning": "The Battle of the Trench, where Muslims dug a trench to defend Madinah.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -4164,6 +4233,15 @@
   ]
  },
  {
+  "translit": "Dihyah al-Kalbi",
+  "arabic": "دحية الكلبي",
+  "category": "person",
+  "meaning": "A handsome companion of the Prophet ﷺ whose form Jibril occasionally took.",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "din",
   "arabic": "دِين",
   "category": "term",
@@ -4230,7 +4308,8 @@
    43,
    50,
    51,
-   54
+   54,
+   55
   ]
  },
  {
@@ -4570,7 +4649,8 @@
   "category": "event",
   "meaning": "The Battle of the Confederates.",
   "episodes": [
-   53
+   53,
+   55
   ]
  },
  {
@@ -5274,6 +5354,15 @@
   ]
  },
  {
+  "translit": "Hudhayfah ibn al-Yaman",
+  "arabic": "حذيفة بن اليمان",
+  "category": "person",
+  "meaning": "A prominent companion known as the 'Keeper of the Prophet's Secrets.'",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "Hudhayl",
   "arabic": "هذيل",
   "category": "tribe",
@@ -5337,7 +5426,8 @@
    46,
    52,
    53,
-   54
+   54,
+   55
   ]
  },
  {
@@ -6004,7 +6094,8 @@
    31,
    33,
    35,
-   41
+   41,
+   55
   ]
  },
  {
@@ -6076,7 +6167,8 @@
    27,
    37,
    41,
-   52
+   52,
+   55
   ]
  },
  {
@@ -6187,7 +6279,8 @@
   "category": "person",
   "meaning": "Leader of Banu Qurayzah who yielded to Huyayy's persuasion and broke the covenant with the Muslims.",
   "episodes": [
-   54
+   54,
+   55
   ]
  },
  {
@@ -6466,7 +6559,8 @@
    38,
    45,
    52,
-   54
+   54,
+   55
   ]
  },
  {
@@ -6618,7 +6712,8 @@
    50,
    51,
    53,
-   54
+   54,
+   55
   ]
  },
  {
@@ -6881,7 +6976,8 @@
    43,
    44,
    47,
-   48
+   48,
+   55
   ]
  },
  {
@@ -7195,7 +7291,8 @@
    32,
    35,
    38,
-   41
+   41,
+   55
   ]
  },
  {
@@ -7501,7 +7598,8 @@
    41,
    42,
    44,
-   53
+   53,
+   55
   ]
  },
  {
@@ -7547,7 +7645,8 @@
   "category": "person",
   "meaning": "An Ansari companion sent by the Prophet ﷺ to deliver the expulsion ultimatum to Banu al-Nadir.",
   "episodes": [
-   52
+   52,
+   55
   ]
  },
  {
@@ -7618,6 +7717,15 @@
    52,
    53,
    54
+  ]
+ },
+ {
+  "translit": "munafiqun",
+  "arabic": "منافقون",
+  "category": "term",
+  "meaning": "The hypocrites.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -8244,7 +8352,8 @@
    50,
    51,
    53,
-   54
+   54,
+   55
   ]
  },
  {
@@ -8401,7 +8510,8 @@
    38,
    41,
    43,
-   50
+   50,
+   55
   ]
  },
  {
@@ -8519,7 +8629,8 @@
   "meaning": "Mercy.",
   "episodes": [
    4,
-   17
+   17,
+   55
   ]
  },
  {
@@ -8635,6 +8746,15 @@
   ]
  },
  {
+  "translit": "Rayhanah al-Qurathiyyah",
+  "arabic": "ريحانة القرظية",
+  "category": "person",
+  "meaning": "A woman of Banu Qurayzah who accepted Islam and married the Prophet ﷺ.",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "raḍiyallāhu 'anh",
   "arabic": "رضي الله عنه",
   "category": "phrase",
@@ -8686,6 +8806,15 @@
   "meaning": "Provision and sustenance.",
   "episodes": [
    37
+  ]
+ },
+ {
+  "translit": "Rufa'ah",
+  "arabic": "رفاعة",
+  "category": "person",
+  "meaning": "The young man of Banu Qurayzah who was spared and accepted Islam.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -8776,7 +8905,8 @@
   "meaning": "Chief leader of the Aws tribe among the Ansar in Madinah.",
   "episodes": [
    40,
-   54
+   54,
+   55
   ]
  },
  {
@@ -8786,7 +8916,8 @@
   "meaning": "Prominent leader of the Khazraj tribe in Madinah.",
   "episodes": [
    29,
-   34
+   34,
+   55
   ]
  },
  {
@@ -8936,7 +9067,8 @@
    48,
    51,
    52,
-   54
+   54,
+   55
   ]
  },
  {
@@ -8994,7 +9126,8 @@
    43,
    51,
    52,
-   54
+   54,
+   55
   ]
  },
  {
@@ -9115,6 +9248,15 @@
   ]
  },
  {
+  "translit": "Sami'na wa-ata'na",
+  "arabic": "سمعنا وأطعنا",
+  "category": "phrase",
+  "meaning": "We hear and we obey.",
+  "episodes": [
+   55
+  ]
+ },
+ {
   "translit": "San'a",
   "arabic": "صنعاء",
   "category": "place",
@@ -9223,7 +9365,8 @@
    38,
    42,
    43,
-   52
+   52,
+   55
   ]
  },
  {
@@ -10228,7 +10371,8 @@
    9,
    11,
    32,
-   37
+   37,
+   55
   ]
  },
  {
@@ -10281,6 +10425,15 @@
    30,
    31,
    37
+  ]
+ },
+ {
+  "translit": "thobe",
+  "arabic": "ثوب",
+  "category": "term",
+  "meaning": "A long garment worn by men.",
+  "episodes": [
+   55
   ]
  },
  {
@@ -10521,7 +10674,8 @@
   "meaning": "Mother of the Believers; a title given to each wife of the Prophet ﷺ.",
   "episodes": [
    36,
-   50
+   50,
+   55
   ]
  },
  {
@@ -11412,7 +11566,8 @@
    29,
    43,
    46,
-   54
+   54,
+   55
   ]
  },
  {
@@ -11580,7 +11735,8 @@
    16,
    23,
    27,
-   41
+   41,
+   55
   ]
  },
  {
