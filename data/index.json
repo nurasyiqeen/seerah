@@ -900,20 +900,39 @@
  {
   "n": 54,
   "id": "XKD3A-_zYTY",
-  "title": "The Battle of Al-Khandaq",
-  "duration": 3038,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Battle of al-Khandaq: Betrayal, Duels, and Divine Victory",
+  "duration": 3037,
+  "overview": "This episode details the events during the Battle of al-Khandaq (the Trench), including the high-stakes betrayal by the Jewish tribe of Banu Qurayzah, who were incited by Huyayy ibn Akhtab. It highlights key moments of defense, such as Safiyyah bint Abd al-Muttalib protecting the women's fortress and Ali ibn Abi Talib defeating the formidable pagan warrior Amr ibn Abd Wudd in a dramatic duel. Ultimately, through the tactical deception of Nu'aym ibn Mas'ud and a severe wind sent by Allah, the pagan confederation shattered and retreated, giving the Muslims a monumental victory.",
+  "chapters": [
+   "The Coalition Advances and the Trench Strategy",
+   "Huyayy ibn Akhtab Incites Banu Qurayzah to Treachery",
+   "Investigating the Betrayal and the Code of 'Adal wal-Qarah'",
+   "Safiyyah bint Abd al-Muttalib Defends the Fortress",
+   "The Strenuous Siege and Combining Prayers",
+   "Ali ibn Abi Talib's Heroic Duel with Amr ibn Abd Wudd",
+   "Nu'aym ibn Mas'ud's Strategy of Psychological Warfare",
+   "The Storm, Confederation Retreat, and Aftermath"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 55,
   "id": "IEnxtqa6CjY",
-  "title": "The Punishment of Bani Quraiżah",
-  "duration": 2860,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Retreat of the Ahzab and the Judgment of Banu Qurayzah",
+  "duration": 2859,
+  "overview": "The Battle of the Trench concludes as the Confederate tribes retreat from Madinah following a divine wind that threw their camp into chaos. Immediately after the siege ends, the Prophet ﷺ is commanded by the angel Jibril to march against the Banu Qurayzah for their betrayal, leading to a blockade and their eventual judgment by Sa'd ibn Mu'adh.",
+  "chapters": [
+   "Hudhayfah's Mission in the Cold",
+   "The Retreat of the Confederates",
+   "The Command to Fight Banu Qurayzah",
+   "The Siege and Abu Lubabah's Mistake",
+   "The Jewish Leadership's Internal Dilemma",
+   "The Surrender and Appointment of Sa'd ibn Mu'adh",
+   "The Judgment and the End of the Jewish Tribes"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 56,

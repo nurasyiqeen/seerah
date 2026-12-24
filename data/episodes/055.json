@@ -2694,5 +2694,42 @@
    "kind": "speech",
    "text": "[[Wa-sallallahu wa-sallama wa-baraka 'ala nabiyyina Muhammadin wa-'ala alihi wa-sahbihi ajma'in|وصلى الله وسلم وبارك على نبينا محمد وعلى آله وصحبه أجمعين]]."
   }
+ ],
+ "review": [
+  {
+   "q": "Who was sent on the scouting mission into the enemy camp during the freezing night of the trench siege?",
+   "a": "[[Hudhayfah ibn al-Yaman|حذيفة بن اليمان]] was selected and protected by a miraculous warmth while observing the enemy.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was the leader of the confederation (Ahzab) who announced the final retreat?",
+   "a": "[[Abu Sufyan|أبو سفيان]] announced the retreat due to the harsh weather and lack of progress.",
+   "chapter": 1
+  },
+  {
+   "q": "What famous command did the Prophet ﷺ give regarding [['Asr|عصر]] prayer after returning from the trench?",
+   "a": "He instructed his companions, 'None of you should pray Asr except in [[Bani Quraydhah|بني قريظة]].'",
+   "chapter": 2
+  },
+  {
+   "q": "Why did Abu Lubabah tie himself to a pillar in the [[masjid|مسجد]] for six days?",
+   "a": "He felt overwhelming guilt for accidentally signaling to [[Bani Quraydhah|بني قريظة]] that they faced execution.",
+   "chapter": 3
+  },
+  {
+   "q": "Why was [[Amr ibn Sa'di|عمرو بن سعدي]] released by the Prophet ﷺ?",
+   "a": "He was released because of his integrity and for consistently opposing the betrayal against the Muslims.",
+   "chapter": 4
+  },
+  {
+   "q": "Who did the Prophet ﷺ appoint to decide the punishment for [[Bani Quraydhah|بني قريظة]]?",
+   "a": "He appointed [[Sa'd ibn Mu'adh|سعد بن معاذ]], the leader of the [[Aws|أوس]] tribe.",
+   "chapter": 5
+  },
+  {
+   "q": "What final judgment did [[Sa'd ibn Mu'adh|سعد بن معاذ]] pass on the tribe of [[Bani Quraydhah|بني قريظة]]?",
+   "a": "He ruled that the fighting men be executed and the women and children enslaved.",
+   "chapter": 6
+  }
  ]
 }

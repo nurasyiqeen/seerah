@@ -2825,5 +2825,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (98% of lines)"
+ "timing_source": "youtube-captions (98% of lines)",
+ "review": [
+  {
+   "q": "Who suggested digging the trench to defend [[al-Madinah|المدينة]] against the coalition of ten thousand men?",
+   "a": "The Persian strategy of digging a trench was suggested by [[Salman al-Farisi|سلمان الفارسي]].",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Abu Sufyan|أبو سفيان]] send [[Huyayy ibn Akhtab|حيي بن أخطب]] to [[Banu Qurayzah|بنو قريظة]]?",
+   "a": "He sent him to persuade [[Ka'ب ibn Asad|كعب بن أسد]] to breach their treaty with the Muslims after failing to cross the trench.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson did the speaker draw from the actions of [[Safiyyah bint Abd al-Muttalib|صفية بنت عبد المطلب]] during the siege?",
+   "a": "Quick thinking and courageous initiative by individuals can protect an entire community from disaster.",
+   "chapter": 3
+  },
+  {
+   "q": "What happened to the regular prayers during the strenuous siege of the trench?",
+   "a": "Constant skirmishes and round-the-clock vigilance delayed regular prayers, leading the Prophet ﷺ to combine Asr, Maghrib, and Isha.",
+   "chapter": 4
+  },
+  {
+   "q": "Who defeated the renowned Qurayshi champion [[Amr ibn Abd Wudd|عمرو بن عبد ود]] in a duel after he crossed the trench?",
+   "a": "[[Ali ibn Abi Talib|علي بن أبي طالب]] killed him after a fierce hour-long duel in a thick dust cloud.",
+   "chapter": 5
+  },
+  {
+   "q": "What principle did the Prophet ﷺ authorize when [[Nu'aym ibn Mas'ud|نعيم بن مسعود]] offered to assist through psychological warfare?",
+   "a": "He authorized the principle '[[Al-harbu khud'ah|الحرب خدعة]]' (War is deception) to break the enemy alliance.",
+   "chapter": 6
+  },
+  {
+   "q": "What caused the confederate forces to completely abandon the siege and retreat?",
+   "a": "Mutual suspicion sown by psychological tactics combined with a freezing wind storm sent by Allah that upended their tents.",
+   "chapter": 7
+  }
+ ]
 }
