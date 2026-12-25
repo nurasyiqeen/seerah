@@ -729,7 +729,8 @@
   "meaning": "Closest companion of Prophet Muhammad ﷺ and first adult male convert to Islam.",
   "episodes": [
    15,
-   31
+   31,
+   56
   ]
  },
  {
@@ -909,7 +910,8 @@
    51,
    53,
    54,
-   55
+   55,
+   56
   ]
  },
  {
@@ -1035,7 +1037,8 @@
   "meaning": "An Arab tribe that conspired with al-Qarah to betray the Muslim teachers.",
   "episodes": [
    51,
-   54
+   54,
+   56
   ]
  },
  {
@@ -1267,12 +1270,22 @@
   ]
  },
  {
+  "translit": "al-Abwa",
+  "arabic": "الأبواء",
+  "category": "place",
+  "meaning": "The village between Makkah and Madinah where Aminah bint Wahb is buried.",
+  "episodes": [
+   56
+  ]
+ },
+ {
   "translit": "al-Ahzab",
   "arabic": "الأحزاب",
   "category": "event",
   "meaning": "The Confederates; also refers to the Battle of the Trench.",
   "episodes": [
-   53
+   53,
+   56
   ]
  },
  {
@@ -1658,6 +1671,15 @@
   ]
  },
  {
+  "translit": "al-Khandaq",
+  "arabic": "الخندق",
+  "category": "event",
+  "meaning": "The Battle of the Trench, where Muslims dug a trench to defend Madinah.",
+  "episodes": [
+   56
+  ]
+ },
+ {
   "translit": "al-Lat",
   "arabic": "اللات",
   "category": "other",
@@ -1704,7 +1726,8 @@
    51,
    52,
    53,
-   54
+   54,
+   56
   ]
  },
  {
@@ -1781,7 +1804,8 @@
    34,
    35,
    36,
-   37
+   37,
+   56
   ]
  },
  {
@@ -1957,7 +1981,8 @@
   "meaning": "An Arab tribe allied with Adal in the betrayal at ar-Raji'.",
   "episodes": [
    51,
-   54
+   54,
+   56
   ]
  },
  {
@@ -2006,6 +2031,15 @@
   "episodes": [
    51,
    55
+  ]
+ },
+ {
+  "translit": "al-Raji'",
+  "arabic": "الرجيع",
+  "category": "event",
+  "meaning": "The location where a group of companions was betrayed and killed.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -2182,6 +2216,15 @@
   "meaning": "Son of Utbah ibn Rabi'ah, killed in duels at Badr.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Al-Yamamah",
+  "arabic": "الْيَمَامَة",
+  "category": "place",
+  "meaning": "An agricultural region in Najd famous for its grain production.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -2556,7 +2599,8 @@
    8,
    9,
    10,
-   11
+   11,
+   56
   ]
  },
  {
@@ -2769,7 +2813,8 @@
    46,
    47,
    48,
-   53
+   53,
+   56
   ]
  },
  {
@@ -2866,7 +2911,8 @@
   "category": "term",
   "meaning": "Throne.",
   "episodes": [
-   6
+   6,
+   56
   ]
  },
  {
@@ -3190,7 +3236,8 @@
    45,
    52,
    54,
-   55
+   55,
+   56
   ]
  },
  {
@@ -3565,7 +3612,17 @@
   "meaning": "An Arab tribe that attempted to attack al-Madinah after the Battle of Uhud.",
   "episodes": [
    50,
-   54
+   54,
+   56
+  ]
+ },
+ {
+  "translit": "Banu Bakr",
+  "arabic": "بني بكر",
+  "category": "tribe",
+  "meaning": "An Arabian tribe targeted in an expedition to Najd.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -3584,6 +3641,24 @@
   "meaning": "An Arab tribe allied with or related to Amr ibn Umayyah al-Damri.",
   "episodes": [
    52
+  ]
+ },
+ {
+  "translit": "Banu Hanifah",
+  "arabic": "بَنُو حَنِيفة",
+  "category": "tribe",
+  "meaning": "A powerful tribe from the Yamamah region.",
+  "episodes": [
+   56
+  ]
+ },
+ {
+  "translit": "Banu Lihyan",
+  "arabic": "بنو لحيان",
+  "category": "tribe",
+  "meaning": "A tribe that treacherously murdered companions at al-Raji'.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -3655,7 +3730,8 @@
    45,
    52,
    53,
-   54
+   54,
+   56
   ]
  },
  {
@@ -3989,7 +4065,8 @@
   "episodes": [
    44,
    50,
-   51
+   51,
+   56
   ]
  },
  {
@@ -4610,6 +4687,15 @@
   ]
  },
  {
+  "translit": "ghaneemah",
+  "arabic": "غنيمة",
+  "category": "term",
+  "meaning": "Spoils of war.",
+  "episodes": [
+   56
+  ]
+ },
+ {
   "translit": "Ghatafan",
   "arabic": "غَطَفَان",
   "category": "tribe",
@@ -4631,7 +4717,8 @@
    39,
    49,
    52,
-   53
+   53,
+   56
   ]
  },
  {
@@ -5232,7 +5319,8 @@
    48,
    50,
    53,
-   54
+   54,
+   56
   ]
  },
  {
@@ -5371,6 +5459,15 @@
    2,
    50,
    51
+  ]
+ },
+ {
+  "translit": "hudud",
+  "arabic": "حدود",
+  "category": "term",
+  "meaning": "Boundaries; specifically the sacred boundaries of the Haram in Makkah.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -6077,7 +6174,8 @@
   "meaning": "A funeral prayer and procession in Islam.",
   "episodes": [
    33,
-   42
+   42,
+   56
   ]
  },
  {
@@ -6843,7 +6941,8 @@
   "category": "term",
   "meaning": "Milk or a yogurt-based drink",
   "episodes": [
-   7
+   7,
+   56
   ]
  },
  {
@@ -7123,7 +7222,8 @@
    50,
    51,
    53,
-   54
+   54,
+   56
   ]
  },
  {
@@ -7646,7 +7746,8 @@
   "meaning": "An Ansari companion sent by the Prophet ﷺ to deliver the expulsion ultimatum to Banu al-Nadir.",
   "episodes": [
    52,
-   55
+   55,
+   56
   ]
  },
  {
@@ -7766,7 +7867,8 @@
    31,
    41,
    47,
-   48
+   48,
+   56
   ]
  },
  {
@@ -7971,7 +8073,8 @@
   "category": "place",
   "meaning": "Central region of the Arabian Peninsula.",
   "episodes": [
-   29
+   29,
+   56
   ]
  },
  {
@@ -8353,7 +8456,8 @@
    51,
    53,
    54,
-   55
+   55,
+   56
   ]
  },
  {
@@ -8609,6 +8713,15 @@
   "meaning": "Monasticism or strict ascetic detachment from worldly life.",
   "episodes": [
    11
+  ]
+ },
+ {
+  "translit": "Rahim",
+  "arabic": "رحيم",
+  "category": "term",
+  "meaning": "Merciful; one of the attributes of Allah and a description used for the Prophet ﷺ.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -8906,7 +9019,8 @@
   "episodes": [
    40,
    54,
-   55
+   55,
+   56
   ]
  },
  {
@@ -9620,7 +9734,8 @@
    22,
    28,
    37,
-   38
+   38,
+   56
   ]
  },
  {
@@ -10238,7 +10353,8 @@
   "category": "phrase",
   "meaning": "The chant recited by pilgrims during Hajj.",
   "episodes": [
-   1
+   1,
+   56
   ]
  },
  {
@@ -10339,6 +10455,15 @@
   ]
  },
  {
+  "translit": "Tawheed",
+  "arabic": "تَوْحِيد",
+  "category": "term",
+  "meaning": "The Islamic concept of the absolute oneness of God.",
+  "episodes": [
+   56
+  ]
+ },
+ {
   "translit": "tawhid",
   "arabic": "توحيد",
   "category": "term",
@@ -10434,6 +10559,15 @@
   "meaning": "A long garment worn by men.",
   "episodes": [
    55
+  ]
+ },
+ {
+  "translit": "Thumamah ibn Uthal",
+  "arabic": "ثُمَامَة بن أُثَال",
+  "category": "person",
+  "meaning": "The leader of Banu Hanifah who converted to Islam after being captured.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -10567,6 +10701,15 @@
   "meaning": "A companion known for his shaved head during the Nakhlah expedition",
   "episodes": [
    39
+  ]
+ },
+ {
+  "translit": "Ukashah ibn Muhsin",
+  "arabic": "عكاشة بن محصن",
+  "category": "person",
+  "meaning": "A brave companion who led the expedition to Banu Asad.",
+  "episodes": [
+   56
   ]
  },
  {
@@ -10783,7 +10926,8 @@
   "meaning": "The minor pilgrimage to Makkah performed at any time of the year.",
   "episodes": [
    13,
-   32
+   32,
+   56
   ]
  },
  {
@@ -10854,6 +10998,15 @@
   "meaning": "An Arab tribe allied with Amir ibn al-Tufayl in the massacre at Bi'r Ma'unah.",
   "episodes": [
    51
+  ]
+ },
+ {
+  "translit": "Usfan",
+  "arabic": "عسفان",
+  "category": "place",
+  "meaning": "A location near Makkah passed during the Ghazwah of Banu Lihyan.",
+  "episodes": [
+   56
   ]
  },
  {
