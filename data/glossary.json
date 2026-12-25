@@ -584,6 +584,15 @@
   ]
  },
  {
+  "translit": "Abu al-As ibn al-Rabi'",
+  "arabic": "أبو العاص بن ربيع",
+  "category": "person",
+  "meaning": "Son-in-law of the Prophet ﷺ and husband of Zaynab.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "Abu al-As ibn Munabbih ibn al-Hajjaj",
   "arabic": "أبو العاص بن منبه بن الحجاج",
   "category": "person",
@@ -758,7 +767,8 @@
   "meaning": "Jundub ibn Junadah, an early companion of the Prophet ﷺ from the tribe of Ghifar.",
   "episodes": [
    19,
-   20
+   20,
+   57
   ]
  },
  {
@@ -841,6 +851,15 @@
   "meaning": "The husband of Umm Ma'bad who returned home to discover the miraculous milk left by the Prophet ﷺ.",
   "episodes": [
    31
+  ]
+ },
+ {
+  "translit": "Abu Qatadah",
+  "arabic": "أبو قتادة",
+  "category": "person",
+  "meaning": "A renowned equestrian and warrior among the companions.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -952,6 +971,15 @@
   "meaning": "Eminent companion who killed his disbelieving father in battle.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Abu Ubaydah Amir ibn al-Jarrah",
+  "arabic": "أبو عبيدة عامر بن الجراح",
+  "category": "person",
+  "meaning": "A senior companion of the Prophet ﷺ.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -1279,6 +1307,15 @@
   ]
  },
  {
+  "translit": "al-ahmaq al-muta'",
+  "arabic": "الأحمق المطاع",
+  "category": "term",
+  "meaning": "Nickname for a leader who is foolish but blindly obeyed.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "al-Ahzab",
   "arabic": "الأحزاب",
   "category": "event",
@@ -1494,6 +1531,15 @@
   ]
  },
  {
+  "translit": "al-Ghabah",
+  "arabic": "الغابة",
+  "category": "place",
+  "meaning": "An area on the outskirts of Medina known for forests and farmland.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "al-Ghurab al-A'sam",
   "arabic": "الغُرَاب الْأَعْصَم",
   "category": "other",
@@ -1619,6 +1665,15 @@
   "meaning": "Major 9th-century hadith scholar, jurist, and founder of the Hanbali school of jurisprudence (d. 241 AH).",
   "episodes": [
    33
+  ]
+ },
+ {
+  "translit": "al-Is",
+  "arabic": "العيص",
+  "category": "place",
+  "meaning": "A mountain pass between Medina and Syria.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -3557,6 +3612,15 @@
   ]
  },
  {
+  "translit": "Bani Tha'labah",
+  "arabic": "بني ثعلبة",
+  "category": "tribe",
+  "meaning": "A tribe that participated in the confederation against the Muslims.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "Bani Zuhrah",
   "arabic": "بني زهرة",
   "category": "tribe",
@@ -4248,6 +4312,15 @@
   ]
  },
  {
+  "translit": "Dhu al-Qassah",
+  "arabic": "ذو القصة",
+  "category": "event",
+  "meaning": "Military expedition sent to investigate Bani Tha'labah.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "Dhu Nafar",
   "arabic": "ذو نفر",
   "category": "person",
@@ -4704,7 +4777,8 @@
    46,
    52,
    53,
-   54
+   54,
+   57
   ]
  },
  {
@@ -4738,6 +4812,15 @@
   "episodes": [
    53,
    55
+  ]
+ },
+ {
+  "translit": "Ghazwat al-Ghabah",
+  "arabic": "غزوة الغابة",
+  "category": "event",
+  "meaning": "Expedition led by the Prophet ﷺ against Ghatafan at al-Ghabah.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -4904,6 +4987,15 @@
   "meaning": "Beloved person.",
   "episodes": [
    31
+  ]
+ },
+ {
+  "translit": "Habib ibn Uyaynah ibn Hisn",
+  "arabic": "حبيب بن عيينة بن حصن",
+  "category": "person",
+  "meaning": "Son of the leader of Ghatafan, killed during the skirmish.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -5525,6 +5617,15 @@
    53,
    54,
    55
+  ]
+ },
+ {
+  "translit": "Huzarah ibn Uyaynah",
+  "arabic": "حزارة بن عيينة",
+  "category": "person",
+  "meaning": "A leader in the Ghatafan raid.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -7747,7 +7848,8 @@
   "episodes": [
    52,
    55,
-   56
+   56,
+   57
   ]
  },
  {
@@ -9035,6 +9137,15 @@
   ]
  },
  {
+  "translit": "Sa'd ibn Zayd",
+  "arabic": "سعد بن زيد",
+  "category": "person",
+  "meaning": "Companion who led the 200-man cavalry unit.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "Sa'id ibn Zayd",
   "arabic": "سعيد بن زيد",
   "category": "person",
@@ -9252,6 +9363,15 @@
   "episodes": [
    19,
    35
+  ]
+ },
+ {
+  "translit": "Salamah ibn al-Akwa'",
+  "arabic": "سلمة بن الأكوع",
+  "category": "person",
+  "meaning": "Famed warrior known for being the best on foot.",
+  "episodes": [
+   57
   ]
  },
  {
@@ -11104,6 +11224,15 @@
   ]
  },
  {
+  "translit": "Uyaynah ibn Hisn",
+  "arabic": "عيينة بن حصن",
+  "category": "person",
+  "meaning": "Leader of the Ghatafan tribe.",
+  "episodes": [
+   57
+  ]
+ },
+ {
   "translit": "wa al-iyadhu billah",
   "arabic": "والعفاذ بالله",
   "category": "phrase",
@@ -12011,7 +12140,8 @@
   "episodes": [
    15,
    42,
-   47
+   47,
+   57
   ]
  },
  {
@@ -12081,6 +12211,15 @@
   "meaning": "Eldest daughter of the Prophet Muhammad ﷺ",
   "episodes": [
    43
+  ]
+ },
+ {
+  "translit": "Zaynab bint Rasulillah",
+  "arabic": "زينب بنت رسول الله",
+  "category": "person",
+  "meaning": "Daughter of the Prophet ﷺ.",
+  "episodes": [
+   57
   ]
  },
  {
