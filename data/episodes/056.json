@@ -1870,5 +1870,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (93% of lines)"
+ "timing_source": "youtube-captions (93% of lines)",
+ "review": [
+  {
+   "q": "What spiritual signs accompanied the death of [[Sa'd ibn Mu'adh|سعد بن معاذ]]?",
+   "a": "The Prophet ﷺ stated that the [[Arsh|عرش]] of Allah shook, and 70,000 angels attended his funeral who had never descended to Earth before.",
+   "chapter": 0
+  },
+  {
+   "q": "What strategic declaration did the Prophet ﷺ make following the failure of the confederates at [[al-Khandaq|الخندق]]?",
+   "a": "He declared that the [[Quraysh|قريش]] would never attack Madinah again and that the Muslims would take the offensive.",
+   "chapter": 1
+  },
+  {
+   "q": "Who was [[Thumamah ibn Uthal|ثُمَامَة بن أُثَال]] and why was his conversion significant?",
+   "a": "He was the chief of [[Banu Hanifah|بَنُو حَنِيفة]] who controlled the grain supply of Yamamah, and he converted after being treated with hospitality in the Masjid.",
+   "chapter": 2
+  },
+  {
+   "q": "Why did the [[Quraysh|قريش]] send a delegation led by [[Abu Sufyan|أبو سفيان]] to the Prophet ﷺ?",
+   "a": "They were suffering from a severe famine due to the grain embargo imposed by [[Thumamah ibn Uthal|ثُمَامَة بن أُثَال]] and pleaded based on ties of kinship.",
+   "chapter": 3
+  },
+  {
+   "q": "What was the purpose of the [[ghazwah|غزوة]] against [[Banu Lihyan|بنو لحيان]]?",
+   "a": "It was intended to punish the tribe for the betrayal and murder of six companions at [[al-Raji'|الرجيع]].",
+   "chapter": 4
+  },
+  {
+   "q": "Whose grave did the Prophet ﷺ visit and weep at during the return journey from [[Banu Lihyan|بنو لحيان]]?",
+   "a": "He visited the grave of his mother, [[Aminah bint Wahb|آمنة بنت وهب]], located at [[al-Abwa|الأبواء]].",
+   "chapter": 5
+  }
+ ]
 }

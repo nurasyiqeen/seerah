@@ -932,25 +932,39 @@
    "The Judgment and the End of the Jewish Tribes"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 56,
   "id": "fZNFnZNp76s",
-  "title": "The Islam of Thumamah ibn Uthaal and the Famine of the Quraish",
-  "duration": 2228,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Post-Khandaq Expeditions and the Story of Thumamah ibn Uthal",
+  "duration": 2227,
+  "overview": "In the aftermath of the Battle of the Trench, the Prophet ﷺ announces a shift in strategy from defensive to offensive action against hostile tribes. The episode details the emotional passing of Sa'd ibn Mu'adh, the strategic conversion of the tribal leader Thumamah ibn Uthal, and punitive expeditions against the tribes of Banu Asad and Banu Lihyan.",
+  "chapters": [
+   "The Death of Sa'd ibn Mu'adh",
+   "A New Strategic Era",
+   "The Conversion of Thumamah ibn Uthal",
+   "The Boycott and the Prophet's Mercy",
+   "Expeditions to Banu Asad and Banu Lihyan",
+   "The Grave of Aminah bint Wahb"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 57,
   "id": "akYt3Vlszi4",
-  "title": "The Expeditions of Al-Ghabah, Dhul-Qassah, and Al-Ees",
-  "duration": 2199,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Post-Khandaq Expeditions and the Return of Abu al-As",
+  "duration": 2198,
+  "overview": "Following the Battle of al-Khandaq, the Prophet ﷺ dispatched several military expeditions to address the hostile tribes who had participated in the confederation against the Muslims. This episode details the skirmishes of Dhi Qarad and Dhu al-Qassah, while highlighting the moral integrity of the Muslims through the story of the Prophet's son-in-law, Abu al-As ibn al-Rabi'.",
+  "chapters": [
+   "The Skirmish of Dhi Qarad",
+   "Divine Revelation and the Vow of the Captive",
+   "The Expedition of Dhu al-Qassah",
+   "The Ambush of the Quraysh Caravan and the Status of Abu al-As"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 58,

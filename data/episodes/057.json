@@ -1729,5 +1729,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (98% of lines)"
+ "timing_source": "youtube-captions (98% of lines)",
+ "review": [
+  {
+   "q": "Why did the tribe of [[Ghatafan|غطفان]] raid [[al-Ghabah|الغابة]] after the Battle of al-Khandaq?",
+   "a": "They felt bitter and aggrieved after failing to receive spoils during the confederation at al-Khandaq. Their leader was [[Uyaynah ibn Hisn|عيينة بن حصن]], who was dubbed [[al-ahmaq al-muta'|الأحمق المطاع]].",
+   "chapter": 0
+  },
+  {
+   "q": "Who stood out as the best foot soldier during the raid on [[al-Ghabah|الغابة]]?",
+   "a": "[[Salamah ibn al-Akwa'|سلمة بن الأكوع]] was renowned as the best foot soldier among the companions for his bravery during the skirmish.",
+   "chapter": 0
+  },
+  {
+   "q": "What legal ruling did the Prophet ﷺ explain regarding the vow made by the escaped captive woman?",
+   "a": "He taught that one cannot fulfill a vow concerning property that does not belong to oneself.",
+   "chapter": 1
+  },
+  {
+   "q": "What happened to the intelligence mission sent to [[Bani Tha'labah|بني ثعلبة]] at [[Dhu al-Qassah|ذو القصة]]?",
+   "a": "One hundred enemy soldiers ambushed the 10-man party, killing most of them. [[Muhammad ibn Maslamah|محمد بن مسلمة]] survived by feigning death until he was rescued.",
+   "chapter": 2
+  },
+  {
+   "q": "Who led the punitive expedition against [[Bani Tha'labah|بني ثعلبة]] after the incident at [[Dhu al-Qassah|ذو القصة]]?",
+   "a": "The successful punitive expedition was led by [[Abu Ubaydah Amir ibn al-Jarrah|أبو عبيدة عامر بن الجراح]].",
+   "chapter": 2
+  },
+  {
+   "q": "Who led the Muslim force at the ambush of [[al-Is|العيص]], and which notable Quraysh figure was captured?",
+   "a": "[[Zayd ibn al-Harithah|زيد بن حارثة]] led the expedition, which captured the caravan led by the Prophet's ﷺ son-in-law, [[Abu al-As ibn al-Rabi'|أبو العاص بن ربيع]].",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson regarding da'wah is demonstrated by the treatment of [[Abu al-As ibn al-Rabi'|أبو العاص بن ربيع]]?",
+   "a": "It highlights the power of character and integrity in da'wah, as the kindness and justice of the Muslims inspired him to accept Islam.",
+   "chapter": 3
+  }
+ ]
 }
