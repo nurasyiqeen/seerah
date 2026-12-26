@@ -969,29 +969,57 @@
  {
   "n": 58,
   "id": "fHenS1cyYSA",
-  "title": "The Expedition of Bani Al-Mustaliq",
+  "title": "Ghazwat Bani al-Mustaliq and the Seeds of Fitnah",
   "duration": 2382,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode explores the military and social events of the sixth year of Hijrah, focusing on the Battle of Bani al-Mustaliq and the subsequent conversion of the tribe. It details the internal tensions caused by tribalism and the hypocrisy of Abdullah ibn Ubayy ibn Salul, leading into the start of the slander against A'ishah.",
+  "chapters": [
+   "Ghazwat Bani al-Mustaliq",
+   "The Marriage to Juwayriyah bint al-Harith",
+   "Tribalism at the Well of al-Muraysi'",
+   "The Hypocrisy of Abdullah ibn Ubayy ibn Salul",
+   "Confirmation through Surah al-Munafiqun",
+   "The Loyalty of Abdullah (Son of the Hypocrite)",
+   "A'ishah and the Lost Necklace",
+   "The Incident of the Slander (Hadithat al-Ifk)"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 59,
   "id": "v8Kmw56_AFM",
-  "title": "The Incident of the Slander",
-  "duration": 2203,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Slander of A'ishah (Hadithat al-Ifk)",
+  "duration": 2202,
+  "overview": "This episode explores the 'Incident of the Slander' (Hadithat al-Ifk), where Umm al-Mu'minin A'ishah was falsely accused of immorality by the hypocrites. The lecture details the Prophet's ﷺ distress, the community's reaction, and the eventual divine exoneration through verses of the Qur'an.",
+  "chapters": [
+   "Left Behind in the Desert",
+   "The Spark of Slander",
+   "Tensions in Madinah",
+   "Counsel and Investigation",
+   "A'ishah Discovers the Truth",
+   "The Divine Exoneration",
+   "Lessons in Mercy and Justice"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 60,
   "id": "MiUwqaYNSrM",
-  "title": "The Messenger ﷺ Sets Out For Umrah",
+  "title": "The Journey to al-Hudaybiyyah",
   "duration": 2734,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "In the 6th year of Hijrah, the Prophet ﷺ set out with 1400 companions to perform Umrah following a divine dream. This episode details the departure from Madinah, the encounter with Quraysh emissaries at al-Hudaybiyyah, and the profound demonstrations of peace and devotion shown by the Muslims.",
+  "chapters": [
+   "The Dream and Departure",
+   "The Intention of Peace",
+   "The Miqat and the Blockade",
+   "The Stop at al-Hudaybiyyah",
+   "The First Emissaries",
+   "The Respect of the Companions",
+   "The Captured Raiders and Uthman's Mission"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 61,

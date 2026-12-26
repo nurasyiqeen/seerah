@@ -1857,5 +1857,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (97% of lines)"
+ "timing_source": "youtube-captions (97% of lines)",
+ "review": [
+  {
+   "q": "Who accidentally left [[A'ishah|عائشة]] behind during the return from [[al-Muraysi'|المريسيع]] in the sixth year of the [[Hijrah|هجرة]]?",
+   "a": "She was left behind because the men carrying her [[howdah|هودج]] did not realize it was empty after she searched for a lost necklace.",
+   "chapter": 0
+  },
+  {
+   "q": "Which leader of the hypocrites initiated the [[fitnah|فتنة]] known as [[Hadithat al-Ifk|حادثة الإفك]]?",
+   "a": "[[Abdullah ibn Ubayy ibn Salul|عَبْد اللَّهِ بن أُبَيّ بن سَلُول]] started the malicious rumors to cause pain to the Prophet ﷺ.",
+   "chapter": 1
+  },
+  {
+   "q": "Which two tribal leaders engaged in a heated argument in the mosque over the rumors?",
+   "a": "[[Usayd ibn Hudayr|أسيد بن حضير]] of the [[Aws|أوس]] and [[Sa'd ibn Ubadah|سعد بن عبادة]] of the [[Khazraj|خزرج]] clashed due to tribal loyalty.",
+   "chapter": 2
+  },
+  {
+   "q": "What did [[Abu Ayyub al-Ansari|أَبُو أَيُّوب الأَنْصَارِيّ]] and his wife logically conclude when they heard the rumors?",
+   "a": "They reasoned that since they themselves would never commit such a sin, [[A'ishah|عائشة]] and [[Safwan ibn al-Mu'attal|صفوان بن المعطل]] surely would not either.",
+   "chapter": 3
+  },
+  {
+   "q": "How did [[A'ishah|عائشة]] discover the slander against her?",
+   "a": "[[Umm Mistah|أم مسطح]] revealed it during a walk after tripping and cursing her own son, [[Mistah ibn Uthathah|مسطح بن أثاثة]].",
+   "chapter": 4
+  },
+  {
+   "q": "Whose prophetic words did [[A'ishah|عائشة]] quote to express her patience when her parents and the Prophet suggested she repent?",
+   "a": "She quoted [[Ya'qub|يَعْقُوب]], the father of [[Yusuf|يوسف]], declaring that patience is beautiful and relying solely on Allah.",
+   "chapter": 5
+  },
+  {
+   "q": "What legal punishment ([[hadd|حد]]) was carried out on those who spread the slander after the revelation of [[Surat an-Nur|سورة النور]]?",
+   "a": "[[Hamnah bint Jahsh|حمنة بنت جحش]], [[Hassan ibn Thabit|حسان بن ثابت]], and [[Mistah ibn Uthathah|مسطح بن أثاثة]] each received 80 lashes.",
+   "chapter": 6
+  }
+ ]
 }

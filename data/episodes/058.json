@@ -2043,5 +2043,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (95% of lines)"
+ "timing_source": "youtube-captions (95% of lines)",
+ "review": [
+  {
+   "q": "Who was the chief of the tribe of [[Ghazwat Bani al-Mustaliq|غزوة بني المصطلق]] when they were intercepted at the wells of [[al-Muraysi'|المريسيع]]?",
+   "a": "The chief was [[al-Harith ibn Dirar|الحارث بن ضرار]].",
+   "chapter": 0
+  },
+  {
+   "q": "What was the result of the Prophet marrying [[Juwayriyah bint al-Harith|جويرية بنت الحارث]] after the battle?",
+   "a": "The [[Sahabah|صحابة]] freed 100 captive families out of respect, which eventually led the entire tribe to embrace Islam.",
+   "chapter": 1
+  },
+  {
+   "q": "Why did the Prophet ﷺ denounce the dispute between [[Jahjah|جهجاه]] and [[Sinan|سنان]] at the well?",
+   "a": "He condemned their tribal calls as a stinking remnant of [[jahiliyyah|جاهلية]] that threatened Muslim brotherhood.",
+   "chapter": 2
+  },
+  {
+   "q": "Who overheard [[Abdullah ibn Ubayy ibn Salul|عبد الله بن أبي بن سلول]] making treasonous remarks about the [[Muhajirun|المهاجرون]]?",
+   "a": "The young companion [[Zayd ibn Arqam|زيد بن أرقم]] overheard and reported the comments.",
+   "chapter": 3
+  },
+  {
+   "q": "How was [[Zayd ibn Arqam|زيد بن أرقم]] vindicated after [[Abdullah ibn Ubayy ibn Salul|عبد الله بن أبي بن سلول]] swore a false oath?",
+   "a": "Allah revealed [[Surah al-Munafiqun|سورة المنافقون]], which confirmed the hypocrite's statements and proved Zayd's complete truthfulness.",
+   "chapter": 4
+  },
+  {
+   "q": "What did [[Abdullah ibn Abdullah ibn Ubayy|عبد الله بن عبد الله بن أبي]] do at the gates of [[al-Madinah|المدينة]] to his father?",
+   "a": "He blocked his entry with a sword, forcing him to admit that he was the disgraced one.",
+   "chapter": 5
+  },
+  {
+   "q": "Who was the companion assigned to recover lost items who found [[A'ishah|عائشة]] left behind in the desert?",
+   "a": "It was [[Safwan ibn al-Mu'attal|صفوان بن المعطل]], who escorted her back with total modesty and silence.",
+   "chapter": 6
+  },
+  {
+   "q": "What malicious rumor did [[Abdullah ibn Ubayy ibn Salul|عبد الله بن أبي بن سلول]] spread after [[A'ishah|عائشة]] returned with [[Safwan ibn al-Mu'attal|صفوان بن المعطل]]?",
+   "a": "He started [[Hadithat al-Ifk|حادثة الإفك]], spreading scandalous insinuations of immorality to damage the Prophet's household.",
+   "chapter": 7
+  }
+ ]
 }
