@@ -65,7 +65,8 @@
    36,
    37,
    55,
-   58
+   58,
+   59
   ]
  },
  {
@@ -484,7 +485,8 @@
    49,
    52,
    55,
-   58
+   58,
+   59
   ]
  },
  {
@@ -714,7 +716,8 @@
   "meaning": "Khalid ibn Zayd al-Ansari, the esteemed companion from Banu al-Najjar who hosted the Prophet ﷺ in his home upon his arrival in Madinah.",
   "episodes": [
    34,
-   35
+   35,
+   59
   ]
  },
  {
@@ -752,7 +755,8 @@
    15,
    31,
    56,
-   58
+   58,
+   59
   ]
  },
  {
@@ -1613,6 +1617,15 @@
   ]
  },
  {
+  "translit": "al-hamdu lillahi Rabbil-alamin",
+  "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+  "category": "phrase",
+  "meaning": "Praise be to Allah, Lord of all the worlds.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "al-hamdulillah",
   "arabic": "الْحَمْدُ لِلَّهِ",
   "category": "phrase",
@@ -1825,7 +1838,8 @@
    53,
    54,
    56,
-   58
+   58,
+   59
   ]
  },
  {
@@ -1986,7 +2000,8 @@
   "category": "place",
   "meaning": "A location between Madinah and Makkah known for its wells.",
   "episodes": [
-   58
+   58,
+   59
   ]
  },
  {
@@ -2487,7 +2502,8 @@
    47,
    48,
    54,
-   55
+   55,
+   59
   ]
  },
  {
@@ -3347,7 +3363,8 @@
    54,
    55,
    56,
-   58
+   58,
+   59
   ]
  },
  {
@@ -3703,6 +3720,15 @@
   ]
  },
  {
+  "translit": "Banu al-Mustaliq",
+  "arabic": "بنو المصطلق",
+  "category": "tribe",
+  "meaning": "The tribe the Muslims fought just before the incident of the slander occurred.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "Banu al-Nadir",
   "arabic": "بنو النضير",
   "category": "tribe",
@@ -3915,6 +3941,15 @@
   ]
  },
  {
+  "translit": "Barirah",
+  "arabic": "بريرة",
+  "category": "person",
+  "meaning": "The servant of A'ishah who was questioned regarding her character.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "bataariqah",
   "arabic": "بطارقة",
   "category": "term",
@@ -3945,7 +3980,8 @@
    40,
    41,
    42,
-   50
+   50,
+   59
   ]
  },
  {
@@ -4777,7 +4813,8 @@
    13,
    26,
    42,
-   58
+   58,
+   59
   ]
  },
  {
@@ -5094,6 +5131,15 @@
   ]
  },
  {
+  "translit": "hadd",
+  "arabic": "حد",
+  "category": "term",
+  "meaning": "The prescribed legal punishment in Islamic law; here refers to lashing for slander.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "hadha masra' 'Uqbah ibn Abi Mu'ayt",
   "arabic": "هَذَا مَصْرَعُ عُقْبَةَ بْنِ أَبِي مُعَيْطٍ",
   "category": "phrase",
@@ -5144,7 +5190,8 @@
   "category": "event",
   "meaning": "The Incident of the Slander against A'ishah (RA).",
   "episodes": [
-   58
+   58,
+   59
   ]
  },
  {
@@ -5248,6 +5295,15 @@
   "meaning": "A slanderer or backbiter.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Hamnah bint Jahsh",
+  "arabic": "حمنة بنت جحش",
+  "category": "person",
+  "meaning": "The sister of Zaynab bint Jahsh and one of the three Muslims who spread the slander.",
+  "episodes": [
+   59
   ]
  },
  {
@@ -5412,7 +5468,8 @@
   "meaning": "An Ansar companion and famed poet of the Prophet ﷺ who witnessed the Jewish monk's declaration in Madinah as a child.",
   "episodes": [
    9,
-   54
+   54,
+   59
   ]
  },
  {
@@ -5526,7 +5583,8 @@
    53,
    54,
    56,
-   58
+   58,
+   59
   ]
  },
  {
@@ -5617,6 +5675,15 @@
   "meaning": "A Quraysh noble who took the lead in organizing the annulment of the boycott.",
   "episodes": [
    24
+  ]
+ },
+ {
+  "translit": "howdah",
+  "arabic": "هودج",
+  "category": "term",
+  "meaning": "A portable tent or carriage placed on the back of a camel for women to travel in.",
+  "episodes": [
+   59
   ]
  },
  {
@@ -5979,7 +6046,8 @@
   "category": "phrase",
   "meaning": "Verily we belong to Allah and to Him we shall return.",
   "episodes": [
-   58
+   58,
+   59
   ]
  },
  {
@@ -6260,7 +6328,8 @@
    41,
    44,
    45,
-   53
+   53,
+   59
   ]
  },
  {
@@ -6700,7 +6769,8 @@
    36,
    41,
    47,
-   52
+   52,
+   59
   ]
  },
  {
@@ -6911,7 +6981,8 @@
    45,
    52,
    54,
-   55
+   55,
+   59
   ]
  },
  {
@@ -7801,6 +7872,15 @@
   ]
  },
  {
+  "translit": "Mistah ibn Uthathah",
+  "arabic": "مسطح بن أثاثة",
+  "category": "person",
+  "meaning": "A poor relative of Abu Bakr and a Badr veteran who participated in the slander.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "miswak",
   "arabic": "مسواك",
   "category": "term",
@@ -7966,7 +8046,8 @@
    36,
    38,
    48,
-   58
+   58,
+   59
   ]
  },
  {
@@ -8075,7 +8156,8 @@
    52,
    53,
    54,
-   58
+   58,
+   59
   ]
  },
  {
@@ -9292,7 +9374,8 @@
    29,
    34,
    55,
-   58
+   58,
+   59
   ]
  },
  {
@@ -9415,7 +9498,8 @@
   "category": "person",
   "meaning": "A companion of the Prophet ﷺ who found A'ishah (RA) after she was left behind.",
   "episodes": [
-   58
+   58,
+   59
   ]
  },
  {
@@ -10545,6 +10629,15 @@
   ]
  },
  {
+  "translit": "Surat an-Nur",
+  "arabic": "سورة النور",
+  "category": "other",
+  "meaning": "The 24th chapter of the Qur'an, containing the verses that cleared A'ishah.",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "Suratul-Buruj",
   "arabic": "سُورَة الْبُرُوج",
   "category": "term",
@@ -10569,6 +10662,15 @@
   "meaning": "Chapter 96 of the Qur'an",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Ta'isa Mistah",
+  "arabic": "تَعِسَ مِسْطَحٌ",
+  "category": "phrase",
+  "meaning": "'May Mistah be ruined'; an expression of anger used by his mother.",
+  "episodes": [
+   59
   ]
  },
  {
@@ -11138,7 +11240,17 @@
    36,
    50,
    55,
-   58
+   58,
+   59
+  ]
+ },
+ {
+  "translit": "Umm Ayyub al-Ansariyyah",
+  "arabic": "أم أيوب الأنصارية",
+  "category": "person",
+  "meaning": "The wife of Abu Ayyub al-Ansari who discussed the rumors with him.",
+  "episodes": [
+   59
   ]
  },
  {
@@ -11186,6 +11298,24 @@
   "meaning": "A bedouin woman whose tent the Prophet ﷺ visited during Hijrah and who provided a iconic description of him.",
   "episodes": [
    31
+  ]
+ },
+ {
+  "translit": "Umm Mistah",
+  "arabic": "أم مسطح",
+  "category": "person",
+  "meaning": "The mother of Mistah who first informed A'ishah about the rumors.",
+  "episodes": [
+   59
+  ]
+ },
+ {
+  "translit": "Umm Ruman",
+  "arabic": "أم رومان",
+  "category": "person",
+  "meaning": "The mother of A'ishah and wife of Abu Bakr.",
+  "episodes": [
+   59
   ]
  },
  {
@@ -11308,7 +11438,8 @@
   "category": "person",
   "meaning": "Son of Zayd ibn al-Harithah and Umm Ayman, deeply beloved by the Prophet ﷺ.",
   "episodes": [
-   42
+   42,
+   59
   ]
  },
  {
@@ -11317,7 +11448,8 @@
   "category": "person",
   "meaning": "A prominent leader of the Aws tribe of the Ansar.",
   "episodes": [
-   58
+   58,
+   59
   ]
  },
  {
@@ -11995,6 +12127,15 @@
   ]
  },
  {
+  "translit": "Ya A'ishah, ahmadi-llaha fa-qad barra'aki-llah",
+  "arabic": "يَا عَائِشَةُ، احْمَدِي اللَّهَ فَقَدْ بَرَّأَكِ اللَّهُ",
+  "category": "phrase",
+  "meaning": "'O A'ishah, praise Allah! Surely Allah has declared your innocence.'",
+  "episodes": [
+   59
+  ]
+ },
+ {
   "translit": "Ya Aba al-Bukhtari",
   "arabic": "يا أبا البختري",
   "category": "phrase",
@@ -12132,7 +12273,8 @@
   "meaning": "Prophet Jacob, ancestor of the Israelites.",
   "episodes": [
    11,
-   12
+   12,
+   59
   ]
  },
  {
@@ -12280,7 +12422,8 @@
   "category": "person",
   "meaning": "The Prophet Joseph ('alayhis-salam)",
   "episodes": [
-   27
+   27,
+   59
   ]
  },
  {
@@ -12420,7 +12563,8 @@
   "category": "person",
   "meaning": "Cousin and wife of the Prophet ﷺ and Mother of the Believers.",
   "episodes": [
-   50
+   50,
+   59
   ]
  },
  {
