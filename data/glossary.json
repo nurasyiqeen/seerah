@@ -1343,6 +1343,15 @@
   ]
  },
  {
+  "translit": "al-Ahabish",
+  "arabic": "الأحابيش",
+  "category": "tribe",
+  "meaning": "A collection of allied tribes who were supporters of the Quraysh.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "al-ahmaq al-muta'",
   "arabic": "الأحمق المطاع",
   "category": "term",
@@ -1695,6 +1704,24 @@
   ]
  },
  {
+  "translit": "al-Hudaybiyyah",
+  "arabic": "الحديبية",
+  "category": "place",
+  "meaning": "A location on the outskirts of Makkah where the Muslims camped and the famous treaty took place.",
+  "episodes": [
+   60
+  ]
+ },
+ {
+  "translit": "al-Hulays ibn Alqamah",
+  "arabic": "الحليس بن علقمة",
+  "category": "person",
+  "meaning": "The leader of the Ahabish tribes who respected the sanctity of the pilgrimage rituals.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "al-Husayn",
   "arabic": "الحُسَيْن",
   "category": "person",
@@ -1758,6 +1785,15 @@
    27,
    32,
    36
+  ]
+ },
+ {
+  "translit": "al-Jidd ibn Qays",
+  "arabic": "الجد بن قيس",
+  "category": "person",
+  "meaning": "The only hypocrite who accompanied the Prophet ﷺ on the journey to Hudaybiyyah.",
+  "episodes": [
+   60
   ]
  },
  {
@@ -1968,6 +2004,15 @@
   ]
  },
  {
+  "translit": "al-Mughirah ibn Shu'bah",
+  "arabic": "المغيرة بن شعبة",
+  "category": "person",
+  "meaning": "A companion and nephew of Urwah ibn Mas'ud who served as the Prophet’s bodyguard during negotiations.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "al-Muhyi",
   "arabic": "المحيي",
   "category": "term",
@@ -2065,7 +2110,8 @@
   "meaning": "Negus, righteous Christian king of Abyssinia who accepted Islam secretly",
   "episodes": [
    43,
-   50
+   50,
+   60
   ]
  },
  {
@@ -2115,6 +2161,15 @@
   "episodes": [
    13,
    15
+  ]
+ },
+ {
+  "translit": "al-Qaswa",
+  "arabic": "القصواء",
+  "category": "other",
+  "meaning": "The favorite camel of the Prophet Muhammad ﷺ.",
+  "episodes": [
+   60
   ]
  },
  {
@@ -3937,7 +3992,8 @@
    12,
    27,
    37,
-   58
+   58,
+   60
   ]
  },
  {
@@ -4131,6 +4187,15 @@
   ]
  },
  {
+  "translit": "Bishr ibn Sufyan al-Ka'bi",
+  "arabic": "بشر بن سفيان الكعبي",
+  "category": "person",
+  "meaning": "A companion who brought news to the Prophet ﷺ regarding the Quraysh army's movement.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "Bismikallahumma",
   "arabic": "بِاسْمِكَ اللَّهُمَّ",
   "category": "phrase",
@@ -4165,6 +4230,15 @@
   "meaning": "In the name of Allah, the Most Gracious, the Most Merciful.",
   "episodes": [
    37
+  ]
+ },
+ {
+  "translit": "Budayl ibn Warqa",
+  "arabic": "بديل بن ورقاء",
+  "category": "person",
+  "meaning": "A leader from the Khuza'ah tribe who was the first emissary to the Prophet ﷺ at Hudaybiyyah.",
+  "episodes": [
+   60
   ]
  },
  {
@@ -4411,6 +4485,15 @@
   ]
  },
  {
+  "translit": "Dhu al-Hulayfah",
+  "arabic": "ذو الحليفة",
+  "category": "place",
+  "meaning": "The miqat for the people of Madinah, located about seven miles from the city.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "Dhu al-Qa'dah",
   "arabic": "ذو القعدة",
   "category": "term",
@@ -4546,7 +4629,8 @@
   "episodes": [
    8,
    51,
-   52
+   52,
+   60
   ]
  },
  {
@@ -5524,6 +5608,15 @@
   "meaning": "The first horseman to bring the grim news of Quraysh's defeat at Badr back to Makkah.",
   "episodes": [
    42
+  ]
+ },
+ {
+  "translit": "Heraclius",
+  "arabic": "هرقل",
+  "category": "person",
+  "meaning": "The Byzantine Emperor during the time of the Prophet ﷺ.",
+  "episodes": [
+   60
   ]
  },
  {
@@ -7023,6 +7116,15 @@
   ]
  },
  {
+  "translit": "Khushu'",
+  "arabic": "خشوع",
+  "category": "term",
+  "meaning": "Humility and focus in prayer.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "khutbah",
   "arabic": "خُطْبَة",
   "category": "term",
@@ -7049,7 +7151,8 @@
    1,
    7,
    8,
-   20
+   20,
+   60
   ]
  },
  {
@@ -7085,7 +7188,8 @@
    9,
    28,
    31,
-   32
+   32,
+   60
   ]
  },
  {
@@ -7862,6 +7966,15 @@
   ]
  },
  {
+  "translit": "Mikraz ibn Hafs",
+  "arabic": "مكرز بن حفص",
+  "category": "person",
+  "meaning": "The second emissary sent by the Quraysh, described by the Prophet ﷺ as treacherous.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "Mina",
   "arabic": "منى",
   "category": "place",
@@ -7869,6 +7982,15 @@
   "episodes": [
    28,
    29
+  ]
+ },
+ {
+  "translit": "miqat",
+  "arabic": "ميقات",
+  "category": "term",
+  "meaning": "The specific locations where pilgrims must enter the state of ihram.",
+  "episodes": [
+   60
   ]
  },
  {
@@ -8085,7 +8207,8 @@
    52,
    55,
    56,
-   57
+   57,
+   60
   ]
  },
  {
@@ -8659,7 +8782,8 @@
   "episodes": [
    2,
    5,
-   6
+   6,
+   60
   ]
  },
  {
@@ -10764,7 +10888,8 @@
   "meaning": "The chant recited by pilgrims during Hajj.",
   "episodes": [
    1,
-   56
+   56,
+   60
   ]
  },
  {
@@ -10949,7 +11074,8 @@
   "meaning": "The tribe residing in the city of Ta'if.",
   "episodes": [
    5,
-   24
+   24,
+   60
   ]
  },
  {
@@ -11433,6 +11559,15 @@
   ]
  },
  {
+  "translit": "Urwah ibn Mas'ud ath-Thaqafi",
+  "arabic": "عروة بن مسعود الثقفي",
+  "category": "person",
+  "meaning": "A highly respected leader of the Thaqif tribe sent by Quraysh to negotiate at Hudaybiyyah.",
+  "episodes": [
+   60
+  ]
+ },
+ {
   "translit": "Usamah ibn Zayd",
   "arabic": "أسامة بن زيد",
   "category": "person",
@@ -11467,7 +11602,8 @@
   "category": "place",
   "meaning": "A location near Makkah passed during the Ghazwah of Banu Lihyan.",
   "episodes": [
-   56
+   56,
+   60
   ]
  },
  {
@@ -11524,7 +11660,8 @@
   "episodes": [
    15,
    22,
-   42
+   42,
+   60
   ]
  },
  {
