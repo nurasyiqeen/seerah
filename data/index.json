@@ -1006,29 +1006,37 @@
  {
   "n": 60,
   "id": "MiUwqaYNSrM",
-  "title": "The Journey to al-Hudaybiyyah",
+  "title": "The Journey to al-Hudaybiyyah and Bay'at ar-Ridwan",
   "duration": 2734,
-  "overview": "In the 6th year of Hijrah, the Prophet ﷺ set out with 1400 companions to perform Umrah following a divine dream. This episode details the departure from Madinah, the encounter with Quraysh emissaries at al-Hudaybiyyah, and the profound demonstrations of peace and devotion shown by the Muslims.",
+  "overview": "In Dhu al-Qa'dah of 6 AH, following a true dream, the Prophet ﷺ set out with fourteen hundred unarmed companions toward Makkah to perform peaceful 'Umrah. Faced with Quraysh's military mobilization and bad faith, the Muslims camped at al-Hudaybiyyah, where multiple emissaries recognized their peaceful intent and the unmatched devotion of the Sahabah. When Uthman ibn Affan was sent to negotiate inside Makkah and rumored to be murdered, the Prophet ﷺ took the historic pledge unto death under the tree, known as Bay'at ar-Ridwan.",
   "chapters": [
-   "The Dream and Departure",
-   "The Intention of Peace",
-   "The Miqat and the Blockade",
-   "The Stop at al-Hudaybiyyah",
-   "The First Emissaries",
-   "The Respect of the Companions",
-   "The Captured Raiders and Uthman's Mission"
+   "The Vision and Departure for 'Umrah",
+   "Assuming Ihram and Quraysh's Armed Response",
+   "Halting at al-Hudaybiyyah and the Miracle of Water",
+   "The Early Envoys: Budayl, Mikraz, and al-Hulays",
+   "The Mission and Observations of Urwah ibn Mas'ud",
+   "The Night Ambush and Uthman's Diplomatic Mission",
+   "Rumor of Uthman's Death and Bay'at ar-Ridwan"
   ],
   "ready": true,
-  "synced": false
+  "synced": true
  },
  {
   "n": 61,
   "id": "Um_JR9yTRw8",
-  "title": "The Treaty of Al-Hudaybiyyah",
+  "title": "The Treaty of al-Hudaybiyyah and Bay'at al-Ridwan",
   "duration": 1971,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following false rumors that Uthman ibn Affan had been killed in Makkah, the Prophet ﷺ took the historic pledge under the tree (Bay'at al-Ridwan) from 1,400 companions. Once Uthman returned safely, Suhayl ibn Amr was dispatched by Quraysh to negotiate the Treaty of al-Hudaybiyyah, resulting in a ten-year truce and complex conditions that tested the believers' resolve. Despite the emotional challenge posed by the return of Abu Jandal and initial heartbreak over postponing the Umrah, Allah declared the treaty a clear victory.",
+  "chapters": [
+   "Bay'at al-Ridwan and the Exoneration of Uthman",
+   "The Arrival of Suhayl ibn Amr and Drafting the Treaty",
+   "Terms of the Treaty and Tribal Alliances",
+   "The Ordeal of Abu Jandal",
+   "Umar's Anguish and Abu Bakr's Steadfastness",
+   "Exiting Ihram and the Divine Proclamation of Victory"
+  ],
+  "ready": true,
+  "synced": false
  },
  {
   "n": 62,

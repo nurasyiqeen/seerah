@@ -2692,5 +2692,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What motivated the Prophet ﷺ and approximately 1,400 companions to set out for [[Makkah|مكة]] in Dhu al-Qa'dah, 6 AH?",
+   "a": "They set out to perform [[Umrah|عمرة]] after the Prophet ﷺ saw a true dream that they entered [[Makkah|مكة]] and performed [[tawaf|طواف]].",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the hypocrites refuse to join the expedition to [[al-Hudaybiyyah|الحديبية]]?",
+   "a": "They stayed behind because there were no spoils of war ([[ghanimah|غنيمة]]) to gain and they feared a military confrontation.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was dispatched by [[Quraysh|قريش]] to intercept the Muslims, and who warned the Prophet ﷺ about them at [[Usfan|عسفان]]?",
+   "a": "[[Quraysh|قريش]] sent an armed detachment led by [[Khalid ibn al-Walid|خالد بن الوليد]], and the scout [[Bishr ibn Sufyan al-Ka'bi|بشر بن سفيان الكعبي]] warned the Prophet ﷺ.",
+   "chapter": 1
+  },
+  {
+   "q": "What did the Prophet ﷺ say when his camel [[al-Qaswa|القصواء]] knelt down and refused to budge at [[al-Hudaybiyyah|الحديبية]]?",
+   "a": "He stated that the One who restrained the elephant of [[Abrahah|أبرهة]] had restrained her to prevent conflict in the Sanctuary.",
+   "chapter": 2
+  },
+  {
+   "q": "How did [[al-Hulays ibn Alqamah|الحليس بن علقمة]], leader of [[al-Ahabish|الأحابيش]], react upon seeing the marked sacrificial animals?",
+   "a": "He was deeply moved and threatened [[Quraysh|قريش]] with military desertion if they barred worshipers from the House of Allah.",
+   "chapter": 3
+  },
+  {
+   "q": "What did [[Urwah ibn Mas'ud ath-Thaqafi|عروة بن مسعود الثقفي]] report to [[Quraysh|قريش]] after observing the companions' devotion to the Prophet ﷺ?",
+   "a": "He testified that he had never seen any leader—neither [[Kisra|كسرى]], Caesar, nor the [[al-Najashi|النجاشي]]—received such profound reverence.",
+   "chapter": 4
+  },
+  {
+   "q": "Why did the Prophet ﷺ dispatch [[Uthman ibn Affan|عثمان بن عفان]] as an envoy to [[Makkah|مكة]], and why was he chosen over [[Umar ibn al-Khattab|عمر بن الخطاب]]?",
+   "a": "[[Umar|عمر]] recommended [[Uthman|عثمان]] because [[Uthman|عثمان]] enjoyed strong tribal protection through [[Banu Umayyah|بنو أمية]] due to [[Quraysh|قريش]]'s intense enmity toward [[Umar|عمر]].",
+   "chapter": 5
+  },
+  {
+   "q": "Why was the pledge taken under the tree by the 1,400 companions named [[Bay'at ar-Ridwan|بيعة الرضوان]]?",
+   "a": "It was named that because [[Allah|الله]] revealed His absolute divine pleasure with the participants in Surah al-Fath.",
+   "chapter": 6
+  }
+ ]
 }
