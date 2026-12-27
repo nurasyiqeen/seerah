@@ -342,7 +342,8 @@
    13,
    15,
    22,
-   26
+   26,
+   61
   ]
  },
  {
@@ -743,7 +744,8 @@
    48,
    50,
    52,
-   54
+   54,
+   61
   ]
  },
  {
@@ -833,6 +835,15 @@
    43,
    44,
    46
+  ]
+ },
+ {
+  "translit": "Abu Jandal",
+  "arabic": "أبو جندل",
+  "category": "person",
+  "meaning": "Companion and son of Suhayl ibn Amr who escaped Makkan imprisonment to Hudaybiyyah and was returned under treaty terms",
+  "episodes": [
+   61
   ]
  },
  {
@@ -927,6 +938,15 @@
   ]
  },
  {
+  "translit": "Abu Sinan al-Awsi",
+  "arabic": "أبو سنان الأوسي",
+  "category": "person",
+  "meaning": "Companion from the Aws tribe who was the first to take the pledge of allegiance at al-Hudaybiyyah",
+  "episodes": [
+   61
+  ]
+ },
+ {
   "translit": "Abu Sufyan",
   "arabic": "أَبُو سُفْيَان",
   "category": "person",
@@ -947,7 +967,8 @@
    53,
    54,
    55,
-   56
+   56,
+   61
   ]
  },
  {
@@ -1709,7 +1730,8 @@
   "category": "place",
   "meaning": "A location on the outskirts of Makkah where the Muslims camped and the famous treaty took place.",
   "episodes": [
-   60
+   60,
+   61
   ]
  },
  {
@@ -1793,7 +1815,8 @@
   "category": "person",
   "meaning": "The only hypocrite who accompanied the Prophet ﷺ on the journey to Hudaybiyyah.",
   "episodes": [
-   60
+   60,
+   61
   ]
  },
  {
@@ -1875,7 +1898,8 @@
    54,
    56,
    58,
-   59
+   59,
+   61
   ]
  },
  {
@@ -2013,6 +2037,15 @@
   ]
  },
  {
+  "translit": "al-muhalliqin",
+  "arabic": "المحلقين",
+  "category": "term",
+  "meaning": "Those who shave their heads completely after completing pilgrimage rites",
+  "episodes": [
+   61
+  ]
+ },
+ {
   "translit": "al-Muhyi",
   "arabic": "المحيي",
   "category": "term",
@@ -2037,6 +2070,15 @@
   "meaning": "Companion appointed leader of the 70 reciters sent to Banu Amir.",
   "episodes": [
    51
+  ]
+ },
+ {
+  "translit": "al-muqassirin",
+  "arabic": "المقصرين",
+  "category": "term",
+  "meaning": "Those who merely clip or shorten their hair after completing pilgrimage rites",
+  "episodes": [
+   61
   ]
  },
  {
@@ -2558,7 +2600,8 @@
    48,
    54,
    55,
-   59
+   59,
+   61
   ]
  },
  {
@@ -3031,6 +3074,15 @@
   "meaning": "Brother of Ali ibn Abi Talib who was captured at Badr.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "ar-Rahman",
+  "arabic": "الرَّحْمَن",
+  "category": "term",
+  "meaning": "The Entirely Merciful; one of the primary names of Allah",
+  "episodes": [
+   61
   ]
  },
  {
@@ -3831,7 +3883,8 @@
   "category": "tribe",
   "meaning": "An Arabian tribe targeted in an expedition to Najd.",
   "episodes": [
-   56
+   56,
+   61
   ]
  },
  {
@@ -4015,6 +4068,15 @@
   ]
  },
  {
+  "translit": "batil",
+  "arabic": "باطل",
+  "category": "term",
+  "meaning": "Falsehood; invalidity",
+  "episodes": [
+   61
+  ]
+ },
+ {
   "translit": "Battle of al-Khandaq",
   "arabic": "غزوة الخندق",
   "category": "event",
@@ -4047,6 +4109,15 @@
   "meaning": "The major battle fought near Mount Uhud in 3 AH.",
   "episodes": [
    33
+  ]
+ },
+ {
+  "translit": "bay'ah",
+  "arabic": "بيعة",
+  "category": "term",
+  "meaning": "Pledge or oath of allegiance",
+  "episodes": [
+   61
   ]
  },
  {
@@ -4201,7 +4272,8 @@
   "category": "phrase",
   "meaning": "'In your name, O Allah' — traditional opening written on pre-Islamic agreements.",
   "episodes": [
-   24
+   24,
+   61
   ]
  },
  {
@@ -4229,7 +4301,8 @@
   "category": "phrase",
   "meaning": "In the name of Allah, the Most Gracious, the Most Merciful.",
   "episodes": [
-   37
+   37,
+   61
   ]
  },
  {
@@ -4238,7 +4311,8 @@
   "category": "person",
   "meaning": "A leader from the Khuza'ah tribe who was the first emissary to the Prophet ﷺ at Hudaybiyyah.",
   "episodes": [
-   60
+   60,
+   61
   ]
  },
  {
@@ -4502,7 +4576,8 @@
    5,
    12,
    38,
-   39
+   39,
+   61
   ]
  },
  {
@@ -4654,7 +4729,8 @@
    50,
    51,
    54,
-   55
+   55,
+   61
   ]
  },
  {
@@ -4789,6 +4865,15 @@
   "meaning": "And He answered you.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Fath Makkah",
+  "arabic": "فتح مكة",
+  "category": "event",
+  "meaning": "The peaceful conquest of Makkah by the Muslims in the 8th year of Hijrah",
+  "episodes": [
+   61
   ]
  },
  {
@@ -5436,7 +5521,8 @@
   "meaning": "Truth, reality, or divine right.",
   "episodes": [
    33,
-   47
+   47,
+   61
   ]
  },
  {
@@ -5677,7 +5763,8 @@
    54,
    56,
    58,
-   59
+   59,
+   61
   ]
  },
  {
@@ -5700,7 +5787,8 @@
    13,
    18,
    23,
-   35
+   35,
+   61
   ]
  },
  {
@@ -5989,6 +6077,15 @@
   "meaning": "The Prophet Enoch ('alayhis-salam)",
   "episodes": [
    27
+  ]
+ },
+ {
+  "translit": "ihram",
+  "arabic": "إحرام",
+  "category": "term",
+  "meaning": "The sacred state entered into to perform Umrah or Hajj",
+  "episodes": [
+   61
   ]
  },
  {
@@ -6552,7 +6649,8 @@
   "episodes": [
    36,
    37,
-   54
+   54,
+   61
   ]
  },
  {
@@ -6590,7 +6688,8 @@
    33,
    35,
    41,
-   55
+   55,
+   61
   ]
  },
  {
@@ -6822,7 +6921,8 @@
    27,
    29,
    39,
-   42
+   42,
+   61
   ]
  },
  {
@@ -7152,7 +7252,8 @@
    7,
    8,
    20,
-   60
+   60,
+   61
   ]
  },
  {
@@ -7239,7 +7340,8 @@
    51,
    53,
    54,
-   55
+   55,
+   61
   ]
  },
  {
@@ -7653,7 +7755,8 @@
    53,
    54,
    56,
-   58
+   58,
+   61
   ]
  },
  {
@@ -8258,7 +8361,8 @@
   "episodes": [
    33,
    36,
-   41
+   41,
+   61
   ]
  },
  {
@@ -8386,6 +8490,15 @@
    37,
    41,
    42
+  ]
+ },
+ {
+  "translit": "mushrikun",
+  "arabic": "مشركون",
+  "category": "term",
+  "meaning": "Polytheists; those who associate partners with Allah",
+  "episodes": [
+   61
   ]
  },
  {
@@ -8922,7 +9035,8 @@
    53,
    54,
    55,
-   56
+   56,
+   61
   ]
  },
  {
@@ -9539,7 +9653,8 @@
    7,
    15,
    33,
-   58
+   58,
+   61
   ]
  },
  {
@@ -9671,7 +9786,8 @@
    52,
    54,
    55,
-   58
+   58,
+   61
   ]
  },
  {
@@ -9691,6 +9807,15 @@
   "meaning": "'Muhammad has bewitched you!' — Accusation made by Quraysh to Utbah ibn Rabi'ah.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "sahhalallahu lakum",
+  "arabic": "سهل الله لكم",
+  "category": "phrase",
+  "meaning": "May Allah make it easy for you; said by the Prophet ﷺ punning on Suhayl's name",
+  "episodes": [
+   61
   ]
  },
  {
@@ -10425,7 +10550,8 @@
   "category": "person",
   "meaning": "Prominent orator (khatib) of Quraysh who later embraced Islam",
   "episodes": [
-   43
+   43,
+   61
   ]
  },
  {
@@ -10444,7 +10570,8 @@
   "meaning": "Prostration in prayer",
   "episodes": [
    23,
-   43
+   43,
+   61
   ]
  },
  {
@@ -10968,7 +11095,8 @@
    13,
    17,
    27,
-   29
+   29,
+   61
   ]
  },
  {
@@ -11296,7 +11424,8 @@
    47,
    48,
    54,
-   58
+   58,
+   61
   ]
  },
  {
@@ -11451,7 +11580,8 @@
   "meaning": "Hind bint Abi Umayyah, early migrant to Abyssinia and later a Mother of the Believers as wife of the Prophet ﷺ.",
   "episodes": [
    22,
-   50
+   50,
+   61
   ]
  },
  {
@@ -11503,7 +11633,8 @@
   "episodes": [
    13,
    32,
-   56
+   56,
+   61
   ]
  },
  {
@@ -11661,7 +11792,8 @@
    15,
    22,
    42,
-   60
+   60,
+   61
   ]
  },
  {
