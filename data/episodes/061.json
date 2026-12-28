@@ -2251,5 +2251,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What false rumor prompted the Prophet ﷺ to gather the [[sahabah|صحابة]] for [[Bay'at al-Ridwan|بيعة الرضوان]] under the tree at [[al-Hudaybiyyah|الحديبية]]?",
+   "a": "A false rumor spread that [[Uthman ibn Affan|عثمان بن عفان]] had been killed while negotiating in Makkah.",
+   "chapter": 0
+  },
+  {
+   "q": "Who was the first companion to give the pledge during [[Bay'at al-Ridwan|بيعة الرضوان]]?",
+   "a": "[[Abu Sinan al-Awsi|أبو سنان الأوسي]] was the first companion to take the pledge.",
+   "chapter": 0
+  },
+  {
+   "q": "How did [[Suhayl ibn Amr|سهيل بن عمرو]] object to the opening and the title of the Prophet ﷺ in the treaty text?",
+   "a": "He rejected [[Bismillahir-Rahmanir-Rahim|بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ]] for [[Bismikallahumma|باسمك اللهم]] and refused to let [[Rasulullah|رسول الله]] be written.",
+   "chapter": 1
+  },
+  {
+   "q": "Which Arabian tribes aligned with the Prophet ﷺ and [[Quraysh|قريش]] respectively during the Treaty of [[al-Hudaybiyyah|الحديبية]]?",
+   "a": "[[Banu Khuza'ah|خزاعة]] aligned with the Prophet ﷺ, while [[Banu Bakr|بنو بكر]] aligned with [[Quraysh|قريش]].",
+   "chapter": 2
+  },
+  {
+   "q": "Why did [[Abu Jandal ibn Suhayl|أبو جندل]] return to captivity despite having escaped to [[al-Hudaybiyyah|الحديبية]]?",
+   "a": "The Prophet ﷺ upheld the newly agreed treaty terms requiring the return of Makkan defectors and told Abu Jandal to be patient.",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson did the speaker draw regarding how the Prophet ﷺ handled the grieving companions' hesitation to exit [[ihram|إحرام]]?",
+   "a": "The Prophet ﷺ demonstrated the importance of leading by personal example rather than verbal instruction alone, following the wise counsel of [[Umm Salamah|أم سلمة]].",
+   "chapter": 5
+  }
+ ]
 }
