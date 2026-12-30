@@ -218,6 +218,15 @@
   ]
  },
  {
+  "translit": "Aamir",
+  "arabic": "عامر",
+  "category": "person",
+  "meaning": "One of the brothers of Marhab ibn Abi Zainab; fought in the duels at Khaybar and was killed by Ali ibn Abi Talib.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "ababil",
   "arabic": "أَبَابِيل",
   "category": "other",
@@ -657,6 +666,15 @@
   ]
  },
  {
+  "translit": "Abu al-Huqayq",
+  "arabic": "أبو الحقيق",
+  "category": "person",
+  "meaning": "Prominent Jewish leadership family of the Banu al-Nadir tribe residing at fortress al-Qamus in Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Abu al-Qasim",
   "arabic": "أبو القاسم",
   "category": "term",
@@ -807,7 +825,8 @@
   "meaning": "Brave Ansar companion (Sammak ibn Kharashah) who took the Prophet's ﷺ sword and wore a red headband in battle",
   "episodes": [
    47,
-   48
+   48,
+   64
   ]
  },
  {
@@ -1161,7 +1180,8 @@
   "category": "phrase",
   "meaning": "Reach/Save your children.",
   "episodes": [
-   63
+   63,
+   64
   ]
  },
  {
@@ -1170,7 +1190,8 @@
   "category": "phrase",
   "meaning": "Reach/Save your women.",
   "episodes": [
-   63
+   63,
+   64
   ]
  },
  {
@@ -1717,7 +1738,17 @@
    8,
    9,
    10,
-   15
+   15,
+   64
+  ]
+ },
+ {
+  "translit": "al-Harith ibn Abi Zainab",
+  "arabic": "الحارث بن أبي زينب",
+  "category": "person",
+  "meaning": "Jewish commander of fortress an-Na'im at Khaybar and brother of Marhab.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -1873,6 +1904,15 @@
   ]
  },
  {
+  "translit": "al-Katibah",
+  "arabic": "الكتيبة",
+  "category": "place",
+  "meaning": "The second major district of Khaybar, containing three fortresses: al-Qamus, al-Watih, and as-Sulalim.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "al-Kawthar",
   "arabic": "الكوثر",
   "category": "term",
@@ -1880,6 +1920,15 @@
   "episodes": [
    18,
    20
+  ]
+ },
+ {
+  "translit": "al-Khamis",
+  "arabic": "الخميس",
+  "category": "term",
+  "meaning": "Traditional term for a classical army split into five divisions: front, rear, right flank, left flank, and center.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -2028,6 +2077,24 @@
   ]
  },
  {
+  "translit": "al-Maymanah",
+  "arabic": "الميمنة",
+  "category": "term",
+  "meaning": "The right wing/flank of an army.",
+  "episodes": [
+   64
+  ]
+ },
+ {
+  "translit": "al-Maysarah",
+  "arabic": "الميسرة",
+  "category": "term",
+  "meaning": "The left wing/flank of an army.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Al-Miqdad",
   "arabic": "المقداد",
   "category": "person",
@@ -2054,6 +2121,15 @@
    35,
    36,
    37
+  ]
+ },
+ {
+  "translit": "al-Mu'akhkhar",
+  "arabic": "المؤخر",
+  "category": "term",
+  "meaning": "The rear guard of an army.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -2120,6 +2196,15 @@
   ]
  },
  {
+  "translit": "al-Muqaddam",
+  "arabic": "المقدم",
+  "category": "term",
+  "meaning": "The vanguard or front guard of an army.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "al-muqassirin",
   "arabic": "المقصرين",
   "category": "term",
@@ -2172,6 +2257,15 @@
   "meaning": "The uncle of Shaybah who brought him back to Makkah",
   "episodes": [
    7
+  ]
+ },
+ {
+  "translit": "al-Na'im",
+  "arabic": "الناعيم",
+  "category": "place",
+  "meaning": "The strongest and first-besieged fortress of Khaybar, located in the an-Natah district.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -2229,6 +2323,24 @@
   "meaning": "Surah 68 of the Qur'an ('The Pen'), containing verses censuring Al-Walid ibn al-Mughirah.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "al-Qalb",
+  "arabic": "القلب",
+  "category": "term",
+  "meaning": "The center core of an army.",
+  "episodes": [
+   64
+  ]
+ },
+ {
+  "translit": "al-Qamus",
+  "arabic": "القاموس",
+  "category": "place",
+  "meaning": "Fortress in the al-Katibah division belonging to the leaders of Banu al-Nadir.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -2487,6 +2599,15 @@
   ]
  },
  {
+  "translit": "al-Watih",
+  "arabic": "الوطيح",
+  "category": "place",
+  "meaning": "One of the three major fortresses in the al-Katibah district of Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Al-Yamamah",
   "arabic": "الْيَمَامَة",
   "category": "place",
@@ -2515,6 +2636,15 @@
   ]
  },
  {
+  "translit": "al-Zubayr",
+  "arabic": "الزبير",
+  "category": "place",
+  "meaning": "Fortress located in the an-Natah area of Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "al-Zubayr ibn al-Awwam",
   "arabic": "الزُّبَيْر بن العَوَّام",
   "category": "person",
@@ -2524,7 +2654,8 @@
    22,
    36,
    47,
-   54
+   54,
+   64
   ]
  },
  {
@@ -2651,7 +2782,8 @@
    54,
    55,
    59,
-   61
+   61,
+   64
   ]
  },
  {
@@ -2823,7 +2955,8 @@
   "meaning": "A trust or something given to someone to be kept safe.",
   "episodes": [
    3,
-   51
+   51,
+   64
   ]
  },
  {
@@ -2873,6 +3006,15 @@
    10,
    11,
    56
+  ]
+ },
+ {
+  "translit": "Amir ibn al-Akwa'",
+  "arabic": "عامر بن الأكوع",
+  "category": "person",
+  "meaning": "Companion known for his beautiful voice and poetry; martyred at Khaybar.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -3026,6 +3168,24 @@
   "episodes": [
    41,
    43
+  ]
+ },
+ {
+  "translit": "an-Natah",
+  "arabic": "النطاة",
+  "category": "place",
+  "meaning": "Sub-division of the first district of Khaybar housing fortresses an-Na'im, as-Sa'b ibn Mu'adh, and az-Zubayr.",
+  "episodes": [
+   64
+  ]
+ },
+ {
+  "translit": "an-Nizar",
+  "arabic": "النيزار",
+  "category": "place",
+  "meaning": "Fortress in the ash-Shiqq division of Khaybar.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -3229,6 +3389,15 @@
   ]
  },
  {
+  "translit": "as-Sa'b ibn Mu'adh",
+  "arabic": "الصعب بن معاذ",
+  "category": "place",
+  "meaning": "Fortress located in the an-Natah district of Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "as-Sabiqun al-Awwalun",
   "arabic": "السابقون الأولون",
   "category": "term",
@@ -3296,6 +3465,15 @@
   ]
  },
  {
+  "translit": "as-Sulalim",
+  "arabic": "السلالم",
+  "category": "place",
+  "meaning": "Fortress located in the al-Katibah district of Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Asadu Rasulihi",
   "arabic": "أَسَدُ رَسُولِهِ",
   "category": "term",
@@ -3345,6 +3523,15 @@
    45,
    46,
    47
+  ]
+ },
+ {
+  "translit": "ash-Shiqq",
+  "arabic": "الشق",
+  "category": "place",
+  "meaning": "Sub-division of the first district of Khaybar containing fortresses Ubayy and an-Nizar.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -3907,7 +4094,8 @@
    53,
    54,
    55,
-   63
+   63,
+   64
   ]
  },
  {
@@ -4606,6 +4794,15 @@
   ]
  },
  {
+  "translit": "dhira'",
+  "arabic": "ذراع",
+  "category": "term",
+  "meaning": "Cubit, traditional unit of length equal to approximately half a meter.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Dhirar ibn al-Khattab",
   "arabic": "ضرار بن الخطاب",
   "category": "person",
@@ -4697,7 +4894,8 @@
    31,
    32,
    36,
-   38
+   38,
+   64
   ]
  },
  {
@@ -4915,7 +5113,8 @@
    27,
    31,
    32,
-   36
+   36,
+   64
   ]
  },
  {
@@ -5167,7 +5366,8 @@
    53,
    54,
    57,
-   63
+   63,
+   64
   ]
  },
  {
@@ -5773,7 +5973,8 @@
   "category": "term",
   "meaning": "A litter or palanquin mounted on a camel for female travelers.",
   "episodes": [
-   58
+   58,
+   64
   ]
  },
  {
@@ -7277,7 +7478,8 @@
    52,
    53,
    62,
-   63
+   63,
+   64
   ]
  },
  {
@@ -7802,6 +8004,15 @@
   ]
  },
  {
+  "translit": "Mahmud ibn Maslamah",
+  "arabic": "محمود بن مسلمة",
+  "category": "person",
+  "meaning": "Brother of Muhammad ibn Maslamah; martyred when Marhab dropped a boulder on him at an abandoned fort.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Majannah",
   "arabic": "مَجَنَّة",
   "category": "place",
@@ -7967,6 +8178,15 @@
   "meaning": "The station of Ibrahim; the stone upon which Ibrahim (AS) stood while building the Ka'bah.",
   "episodes": [
    1
+  ]
+ },
+ {
+  "translit": "Marhab ibn Abi Zainab",
+  "arabic": "مرحب بن أبي زينب",
+  "category": "person",
+  "meaning": "The premier Jewish champion warrior of Khaybar; killed in single combat at fortress an-Na'im.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -8352,7 +8572,8 @@
   "episodes": [
    41,
    47,
-   54
+   54,
+   64
   ]
  },
  {
@@ -8468,7 +8689,8 @@
    55,
    56,
    57,
-   60
+   60,
+   64
   ]
  },
  {
@@ -8809,7 +9031,8 @@
   "episodes": [
    29,
    56,
-   63
+   63,
+   64
   ]
  },
  {
@@ -9044,6 +9267,15 @@
   "meaning": "I have killed Muhammad.",
   "episodes": [
    48
+  ]
+ },
+ {
+  "translit": "qawarir",
+  "arabic": "قوارير",
+  "category": "term",
+  "meaning": "Glass vessels/crystals; metaphor used by the Prophet ﷺ referring gently to women.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -9875,7 +10107,8 @@
   "category": "person",
   "meaning": "Paternal aunt of the Prophet ﷺ who embraced Islam.",
   "episodes": [
-   16
+   16,
+   64
   ]
  },
  {
@@ -10342,7 +10575,8 @@
   "episodes": [
    20,
    48,
-   49
+   49,
+   64
   ]
  },
  {
@@ -11167,6 +11401,15 @@
   ]
  },
  {
+  "translit": "tahlil",
+  "arabic": "تهليل",
+  "category": "term",
+  "meaning": "Reciting the declaration of faith 'La ilaha illallah'.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "tahnik",
   "arabic": "تحنيك",
   "category": "term",
@@ -11192,7 +11435,8 @@
   "meaning": "The proclamation of 'Allahu Akbar'.",
   "episodes": [
    22,
-   52
+   52,
+   64
   ]
  },
  {
@@ -11547,6 +11791,15 @@
   ]
  },
  {
+  "translit": "Ubayy",
+  "arabic": "أبي",
+  "category": "place",
+  "meaning": "Fortress located in the ash-Shiqq district of Khaybar.",
+  "episodes": [
+   64
+  ]
+ },
+ {
   "translit": "Ubayy ibn Khalaf",
   "arabic": "أُبَيّ بن خَلَف",
   "category": "person",
@@ -11630,7 +11883,8 @@
    48,
    54,
    58,
-   61
+   61,
+   64
   ]
  },
  {
@@ -11996,6 +12250,15 @@
   "meaning": "The proper name of the companion known as Abu Basir.",
   "episodes": [
    62
+  ]
+ },
+ {
+  "translit": "Uthman",
+  "arabic": "عثمان",
+  "category": "person",
+  "meaning": "Senior companion assigned to manage food distribution for the army at Khaybar.",
+  "episodes": [
+   64
   ]
  },
  {
@@ -12838,7 +13101,8 @@
   "episodes": [
    16,
    20,
-   21
+   21,
+   64
   ]
  },
  {
