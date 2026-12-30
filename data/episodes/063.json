@@ -1707,5 +1707,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Which three Jewish tribes originally lived in [[al-Madinah|المدينة]], and what led to their eventual downfall?",
+   "a": "They were [[Banu Qaynuqa|بنو قينقاع]], [[Banu al-Nadir|بنو النضير]], and [[Banu Quraydhah|بنو قريظة]]. They were expelled or executed after violating their peace treaties through [[khiyanah|خيانة]].",
+   "chapter": 0
+  },
+  {
+   "q": "How did the Treaty of [[al-Hudaybiyyah|الحديبية]] facilitate the expedition to [[Khaybar|خيبر]]?",
+   "a": "It secured a ten-year peace with the [[Quraysh|قريش]], which removed the threat of a southern attack and allowed the Prophet ﷺ to focus his military efforts on the north.",
+   "chapter": 1
+  },
+  {
+   "q": "What requirement did the Prophet ﷺ set for those who wanted to join the expedition to [[Khaybar|خيبر]]?",
+   "a": "He required that only those who were present at [[al-Hudaybiyyah|الحديبية]] could participate, effectively filtering out the [[munafiqin|منافقين]] who only sought worldly spoils.",
+   "chapter": 2
+  },
+  {
+   "q": "Who was [[Uyaynah ibn Hisn|عيينة بن حصن]], and why did he agree to join the alliance with the Jews of [[Khaybar|خيبر]]?",
+   "a": "He was the leader of the [[Ghatafan|غطفان]] tribe. He agreed to the alliance because he was promised half of [[Khaybar|خيبر]]'s annual fruit harvest.",
+   "chapter": 3
+  },
+  {
+   "q": "Why did the Prophet ﷺ choose to approach [[Khaybar|خيبر]] via [[Tariq ash-Sham|طريق الشام]]?",
+   "a": "He wanted to enter from the north to place his army between [[Khaybar|خيبر]] and Syria, effectively cutting off escape routes and potential reinforcements.",
+   "chapter": 5
+  },
+  {
+   "q": "What miraculous event caused the [[Ghatafan|غطفان]] army to abandon the Jews of [[Khaybar|خيبر]]?",
+   "a": "A mysterious voice shouted '[[Adriku nisa'akum|أَدْرِكُوا نِسَاءَكُمْ]]', causing the army to panic and flee home under the belief that their families were under attack.",
+   "chapter": 7
+  },
+  {
+   "q": "What lesson does the speaker draw from the failure of [[Uyaynah ibn Hisn|عيينة بن حصن]] during the conflict?",
+   "a": "His arrogance and greed, which led him to be known as [[al-ahmaq al-muta'|الأحمق المطاع]], blinded him to the truth and resulted in the abandonment of his allies.",
+   "chapter": 4
+  }
+ ]
 }

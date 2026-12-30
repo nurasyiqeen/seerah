@@ -1249,5 +1249,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (95% of lines)"
+ "timing_source": "youtube-captions (95% of lines)",
+ "review": [
+  {
+   "q": "How long did the siege of the [[al-Na'im|الناعيم]] fortress last before the Muslims succeeded?",
+   "a": "The siege of [[al-Na'im|الناعيم]] lasted for 14 days.",
+   "chapter": 0
+  },
+  {
+   "q": "What did the Jewish captive reveal about the inhabitants of the fortresses?",
+   "a": "He revealed that they were well-supplied and expected their defeat based on prophecies in the [[Tawrah|التَّوْرَاة]].",
+   "chapter": 0
+  },
+  {
+   "q": "Who was chosen by the Prophet ﷺ to lead the flag into battle after being cured of an eye ailment?",
+   "a": "[[Ali ibn Abi Talib|عَلِيّ بن أَبِي طَالِب]] was chosen and cured through the Prophet's saliva and [[du'a|دُعَاء]].",
+   "chapter": 1
+  },
+  {
+   "q": "What military tactic did [[Ali ibn Abi Talib|عَلِيّ بن أَبِي طَالِب]] use to capture the fortress of [[al-Na'im|الناعيم]]?",
+   "a": "He used a feigned retreat to lure the defenders away from the gate while hidden flanking units seized it.",
+   "chapter": 2
+  },
+  {
+   "q": "Which companion led the initial siege of the second fortress, [[as-Sa'b ibn Mu'adh|الصَّعْب بن مُعَاذ]]?",
+   "a": "[[al-Hubab ibn al-Mundhir|الحُبَاب بن المُنْذِر]] led the initial stages of the siege.",
+   "chapter": 3
+  },
+  {
+   "q": "What did the Prophet ﷺ use to restore the morale of his companions during the fierce ambush at [[as-Sa'b ibn Mu'adh|الصَّعْب بن مُعَاذ]]?",
+   "a": "He reminded the companions of the pledge of [[al-Hudaybiyyah|الحديبية]], which restored their bravery and resolve.",
+   "chapter": 3
+  },
+  {
+   "q": "What significant weapon was discovered by the Muslims inside the fortress of [[as-Sa'b ibn Mu'adh|الصَّعْب بن مُعَاذ]]?",
+   "a": "The Muslims discovered a [[manjaniq|منجنيق]] (catapult), a type of dangerous siege weaponry.",
+   "chapter": 3
+  }
+ ]
 }

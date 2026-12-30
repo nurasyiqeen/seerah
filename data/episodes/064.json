@@ -2188,5 +2188,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (94% of lines)"
+ "timing_source": "youtube-captions (94% of lines)",
+ "review": [
+  {
+   "q": "Why did the allied [[Ghatafan|غطفان]] force suddenly abandon Khaybar without fighting?",
+   "a": "A miraculous unseen voice warned them that their families in [[Najd|نَجْد]] were under attack, causing them to panic and rush home.",
+   "chapter": 0
+  },
+  {
+   "q": "What instruction did the Prophet ﷺ give regarding the women traveling on camelback in howdahs ([[hawadij|هودج]]), and what term did he use?",
+   "a": "He instructed the camel drivers to be gentle, referring to the women metaphorically as [[qawarir|قوارير]] (crystals).",
+   "chapter": 1
+  },
+  {
+   "q": "Which fortress belonged to the chief family of [[Banu al-Nadir|بنو النضير]] ([[Abu al-Huqayq|أبو الحقيق]]) in the [[al-Katibah|الكتيبة]] district?",
+   "a": "It was fortress [[al-Qamus|القاموس]].",
+   "chapter": 2
+  },
+  {
+   "q": "What three peaceful choices did the Prophet ﷺ offer the Jews of Khaybar before initiating combat?",
+   "a": "He offered them Islam, peaceful surrender with a treaty and tax under Muslim rule, or war.",
+   "chapter": 3
+  },
+  {
+   "q": "What important ethical lesson regarding [[amanah|أمانة]] (trust) did the Prophet ﷺ demonstrate with the new Muslim shepherd?",
+   "a": "He instructed the shepherd to return his non-Muslim employer's flock to the fortress before joining the battle.",
+   "chapter": 4
+  },
+  {
+   "q": "What praise did the Prophet ﷺ give to [[al-Zubayr ibn al-Awwam|الزُّبَيْر بن العَوَّام]] after he killed the giant warrior [[Yasir|ياسر]] in a duel?",
+   "a": "He stated, 'Every prophet has a disciple ([[hawariyy|حواري]]), and my disciple is [[al-Zubayr|الزبير]].'",
+   "chapter": 5
+  }
+ ]
 }

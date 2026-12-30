@@ -1058,29 +1058,53 @@
  {
   "n": 63,
   "id": "tu6uP90mxJ4",
-  "title": "The Messenger ﷺ Sets Out for Khaybar",
+  "title": "The Prelude to Khaybar",
   "duration": 1868,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following the Treaty of al-Hudaybiyyah, the Prophet ﷺ strategically prepares to neutralize the ongoing threat posed by the Jewish leaders in Khaybar who organized the confederation at the Trench. The episode highlights the Prophet's military intelligence, the exposure of the hypocrites' greed, and the divine intervention that dismantled the alliance between the Jews and the tribe of Ghatafan.",
+  "chapters": [
+   "The History of Betrayal",
+   "Strategic Timing Post-Hudaybiyyah",
+   "A Test of Sincerity",
+   "The Alliance of the Enemy",
+   "The Prophecy of the Two Slaughters",
+   "Military Strategy and Geography",
+   "Failed Negotiations with Ghatafan",
+   "Divine Intervention and the Retreat"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 64,
   "id": "RbC4SE4Z8Zs",
-  "title": "The Siege of Khaybar Begins",
+  "title": "The Conquest of Khaybar: The Siege Begins and the Duels of Valor",
   "duration": 2370,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "This episode details the opening phase of the campaign of Khaybar, beginning with Allah causing the 5,000 allied troops of Ghatafan to retreat back to Najd out of fear for their families. The Prophet ﷺ leads the Muslim army to Khaybar, organizing the forces and besieging the heavily fortified city starting with fortress an-Na'im. Following economic strikes and initial skirmishes, dramatic individual duels take place where Muslim heroes including Muhammad ibn Maslamah, Abu Dujanah, al-Zubayr ibn al-Awwam, and Ali ibn Abi Talib defeat the top Jewish warriors.",
+  "chapters": [
+   "The Divine Intervention and Retreat of Ghatafan",
+   "The Journey and the Poetry of Amir ibn al-Akwa'",
+   "The Strategic Geography and Fortresses of Khaybar",
+   "Arrival, Economic Pressure, and Initial Conflict",
+   "The Siege of Fortress an-Na'im and the Story of the Shepherd",
+   "Duels of Honor Outside Fortress an-Na'im"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 65,
   "id": "EaI9Lf6GXxU",
-  "title": "The Fortresses of Khaybar Start to Fall",
-  "duration": 1561,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Conquest of the Fortresses of Khaybar",
+  "duration": 1560,
+  "overview": "This episode covers the continuation of the siege of Khaybar, detailing the fall of the first two major fortresses, al-Na'im and al-Sa'b ibn Mu'adh. Through the leadership of Ali ibn Abi Talib and the strategic efforts of the Prophet Muhammad ﷺ, the Muslims neutralized the military threat posed by the Jews of Khaybar.",
+  "chapters": [
+   "The Siege of the Fortress of al-Na'im",
+   "The Honored Flagbearer: Ali ibn Abi Talib",
+   "The Strategic Fall of al-Na'im",
+   "The Fall of the Fortress of al-Sa'b ibn Mu'adh"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 66,
