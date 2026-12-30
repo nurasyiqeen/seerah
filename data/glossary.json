@@ -352,7 +352,8 @@
    15,
    22,
    26,
-   61
+   61,
+   65
   ]
  },
  {
@@ -1717,7 +1718,8 @@
    43,
    45,
    50,
-   54
+   54,
+   65
   ]
  },
  {
@@ -1793,7 +1795,8 @@
   "category": "person",
   "meaning": "Ansari companion who suggested the strategic water positioning at Badr.",
   "episodes": [
-   40
+   40,
+   65
   ]
  },
  {
@@ -1805,7 +1808,8 @@
    60,
    61,
    62,
-   63
+   63,
+   65
   ]
  },
  {
@@ -1995,7 +1999,8 @@
    59,
    61,
    62,
-   63
+   63,
+   65
   ]
  },
  {
@@ -2265,7 +2270,8 @@
   "category": "place",
   "meaning": "The strongest and first-besieged fortress of Khaybar, located in the an-Natah district.",
   "episodes": [
-   64
+   64,
+   65
   ]
  },
  {
@@ -2641,7 +2647,8 @@
   "category": "place",
   "meaning": "Fortress located in the an-Natah area of Khaybar.",
   "episodes": [
-   64
+   64,
+   65
   ]
  },
  {
@@ -2783,7 +2790,8 @@
    55,
    59,
    61,
-   64
+   64,
+   65
   ]
  },
  {
@@ -3248,7 +3256,8 @@
    53,
    56,
    58,
-   63
+   63,
+   65
   ]
  },
  {
@@ -3394,7 +3403,8 @@
   "category": "place",
   "meaning": "Fortress located in the an-Natah district of Khaybar.",
   "episodes": [
-   64
+   64,
+   65
   ]
  },
  {
@@ -5006,7 +5016,8 @@
    51,
    54,
    55,
-   61
+   61,
+   65
   ]
  },
  {
@@ -7479,7 +7490,8 @@
    53,
    62,
    63,
-   64
+   64,
+   65
   ]
  },
  {
@@ -7924,6 +7936,15 @@
   ]
  },
  {
+  "translit": "Ma wara'ak?",
+  "arabic": "مَا وَرَاءَكَ؟",
+  "category": "phrase",
+  "meaning": "What is behind you? (Used as an inquiry about news or the situation).",
+  "episodes": [
+   65
+  ]
+ },
+ {
   "translit": "Ma'bad al-Khuza'i",
   "arabic": "معبد الخزاعي",
   "category": "person",
@@ -8160,6 +8181,15 @@
   "meaning": "An ancient idol goddess worshipped by pre-Islamic Arabs",
   "episodes": [
    23
+  ]
+ },
+ {
+  "translit": "manjaniq",
+  "arabic": "منجنيق",
+  "category": "term",
+  "meaning": "A catapult or siege engine.",
+  "episodes": [
+   65
   ]
  },
  {
@@ -8574,6 +8604,15 @@
    47,
    54,
    64
+  ]
+ },
+ {
+  "translit": "mubarazat",
+  "arabic": "مبارزات",
+  "category": "term",
+  "meaning": "One-on-one duels at the start of a battle.",
+  "episodes": [
+   65
   ]
  },
  {
@@ -10185,7 +10224,8 @@
    54,
    55,
    58,
-   61
+   61,
+   65
   ]
  },
  {
@@ -10349,7 +10389,8 @@
   "meaning": "Leader of Banu al-Nadir who betrayed the Muslims by giving intelligence to Abu Sufyan",
   "episodes": [
    46,
-   63
+   63,
+   65
   ]
  },
  {
@@ -11436,7 +11477,8 @@
   "episodes": [
    22,
    52,
-   64
+   64,
+   65
   ]
  },
  {
@@ -11610,7 +11652,8 @@
    11,
    32,
    37,
-   55
+   55,
+   65
   ]
  },
  {
@@ -11884,7 +11927,8 @@
    54,
    58,
    61,
-   64
+   64,
+   65
   ]
  },
  {
