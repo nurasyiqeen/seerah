@@ -45,6 +45,24 @@
   ]
  },
  {
+  "translit": "'Umrah",
+  "arabic": "عمرة",
+  "category": "term",
+  "meaning": "The minor pilgrimage to Makkah performed at any time of the year.",
+  "episodes": [
+   68
+  ]
+ },
+ {
+  "translit": "'Umrat al-Qada'",
+  "arabic": "عمرة القضاء",
+  "category": "event",
+  "meaning": "The 'Compensatory Umrah' performed by the Muslims in 7 AH to make up for the aborted pilgrimage of Hudaybiyyah.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "'Utbah ibn Rabi'ah",
   "arabic": "عتبة بن ربيعة",
   "category": "person",
@@ -800,7 +818,8 @@
    31,
    56,
    58,
-   59
+   59,
+   68
   ]
  },
  {
@@ -1484,7 +1503,8 @@
    57,
    63,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -1496,7 +1516,8 @@
    53,
    56,
    63,
-   66
+   66,
+   68
   ]
  },
  {
@@ -1785,7 +1806,8 @@
    54,
    65,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -1817,6 +1839,15 @@
   "meaning": "Jewish commander of fortress an-Na'im at Khaybar and brother of Marhab.",
   "episodes": [
    64
+  ]
+ },
+ {
+  "translit": "al-Harith ibn Awf",
+  "arabic": "الحارث بن عوف",
+  "category": "person",
+  "meaning": "Chief of Banu Murrah who led his tribe at al-Khandaq and later contemplated entering Islam.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -1875,7 +1906,8 @@
    61,
    62,
    63,
-   65
+   65,
+   68
   ]
  },
  {
@@ -2012,7 +2044,8 @@
    56,
    58,
    63,
-   66
+   66,
+   68
   ]
  },
  {
@@ -2071,7 +2104,8 @@
    63,
    65,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -3354,7 +3388,17 @@
    56,
    58,
    63,
-   65
+   65,
+   68
+  ]
+ },
+ {
+  "translit": "Ansari",
+  "arabic": "أنصاري",
+  "category": "term",
+  "meaning": "An individual member of the Ansar.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -3785,6 +3829,15 @@
   "meaning": "Surah 52 of the Qur'an ('The Mount')",
   "episodes": [
    43
+  ]
+ },
+ {
+  "translit": "at-Turbah",
+  "arabic": "التربة",
+  "category": "place",
+  "meaning": "A valley/location in the territory of Hawazin where Umar ibn al-Khattab was dispatched with an expedition.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -4254,6 +4307,15 @@
   ]
  },
  {
+  "translit": "Banu Awal",
+  "arabic": "بنو عوال",
+  "category": "tribe",
+  "meaning": "An Arab tribal group targeted during the nighttime raid of Ghalib ibn Abdillah al-Laythi.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "Banu Bakr",
   "arabic": "بني بكر",
   "category": "tribe",
@@ -4261,7 +4323,8 @@
   "episodes": [
    56,
    61,
-   62
+   62,
+   68
   ]
  },
  {
@@ -4292,6 +4355,15 @@
   ]
  },
  {
+  "translit": "Banu Kilab",
+  "arabic": "بنو كلاب",
+  "category": "tribe",
+  "meaning": "A branch of the Hawazin confederation that participated in the siege of Madinah during al-Khandaq.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "Banu Lihyan",
   "arabic": "بنو لحيان",
   "category": "tribe",
@@ -4318,7 +4390,8 @@
    53,
    54,
    63,
-   66
+   66,
+   68
   ]
  },
  {
@@ -4416,6 +4489,15 @@
   ]
  },
  {
+  "translit": "Banu Tha'labah",
+  "arabic": "بنو ثعلبة",
+  "category": "tribe",
+  "meaning": "A Bedouin branch of Ghatafan frequently involved in skirmishes against the Muslims.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "barakah",
   "arabic": "بركة",
   "category": "term",
@@ -4437,6 +4519,15 @@
   "meaning": "The servant of A'ishah who was questioned regarding her character.",
   "episodes": [
    59
+  ]
+ },
+ {
+  "translit": "Bashir ibn Sa'd",
+  "arabic": "بشير بن سعد",
+  "category": "person",
+  "meaning": "Prominent Ansari companion who commanded two successive expeditions against Banu Murrah.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -4586,7 +4677,8 @@
    52,
    54,
    62,
-   63
+   63,
+   68
   ]
  },
  {
@@ -5221,7 +5313,8 @@
   "category": "place",
   "meaning": "A Jewish-inhabited oasis town near Khaybar.",
   "episodes": [
-   67
+   67,
+   68
   ]
  },
  {
@@ -5289,6 +5382,15 @@
   "meaning": "The Knight of the Prophet ﷺ, honorific nickname given to Uthman ibn Maz'un",
   "episodes": [
    46
+  ]
+ },
+ {
+  "translit": "Farwah ibn Hubayrah",
+  "arabic": "فروة بن هبيرة",
+  "category": "person",
+  "meaning": "An influential Arab chieftain who counseled al-Harith ibn Awf and Uyaynah ibn Hisn to delay their conversion.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -5494,6 +5596,15 @@
   ]
  },
  {
+  "translit": "Ghalib ibn Abdillah al-Laythi",
+  "arabic": "غالب بن عبد الله الليثي",
+  "category": "person",
+  "meaning": "Capable companion and military commander dispatched by the Prophet ﷺ against Banu Awal and Banu Tha'labah.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "ghaneemah",
   "arabic": "غنيمة",
   "category": "term",
@@ -5509,7 +5620,8 @@
   "meaning": "Spoils of war.",
   "episodes": [
    58,
-   66
+   66,
+   68
   ]
  },
  {
@@ -5526,7 +5638,8 @@
    63,
    64,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -5536,6 +5649,15 @@
   "meaning": "A Jewish man from Khaybar who informed the Prophet ﷺ about the secret water tunnel of al-Zubayr fortress.",
   "episodes": [
    66
+  ]
+ },
+ {
+  "translit": "ghazawat",
+  "arabic": "غزوات",
+  "category": "term",
+  "meaning": "Major military expeditions or campaigns personally led by the Prophet ﷺ (plural of ghazwah).",
+  "episodes": [
+   68
   ]
  },
  {
@@ -6151,7 +6273,8 @@
   "category": "tribe",
   "meaning": "A large Arab tribe located outside Makkah that fought Quraysh in Harb al-Fijar.",
   "episodes": [
-   12
+   12,
+   68
   ]
  },
  {
@@ -6605,7 +6728,8 @@
   "category": "term",
   "meaning": "The sacred state entered into to perform Umrah or Hajj",
   "episodes": [
-   61
+   61,
+   68
   ]
  },
  {
@@ -6876,7 +7000,8 @@
    62,
    63,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -7723,7 +7848,8 @@
    64,
    65,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -7829,7 +7955,8 @@
   "category": "tribe",
   "meaning": "The tribe of Nufayl al-Khuth'umi.",
   "episodes": [
-   5
+   5,
+   68
   ]
  },
  {
@@ -7844,7 +7971,8 @@
    20,
    60,
    61,
-   62
+   62,
+   68
   ]
  },
  {
@@ -7951,7 +8079,8 @@
    54,
    55,
    61,
-   62
+   62,
+   68
   ]
  },
  {
@@ -8037,7 +8166,8 @@
   "meaning": "There is no god but Allah.",
   "episodes": [
    41,
-   58
+   58,
+   68
   ]
  },
  {
@@ -8397,7 +8527,8 @@
    61,
    62,
    63,
-   67
+   67,
+   68
   ]
  },
  {
@@ -9108,6 +9239,15 @@
   ]
  },
  {
+  "translit": "Murdas ibn Nuhayk",
+  "arabic": "مرداس بن نهيك",
+  "category": "person",
+  "meaning": "An enemy warrior who insulted the Prophet ﷺ and was slain by Usamah ibn Zayd after proclaiming the shahadah.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "murtaddin",
   "arabic": "مُرْتَدِّين",
   "category": "term",
@@ -9388,6 +9528,15 @@
   ]
  },
  {
+  "translit": "Nawfal ibn Mu'awiyah",
+  "arabic": "نوفل بن معاوية",
+  "category": "person",
+  "meaning": "Leader of Banu Bakr who instigated the attack against Banu Khuza'ah with covert Qurayshi support.",
+  "episodes": [
+   68
+  ]
+ },
+ {
   "translit": "Ni'ma ar-ra'y",
   "arabic": "نِعْمَ الرَّأْيُ",
   "category": "phrase",
@@ -9545,6 +9694,15 @@
   "meaning": "Announcement by Jewish monk: 'Today the star of Ahmad has appeared, which only appears upon his emergence.'",
   "episodes": [
    9
+  ]
+ },
+ {
+  "translit": "qada'",
+  "arabic": "قضاء",
+  "category": "term",
+  "meaning": "The fulfillment or making up of a missed religious obligation after its initial designated time.",
+  "episodes": [
+   68
   ]
  },
  {
@@ -9763,7 +9921,8 @@
    62,
    63,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -10553,7 +10712,8 @@
   "episodes": [
    28,
    41,
-   66
+   66,
+   68
   ]
  },
  {
@@ -10779,7 +10939,8 @@
    39,
    41,
    47,
-   50
+   50,
+   68
   ]
  },
  {
@@ -12275,7 +12436,8 @@
    61,
    64,
    65,
-   67
+   67,
+   68
   ]
  },
  {
@@ -12557,7 +12719,8 @@
   "meaning": "Son of Zayd ibn al-Harithah and Umm Ayman, deeply beloved by the Prophet ﷺ.",
   "episodes": [
    42,
-   59
+   59,
+   68
   ]
  },
  {
@@ -12712,7 +12875,8 @@
    57,
    63,
    66,
-   67
+   67,
+   68
   ]
  },
  {
@@ -13596,7 +13760,8 @@
    23,
    27,
    41,
-   55
+   55,
+   68
   ]
  },
  {
