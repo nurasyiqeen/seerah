@@ -1459,5 +1459,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "Who was dispatched to al-Najashi to bring back the remaining Muslim emigrants from al-Habashah?",
+   "a": "[[Amr ibn Umayyah al-Damri|عمرو بن أمية الضمري]] was sent by the Prophet ﷺ to request the return of the Muslims.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the Prophet ﷺ grant a share of the battle spoils to the returning Abyssinian emigrants?",
+   "a": "They received a share because of their sincere intentions, despite missing the actual fighting at [[Khaybar|خيبر]].",
+   "chapter": 0
+  },
+  {
+   "q": "How did the Jewish oasis of [[Tayma|تيماء]] handle the approach of the Muslim forces?",
+   "a": "The Jews of [[Tayma|تيماء]] surrendered immediately without fighting and agreed to pay the [[jizyah|جِزْيَة]].",
+   "chapter": 1
+  },
+  {
+   "q": "Who was [[Uyaynah ibn Hisn|عيينة بن حصن]], and what epithet was he given by the speaker?",
+   "a": "He was the chief of the [[Ghatafan|غطفان]] tribe, nicknamed [[al-ahmaq al-muta'|الأحمق المطاع]] (the obeyed fool).",
+   "chapter": 2
+  },
+  {
+   "q": "Why did [[Uyaynah ibn Hisn|عيينة بن حصن]] ultimately panic and withdraw his army from following the Muslims?",
+   "a": "He panicked when the Prophet ﷺ ordered the outnumbered Muslim army to turn around and prepare for direct combat.",
+   "chapter": 2
+  },
+  {
+   "q": "What permission did [[al-Hajjaj ibn Illat|الحجاج بن علاط]] receive from the Prophet ﷺ in Makkah?",
+   "a": "He was permitted to use strategic deception to recover his vast assets and business investments held by [[Quraysh|قريش]].",
+   "chapter": 3
+  },
+  {
+   "q": "What lesson did the speaker draw regarding the ruse of [[al-Hajjaj ibn Illat|الحجاج بن علاط]]?",
+   "a": "It demonstrates the permissibility of using strategic deception to secure one's life or recover rightful property from hostile enemies.",
+   "chapter": 3
+  }
+ ]
 }

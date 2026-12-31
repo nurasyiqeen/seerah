@@ -1109,29 +1109,53 @@
  {
   "n": 66,
   "id": "saP5yMpk890",
-  "title": "Conclusion of the Siege of Khaybar",
-  "duration": 2610,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Conquest of Khaybar: Fall of the Fortresses, Safiyyah's Marriage, and the Poisoned Sheep",
+  "duration": 2609,
+  "overview": "This episode details the final stages of the Battle of Khaybar, including the conquest of the remaining fortresses through strategic intelligence and heavy siege equipment like catapults. It highlights the marriage of the Prophet ﷺ to Safiyyah bint Huyayy, the surrender terms allowing Jewish tenant farming, the execution of Kinanah for concealing treasure, and the failed poisoning attempt on the Prophet ﷺ that ultimately led to his martyrdom years later.",
+  "chapters": [
+   "The Siege and Conquest of the Fortress of al-Zubayr",
+   "The Breaching of Ubayy and Nizar Fortresses",
+   "Safiyyah bint Huyayy Embraces Islam",
+   "The Return and Rejection of Uyaynah ibn Hisn",
+   "Surrender of al-Katibah and the Sharecropping Agreement",
+   "Discovery of Hidden Treasure and the Execution of Kinanah",
+   "The Poisoned Feast and the Prophet's Martyrdom"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 67,
   "id": "nkYfzld4OwI",
-  "title": "The Aftermath of Khaybar",
-  "duration": 1415,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Return of the Abyssinian Emigrants and the Ruse of al-Hajjaj ibn Illat",
+  "duration": 1414,
+  "overview": "Following the conquest of Khaybar, Ja'far ibn Abi Talib and the remaining Muslim emigrants in Abyssinia returned and reunited with the Prophet ﷺ. The Prophet ﷺ subsequently secured neighboring Jewish strongholds including Fadak, Wadi al-Qura, and Tayma, while turning back a threat from Ghatafan. Meanwhile in Makkah, the newly converted Sahabi al-Hajjaj ibn Illat cleverly deceived the Quraysh to recover his wealth before revealing the true, devastating news of the Muslim victory.",
+  "chapters": [
+   "Return of the Abyssinian Emigrants and Rejoining in Khaybar",
+   "Securing Fadak, Wadi al-Qura, and Tayma",
+   "The Retreat of Uyaynah ibn Hisn and Ghatafan",
+   "The Ruse of al-Hajjaj ibn Illat in Makkah",
+   "Reassuring al-Abbas and the Shock to Quraysh"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 68,
   "id": "xIk_EI22OK4",
-  "title": "Expeditions After Khaybar",
+  "title": "Expeditions After Khaybar and the Prelude to 'Umrat al-Qada'",
   "duration": 1789,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "overview": "Following the triumph at Khaybar, the Prophet ﷺ dispatched several military expeditions to hold the remaining confederate tribes accountable for their aggression at the Battle of the Trench. These missions showcased exemplary military discipline, such as the stoicism of Ghalib al-Laythi's scout and the strict obedience of Umar ibn al-Khattab, alongside critical ethical directives including the Prophet's ﷺ stern reprimand to Usamah ibn Zayd regarding the sanctity of the declaration of faith. Concurrently, political shifting among Bedouin leaders and Quraysh's covert plotting against Banu Khuza'ah signaled the eventual fracture of the Treaty of Hudaybiyyah as the Muslims prepared for 'Umrat al-Qada'.",
+  "chapters": [
+   "Punishing the Confederates and Umar's Expedition to Turbah",
+   "Expeditions to Banu Kilab and the First Raid on Banu Murrah",
+   "The Expedition of Ghalib al-Laythi and the Steadfast Scout",
+   "Usamah ibn Zayd and the Sanctity of 'La Ilaha Illallah'",
+   "Second Raid on Banu Murrah and Farwah ibn Hubayrah's Discovery",
+   "The Approach of 'Umrat al-Qada'"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 69,

@@ -2508,5 +2508,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (97% of lines)"
+ "timing_source": "youtube-captions (97% of lines)",
+ "review": [
+  {
+   "q": "What Jewish man surrendered and revealed the secret water tunnel of [[al-Zubayr|الزبير]] fortress?",
+   "a": "A Jewish man named [[Ghazal|غزال]] approached the Muslims asking for safety in exchange for revealing how to take the stone fortress.",
+   "chapter": 0
+  },
+  {
+   "q": "Which companion led the rapid assault on the fortress of [[Ubayy|أبي]] as soon as its gates opened?",
+   "a": "[[Abu Dujanah|أبو دجانة]] led the charge, capturing the fourth fortress quickly.",
+   "chapter": 1
+  },
+  {
+   "q": "Who was [[Safiyyah bint Huyayy|صفية بنت حيي]] and how did she end up with the Prophet ﷺ?",
+   "a": "She was the daughter of [[Banu al-Nadir|بنو النضير]] chief [[Huyayy ibn Akhtab|حيي بن أخطب]]. Though initially drawn by [[Dihyah al-Kalbi|دحية الكلبي]], she was given to the Prophet ﷺ due to her noble rank, and he freed and married her after she accepted Islam.",
+   "chapter": 2
+  },
+  {
+   "q": "What nickname was given to [[Uyaynah ibn Hisn|عيينة بن حصن]] due to his foolish and erratic behavior?",
+   "a": "He was known as [[al-ahmaq al-muta'|الأحمق المطاع]], meaning the fool who is obeyed by his people.",
+   "chapter": 3
+  },
+  {
+   "q": "Why did the Prophet ﷺ agree to let the Jewish population remain on the land of [[al-Katibah|الكتيبة]]?",
+   "a": "They remained as tenant workers receiving a fifty percent share of the yield because they knew best how to cultivate the palm orchards, securing agricultural production for [[al-Madinah|المدينة]].",
+   "chapter": 4
+  },
+  {
+   "q": "What happened to [[Kinanah ibn Rabi' ibn Abi al-Huqayq|كنانة بن الربيع بن أبي الحقيق]] after the surrender of [[Khaybar|خيبر]]?",
+   "a": "He and his brother were executed for violating the treaty conditions by concealing a massive hidden treasure of gold and silver.",
+   "chapter": 5
+  },
+  {
+   "q": "Who attempted to poison the Prophet ﷺ with a roasted goat, and what was the consequence for the companion [[Bishr ibn al-Bara'|بِشْر بن البَرَاء]]?",
+   "a": "[[Zaynab bint al-Harith|زينب بنت الحارث]] poisoned the meat. Bishr swallowed a bite, became paralyzed, and died a year later.",
+   "chapter": 6
+  },
+  {
+   "q": "What lesson did the speaker draw from the refusal of [[Huyayy ibn Akhtab|حيي بن أخطب]] to accept Islam despite knowing the truth?",
+   "a": "Arrogance blinds people to the truth, as Huyayy clearly recognized the Prophet ﷺ in scripture but chose lifelong enmity out of pride.",
+   "chapter": 2
+  }
+ ]
 }

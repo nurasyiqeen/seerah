@@ -1463,5 +1463,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (85% of lines)"
+ "timing_source": "youtube-captions (85% of lines)",
+ "review": [
+  {
+   "q": "Who led the punitive expedition of [[at-Turbah|التربة]] against a branch of the [[Hawazin|هوازن]] tribe?",
+   "a": "[[Umar ibn al-Khattab|عمر بن الخطاب]] led the expedition.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Umar ibn al-Khattab|عمر بن الخطاب]] refuse to attack the tribe of [[Khuth'am|خثعم]] on his return from [[at-Turbah|التربة]]?",
+   "a": "He demonstrated strict obedience by adhering solely to the explicit directives and mandate of the Prophet ﷺ.",
+   "chapter": 0
+  },
+  {
+   "q": "Which Jewish community sheltered and honored [[Bashir ibn Sa'd|بشير بن سعد]] after he survived an ambush by [[Banu Murrah|بنو مرة]]?",
+   "a": "The Jewish community of [[Fadak|فدك]] honored their peace accord by sheltering him.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson did the speaker draw from the Muslim scout who absorbed two arrows without making a sound?",
+   "a": "True dedication requires prioritizing the community over personal agony.",
+   "chapter": 2
+  },
+  {
+   "q": "How did the Prophet ﷺ react when [[Usamah ibn Zayd|أسامة بن زيد]] killed [[Murdas ibn Nuhayk|مرداس بن نهيك]] after he uttered [[La ilaha illallah|لا إله إلا الله]]?",
+   "a": "The Prophet ﷺ intensely reprimanded him, establishing that intentions are left to Allah and people are judged by outward professions.",
+   "chapter": 3
+  },
+  {
+   "q": "What covert plot did [[Farwah ibn Hubayrah|فروة بن هبيرة]] discover while visiting [[Makkah|مكة]]?",
+   "a": "He discovered a secret plot between [[Nawfal ibn Mu'awiyah|نوفل بن معاوية]] from [[Banu Bakr|بنو بكر]] and [[Quraysh|قريش]] to attack [[Khuza'ah|خزاعة]].",
+   "chapter": 4
+  },
+  {
+   "q": "What was the purpose of [['Umrat al-Qada'|عمرة القضاء]] performed in year 7 AH?",
+   "a": "It was the Compensatory Umrah allowing Muslims to fulfill their deferred pilgrimage rites following the terms of the Treaty of [[al-Hudaybiyyah|الحديبية]].",
+   "chapter": 5
+  }
+ ]
 }
