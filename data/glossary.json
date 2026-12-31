@@ -66,7 +66,8 @@
    37,
    55,
    58,
-   59
+   59,
+   66
   ]
  },
  {
@@ -147,7 +148,8 @@
   "category": "phrase",
   "meaning": "'Is it really him?' (asked by Abu Yasir to Huyayy regarding the Prophet ﷺ)",
   "episodes": [
-   32
+   32,
+   66
   ]
  },
  {
@@ -214,7 +216,8 @@
    31,
    32,
    33,
-   41
+   41,
+   66
   ]
  },
  {
@@ -569,6 +572,15 @@
   ]
  },
  {
+  "translit": "Abi Harun, wa-ʿammi Musa, wa-zawji Muhammad",
+  "arabic": "أَبِي هَارُونُ، وَعَمِّي مُوسَى، وَزَوْجِي مُحَمَّدٌ",
+  "category": "phrase",
+  "meaning": "'My father is Aaron, my uncle is Moses, and my husband is Muhammad.'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Abrahah",
   "arabic": "أَبْرَهَة",
   "category": "person",
@@ -827,7 +839,8 @@
   "episodes": [
    47,
    48,
-   64
+   64,
+   66
   ]
  },
  {
@@ -1090,6 +1103,15 @@
   ]
  },
  {
+  "translit": "Abu Yasir ibn Akhtab",
+  "arabic": "أبو ياسر بن أخطب",
+  "category": "person",
+  "meaning": "Brother of Huyayy ibn Akhtab and uncle of Safiyyah bint Huyayy.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Abu Yusuf",
   "arabic": "أَبُو يُوسُف",
   "category": "person",
@@ -1193,6 +1215,15 @@
   "episodes": [
    63,
    64
+  ]
+ },
+ {
+  "translit": "Adriku nisa'akum, adriku awladakum, shahrun fi ahlikum",
+  "arabic": "أَدْرِكُوا نِسَاءَكُمْ، أَدْرِكُوا أَوْلَادَكُمْ، شَهْرٌ فِي أَهْلِيكُمْ",
+  "category": "phrase",
+  "meaning": "'Save your women, save your children, a month among your families!' (Divine call causing Ghatafan to flee).",
+  "episodes": [
+   66
   ]
  },
  {
@@ -1431,7 +1462,8 @@
   "meaning": "Nickname for a leader who is foolish but blindly obeyed.",
   "episodes": [
    57,
-   63
+   63,
+   66
   ]
  },
  {
@@ -1442,7 +1474,8 @@
   "episodes": [
    53,
    56,
-   63
+   63,
+   66
   ]
  },
  {
@@ -1719,7 +1752,8 @@
    45,
    50,
    54,
-   65
+   65,
+   66
   ]
  },
  {
@@ -1913,7 +1947,8 @@
   "category": "place",
   "meaning": "The second major district of Khaybar, containing three fortresses: al-Qamus, al-Watih, and as-Sulalim.",
   "episodes": [
-   64
+   64,
+   66
   ]
  },
  {
@@ -1943,7 +1978,8 @@
   "episodes": [
    56,
    58,
-   63
+   63,
+   66
   ]
  },
  {
@@ -2000,7 +2036,8 @@
    61,
    62,
    63,
-   65
+   65,
+   66
   ]
  },
  {
@@ -2271,7 +2308,8 @@
   "meaning": "The strongest and first-besieged fortress of Khaybar, located in the an-Natah district.",
   "episodes": [
    64,
-   65
+   65,
+   66
   ]
  },
  {
@@ -2445,6 +2483,15 @@
   ]
  },
  {
+  "translit": "al-Sa'b",
+  "arabic": "الصعب",
+  "category": "place",
+  "meaning": "The second fortress of Khaybar captured by Muslims, where heavy military equipment was found.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "al-Sadiq al-Amin",
   "arabic": "الصَّادِق الأَمِين",
   "category": "term",
@@ -2480,7 +2527,8 @@
    53,
    54,
    62,
-   63
+   63,
+   66
   ]
  },
  {
@@ -2490,6 +2538,15 @@
   "meaning": "The noble (sanctuaries).",
   "episodes": [
    8
+  ]
+ },
+ {
+  "translit": "al-Shiqq",
+  "arabic": "الشق",
+  "category": "place",
+  "meaning": "One of the two main regions of Khaybar, containing five fortresses.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -2648,7 +2705,8 @@
   "meaning": "Fortress located in the an-Natah area of Khaybar.",
   "episodes": [
    64,
-   65
+   65,
+   66
   ]
  },
  {
@@ -3184,7 +3242,8 @@
   "category": "place",
   "meaning": "Sub-division of the first district of Khaybar housing fortresses an-Na'im, as-Sa'b ibn Mu'adh, and az-Zubayr.",
   "episodes": [
-   64
+   64,
+   66
   ]
  },
  {
@@ -3341,6 +3400,15 @@
   "episodes": [
    51,
    58
+  ]
+ },
+ {
+  "translit": "Arabian Peninsula",
+  "arabic": "شبه الجزيرة العربية",
+  "category": "place",
+  "meaning": "The region of Arabia.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -4031,6 +4099,15 @@
   ]
  },
  {
+  "translit": "Bani Qurayzah",
+  "arabic": "بنو قريظة",
+  "category": "tribe",
+  "meaning": "A Jewish tribe of Medina executed for treason during the Battle of the Trench.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Bani Salim ibn Awf",
   "arabic": "بَنِي سَالِم بن عَوْف",
   "category": "tribe",
@@ -4105,7 +4182,8 @@
    54,
    55,
    63,
-   64
+   64,
+   66
   ]
  },
  {
@@ -4201,7 +4279,8 @@
   "episodes": [
    53,
    54,
-   63
+   63,
+   66
   ]
  },
  {
@@ -4521,6 +4600,15 @@
   "meaning": "Dutifulness to one's parents.",
   "episodes": [
    58
+  ]
+ },
+ {
+  "translit": "Bishr ibn al-Bara'",
+  "arabic": "بِشْر بن البَرَاء",
+  "category": "person",
+  "meaning": "Companion of the Prophet ﷺ who swallowed a bite of the poisoned sheep at Khaybar and died a year later.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -4866,6 +4954,15 @@
   ]
  },
  {
+  "translit": "Dhu al-Raqabah",
+  "arabic": "ذو الرقبة",
+  "category": "place",
+  "meaning": "A barren, dry mountain near Khaybar given symbolically to Uyaynah ibn Hisn.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Dhu Nafar",
   "arabic": "ذو نفر",
   "category": "person",
@@ -4943,7 +5040,8 @@
   "category": "person",
   "meaning": "A handsome companion of the Prophet ﷺ whose form Jibril occasionally took.",
   "episodes": [
-   55
+   55,
+   66
   ]
  },
  {
@@ -5363,7 +5461,8 @@
   "category": "term",
   "meaning": "Spoils of war.",
   "episodes": [
-   58
+   58,
+   66
   ]
  },
  {
@@ -5378,7 +5477,17 @@
    54,
    57,
    63,
-   64
+   64,
+   66
+  ]
+ },
+ {
+  "translit": "Ghazal",
+  "arabic": "غزال",
+  "category": "person",
+  "meaning": "A Jewish man from Khaybar who informed the Prophet ﷺ about the secret water tunnel of al-Zubayr fortress.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -5900,7 +6009,8 @@
   "category": "person",
   "meaning": "The Prophet Aaron ('alayhis-salam), brother of Musa",
   "episodes": [
-   27
+   27,
+   66
   ]
  },
  {
@@ -6085,7 +6195,8 @@
    59,
    61,
    62,
-   63
+   63,
+   66
   ]
  },
  {
@@ -6290,6 +6401,15 @@
   ]
  },
  {
+  "translit": "Huwa huwa, wa-Rabbi al-Yahud",
+  "arabic": "هُوَ هُوَ، وَرَبِّ اليَهُودِ",
+  "category": "phrase",
+  "meaning": "'He is the one, by the Lord of the Jews!'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Huyayy ibn Akhtab",
   "arabic": "حيي بن أخطب",
   "category": "person",
@@ -6300,7 +6420,8 @@
    52,
    53,
    54,
-   55
+   55,
+   66
   ]
  },
  {
@@ -6343,6 +6464,15 @@
   "meaning": "Al-Harith ibn al-Harith (or Duwayj), chieftain of the Ahabish who offered protection to Abu Bakr.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Ibn Umar",
+  "arabic": "ابن عمر",
+  "category": "person",
+  "meaning": "Abdullah ibn Umar ibn al-Khattab, famous companion and narrator.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -6676,7 +6806,8 @@
    52,
    54,
    62,
-   63
+   63,
+   66
   ]
  },
  {
@@ -6732,6 +6863,15 @@
   "episodes": [
    33,
    47
+  ]
+ },
+ {
+  "translit": "irfa'u aydiyakum",
+  "arabic": "ارفعوا أيديكم",
+  "category": "phrase",
+  "meaning": "'Raise your hands' (stop eating).",
+  "episodes": [
+   66
   ]
  },
  {
@@ -7355,6 +7495,15 @@
   ]
  },
  {
+  "translit": "kareem",
+  "arabic": "كريم",
+  "category": "term",
+  "meaning": "Generous or noble.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Kayfa anta ya Suraqah wa-fi yadayka siwaray Kisra?",
   "arabic": "كَيْفَ أَنْتَ يَا سُرَاقَةُ وَفِي يَدَيْكَ سِوَارَا كِسْرَى؟",
   "category": "phrase",
@@ -7491,7 +7640,8 @@
    62,
    63,
    64,
-   65
+   65,
+   66
   ]
  },
  {
@@ -7642,6 +7792,15 @@
   "meaning": "A Jewish leader from Khaybar involved in the confederation.",
   "episodes": [
    53
+  ]
+ },
+ {
+  "translit": "Kinanah ibn Rabi' ibn Abi al-Huqayq",
+  "arabic": "كنانة بن الربيع بن أبي الحقيق",
+  "category": "person",
+  "meaning": "Leader of Banu al-Nadir at Khaybar who signed the surrender treaty and was later executed for hiding treasure.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -7941,7 +8100,8 @@
   "category": "phrase",
   "meaning": "What is behind you? (Used as an inquiry about news or the situation).",
   "episodes": [
-   65
+   65,
+   66
   ]
  },
  {
@@ -8166,6 +8326,15 @@
   ]
  },
  {
+  "translit": "Man akhbarak?",
+  "arabic": "مَنْ أَخْبَرَكَ؟",
+  "category": "phrase",
+  "meaning": "'Who informed you?'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "man ya'khudhu hadha as-sayfa bi-haqqih",
   "arabic": "مَنْ يَأْخُذُ هَذَا السَّيْفَ بِحَقِّهِ",
   "category": "phrase",
@@ -8189,7 +8358,8 @@
   "category": "term",
   "meaning": "A catapult or siege engine.",
   "episodes": [
-   65
+   65,
+   66
   ]
  },
  {
@@ -8540,6 +8710,15 @@
   ]
  },
  {
+  "translit": "Mu'adh",
+  "arabic": "معاذ",
+  "category": "person",
+  "meaning": "Part of the name of the fortress al-Sa'b ibn Mu'adh.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Mu'adh ibn Afra'",
   "arabic": "مُعَاذ بن عَفْرَاء",
   "category": "person",
@@ -8715,7 +8894,8 @@
    40,
    44,
    46,
-   52
+   52,
+   66
   ]
  },
  {
@@ -8875,7 +9055,8 @@
    40,
    43,
    45,
-   50
+   50,
+   66
   ]
  },
  {
@@ -9151,6 +9332,15 @@
   "meaning": "Ancient city on the modern border between Turkey and Syria (Nusaybin) visited by Salman.",
   "episodes": [
    33
+  ]
+ },
+ {
+  "translit": "Nizar",
+  "arabic": "نزار",
+  "category": "place",
+  "meaning": "The fifth and strongest fortress in the first section of Khaybar, where Jewish women and children were housed.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -9468,7 +9658,8 @@
    56,
    61,
    62,
-   63
+   63,
+   66
   ]
  },
  {
@@ -9525,6 +9716,15 @@
    34,
    38,
    39
+  ]
+ },
+ {
+  "translit": "Rabi' ibn Rabi' ibn Abi al-Huqayq",
+  "arabic": "الربيع بن الربيع بن أبي الحقيق",
+  "category": "person",
+  "meaning": "Brother of Kinanah ibn Rabi' executed alongside him for concealing the hidden treasure.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -9822,7 +10022,8 @@
    39,
    45,
    46,
-   47
+   47,
+   66
   ]
  },
  {
@@ -10151,6 +10352,15 @@
   ]
  },
  {
+  "translit": "Safiyyah bint Huyayy",
+  "arabic": "صفية بنت حيي",
+  "category": "person",
+  "meaning": "Daughter of Banu al-Nadir chief Huyayy ibn Akhtab; she accepted Islam and became a wife of the Prophet ﷺ.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Safiyyah bint Huyayy ibn Akhtab",
   "arabic": "صفية بنت حيي بن أخطب",
   "category": "person",
@@ -10225,7 +10435,8 @@
    55,
    58,
    61,
-   65
+   65,
+   66
   ]
  },
  {
@@ -10235,7 +10446,8 @@
   "meaning": "An individual Companion of Prophet Muhammad ﷺ.",
   "episodes": [
    28,
-   41
+   41,
+   66
   ]
  },
  {
@@ -10544,7 +10756,8 @@
    43,
    52,
    55,
-   62
+   62,
+   66
   ]
  },
  {
@@ -10617,7 +10830,8 @@
    20,
    48,
    49,
-   64
+   64,
+   66
   ]
  },
  {
@@ -10919,7 +11133,8 @@
   "meaning": "Glorified and Exalted is He (Allah).",
   "episodes": [
    28,
-   46
+   46,
+   66
   ]
  },
  {
@@ -11536,7 +11751,8 @@
   "episodes": [
    7,
    21,
-   58
+   58,
+   66
   ]
  },
  {
@@ -11653,7 +11869,8 @@
    32,
    37,
    55,
-   65
+   65,
+   66
   ]
  },
  {
@@ -11839,7 +12056,8 @@
   "category": "place",
   "meaning": "Fortress located in the ash-Shiqq district of Khaybar.",
   "episodes": [
-   64
+   64,
+   66
   ]
  },
  {
@@ -12116,7 +12334,8 @@
   "episodes": [
    13,
    32,
-   36
+   36,
+   66
   ]
  },
  {
@@ -12362,7 +12581,8 @@
   "meaning": "Leader of the Ghatafan tribe.",
   "episodes": [
    57,
-   63
+   63,
+   66
   ]
  },
  {
@@ -12503,6 +12723,15 @@
   ]
  },
  {
+  "translit": "wa-ashhadu an la ilaha illa Allah wa-annaka Rasulullah",
+  "arabic": "وَأَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَنَّكَ رَسُولُ اللَّهِ",
+  "category": "phrase",
+  "meaning": "'And I bear witness that there is no god but Allah and that you are the Messenger of Allah.'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Wa-awsani bis-salati waz-zakati ma dumtu hayya",
   "arabic": "وَأَوْصَانِي بِالصَّلَاةِ وَالزَّكَاةِ مَا دُمْتُ حَيًّا",
   "category": "phrase",
@@ -12545,6 +12774,15 @@
   "meaning": "Qur'anic verse (8:48): 'And indeed, I am a neighbor/protector for you.'",
   "episodes": [
    40
+  ]
+ },
+ {
+  "translit": "wa-iyadhu billah",
+  "arabic": "والعياذ بالله",
+  "category": "phrase",
+  "meaning": "'And refuge is sought in Allah.'",
+  "episodes": [
+   66
   ]
  },
  {
@@ -12869,7 +13107,8 @@
    47,
    51,
    53,
-   62
+   62,
+   66
   ]
  },
  {
@@ -12940,6 +13179,15 @@
   ]
  },
  {
+  "translit": "Ya bint Yahudi",
+  "arabic": "يَا بِنْتَ يَهُودِيٍّ",
+  "category": "phrase",
+  "meaning": "'O daughter of a Jew.'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "ya Hamzah",
   "arabic": "يا حمزة",
   "category": "phrase",
@@ -12949,12 +13197,22 @@
   ]
  },
  {
+  "translit": "ya Kinana ma hadha",
+  "arabic": "يا كنانة ما هذا",
+  "category": "phrase",
+  "meaning": "'O Kinanah, what is this?'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Ya Muhammad",
   "arabic": "يا محمد",
   "category": "phrase",
   "meaning": "O Muhammad.",
   "episodes": [
-   62
+   62,
+   66
   ]
  },
  {
@@ -13005,7 +13263,8 @@
    46,
    54,
    55,
-   62
+   62,
+   66
   ]
  },
  {
@@ -13116,6 +13375,15 @@
   "meaning": "It guides to rectitude/right outcome (Quran 72:2).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Yahud",
+  "arabic": "يهود",
+  "category": "tribe",
+  "meaning": "The Jews / Jewish population.",
+  "episodes": [
+   66
   ]
  },
  {
@@ -13373,6 +13641,15 @@
   ]
  },
  {
+  "translit": "Zaynab bint al-Harith",
+  "arabic": "زينب بنت الحارث",
+  "category": "person",
+  "meaning": "A Jewish woman of Khaybar who attempted to poison the Prophet ﷺ with roasted goat meat.",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Zaynab bint Jahsh",
   "arabic": "زَيْنَب بِنْت جَحْش",
   "category": "person",
@@ -13438,12 +13715,30 @@
   ]
  },
  {
+  "translit": "ʿAzamtu ʿalā ʿadāwatihi abada ad-dahr",
+  "arabic": "عَزَمْتُ عَلَى عَدَاوَتِهِ أَبَدَ الدَّهْرِ",
+  "category": "phrase",
+  "meaning": "'I have resolved to be his enemy until the end of time.'",
+  "episodes": [
+   66
+  ]
+ },
+ {
   "translit": "Ḥirā'",
   "arabic": "حِرَاء",
   "category": "place",
   "meaning": "The mountain cave where the Prophet ﷺ received the first revelation",
   "episodes": [
    18
+  ]
+ },
+ {
+  "translit": "Ṣallallāhu wa-sallama wa-bāraka ʿalā nabiyyinā Muḥammad wa-ʿalā ālihi wa-ṣaḥbihi ajmaʿīn",
+  "arabic": "صَلَّى اللَّهُ وَسَلَّمَ وَبَارَكَ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ",
+  "category": "phrase",
+  "meaning": "'May Allah send blessings, peace, and grace upon our Prophet Muhammad and upon all his family and companions.'",
+  "episodes": [
+   66
   ]
  },
  {
