@@ -288,6 +288,15 @@
   ]
  },
  {
+  "translit": "Abd",
+  "arabic": "عبد",
+  "category": "person",
+  "meaning": "Abd ibn al-Julanda, brother and co-ruler with Jayfar over Oman",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Abd al-Dar",
   "arabic": "عَبْد الدَّار",
   "category": "person",
@@ -438,6 +447,15 @@
   "meaning": "Qurayshi envoy sent alongside Amr ibn al-As to Abyssinia.",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Abdullah ibn Hudhafah as-Sahmi",
+  "arabic": "عبد الله بن حذافة السهمي",
+  "category": "person",
+  "meaning": "A companion dispatched as the Prophet's ﷺ envoy to Kisra, Emperor of Persia",
+  "episodes": [
+   71
   ]
  },
  {
@@ -1543,6 +1561,15 @@
   ]
  },
  {
+  "translit": "al-Ala ibn al-Hadrami",
+  "arabic": "العلاء بن الحضرمي",
+  "category": "person",
+  "meaning": "A companion sent as the Prophet's ﷺ envoy to al-Mundhir ibn Sawi in Bahrain",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "al-Alamin",
   "arabic": "العالمين",
   "category": "term",
@@ -1766,7 +1793,8 @@
    23,
    43,
    50,
-   67
+   67,
+   71
   ]
  },
  {
@@ -1821,7 +1849,8 @@
    66,
    67,
    68,
-   69
+   69,
+   71
   ]
  },
  {
@@ -1844,6 +1873,15 @@
    10,
    15,
    64
+  ]
+ },
+ {
+  "translit": "al-Harith ibn Abi Shamir al-Ghassani",
+  "arabic": "الحارث بن أبي شمر الغساني",
+  "category": "person",
+  "meaning": "Ruler of the Ghassanid Arabs in Syria under Byzantine Roman authority",
+  "episodes": [
+   71
   ]
  },
  {
@@ -1880,6 +1918,15 @@
   "meaning": "The chief of the tribe of Bani al-Mustaliq.",
   "episodes": [
    58
+  ]
+ },
+ {
+  "translit": "al-Harith ibn Umayr al-Azdi",
+  "arabic": "الحارث بن عمير الأزدي",
+  "category": "person",
+  "meaning": "A companion sent to the ruler of Busra whose murder at Mu'tah triggered the Battle of Mu'tah",
+  "episodes": [
+   71
   ]
  },
  {
@@ -1985,7 +2032,8 @@
    35,
    38,
    51,
-   67
+   67,
+   71
   ]
  },
  {
@@ -2122,7 +2170,8 @@
    67,
    68,
    69,
-   70
+   70,
+   71
   ]
  },
  {
@@ -2332,6 +2381,15 @@
   ]
  },
  {
+  "translit": "al-Mundhir ibn Sawi",
+  "arabic": "المنذر بن ساوى",
+  "category": "person",
+  "meaning": "Ruler of Bahrain who accepted Islam upon receiving the Prophet's ﷺ letter",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "al-Muqaddam",
   "arabic": "المقدم",
   "category": "term",
@@ -2347,6 +2405,15 @@
   "meaning": "Those who merely clip or shorten their hair after completing pilgrimage rites",
   "episodes": [
    61
+  ]
+ },
+ {
+  "translit": "al-Muqawqis",
+  "arabic": "المقوقس",
+  "category": "person",
+  "meaning": "Title of the Byzantine governor and Patriarch of Alexandria, ruler of the Copts in Egypt",
+  "episodes": [
+   71
   ]
  },
  {
@@ -2434,7 +2501,8 @@
    50,
    60,
    67,
-   69
+   69,
+   71
   ]
  },
  {
@@ -3075,6 +3143,15 @@
   ]
  },
  {
+  "translit": "Allahummakfinih",
+  "arabic": "اللهم اكفنيه",
+  "category": "phrase",
+  "meaning": "'O Allah, save me / protect me from him'",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Allahus-Samad",
   "arabic": "اللَّهُ الصَّمَدُ",
   "category": "phrase",
@@ -3288,7 +3365,8 @@
    50,
    55,
    69,
-   70
+   70,
+   71
   ]
  },
  {
@@ -3343,6 +3421,15 @@
   "meaning": "A Jewish man who refused to join the treachery against the Prophet ﷺ.",
   "episodes": [
    55
+  ]
+ },
+ {
+  "translit": "Amr ibn Umayyah ad-Damri",
+  "arabic": "عمرو بن أمية الضمري",
+  "category": "person",
+  "meaning": "A companion dispatched as the Prophet's ﷺ envoy to the Negus of Abyssinia",
+  "episodes": [
+   71
   ]
  },
  {
@@ -3459,6 +3546,15 @@
   "meaning": "An individual member of the Ansar.",
   "episodes": [
    68
+  ]
+ },
+ {
+  "translit": "Anta hakim, ji'ta min 'indi hakim",
+  "arabic": "أنت حكيم جئت من عند حكيم",
+  "category": "phrase",
+  "meaning": "'You are a wise man, and you have come from a wise man' (spoken by al-Muqawqis to Hatib)",
+  "episodes": [
+   71
   ]
  },
  {
@@ -3762,7 +3858,8 @@
    45,
    46,
    47,
-   70
+   70,
+   71
   ]
  },
  {
@@ -4066,7 +4163,8 @@
   "category": "person",
   "meaning": "The last Persian governor of Yemen who converted to Islam.",
   "episodes": [
-   6
+   6,
+   71
   ]
  },
  {
@@ -4090,6 +4188,15 @@
    53,
    54,
    69
+  ]
+ },
+ {
+  "translit": "Bahrain",
+  "arabic": "البحرين",
+  "category": "place",
+  "meaning": "Historical region of Eastern Arabia along the Persian Gulf",
+  "episodes": [
+   71
   ]
  },
  {
@@ -4460,7 +4567,8 @@
   "category": "tribe",
   "meaning": "A powerful tribe from the Yamamah region.",
   "episodes": [
-   56
+   56,
+   71
   ]
  },
  {
@@ -4789,7 +4897,8 @@
    62,
    63,
    68,
-   70
+   70,
+   71
   ]
  },
  {
@@ -4954,7 +5063,8 @@
   "category": "place",
   "meaning": "A historical city in southern Syria (Sham) seen in Aminah's vision during pregnancy.",
   "episodes": [
-   9
+   9,
+   71
   ]
  },
  {
@@ -4964,6 +5074,15 @@
   "meaning": "A valley in al-Madinah whose stream water was contaminated during the epidemic.",
   "episodes": [
    37
+  ]
+ },
+ {
+  "translit": "Copts",
+  "arabic": "القبط",
+  "category": "other",
+  "meaning": "The indigenous Christian population of Egypt",
+  "episodes": [
+   71
   ]
  },
  {
@@ -4994,7 +5113,8 @@
    50,
    51,
    56,
-   62
+   62,
+   71
   ]
  },
  {
@@ -5368,7 +5488,8 @@
    54,
    55,
    61,
-   65
+   65,
+   71
   ]
  },
  {
@@ -5401,7 +5522,8 @@
    17,
    28,
    37,
-   70
+   70,
+   71
   ]
  },
  {
@@ -5420,6 +5542,15 @@
   "meaning": "So we have believed in it (Quran 72:2).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "Fa-in abayta fa-inna ithmal-Majusi 'alayk",
+  "arabic": "فَإِنْ أَبَيْتَ فَإِنَّ إِثْمَ الْمَجُوسِ عَلَيْكَ",
+  "category": "phrase",
+  "meaning": "'If you refuse, then the sin of the Zoroastrians (your subjects) will be upon you'",
+  "episodes": [
+   71
   ]
  },
  {
@@ -5505,7 +5636,8 @@
   "category": "place",
   "meaning": "Persia or the Sasanian Persian Empire.",
   "episodes": [
-   28
+   28,
+   71
   ]
  },
  {
@@ -5764,6 +5896,15 @@
    58,
    66,
    68
+  ]
+ },
+ {
+  "translit": "Ghassanids",
+  "arabic": "الغساسنة",
+  "category": "tribe",
+  "meaning": "An Arab Christian tribal confederation that ruled Greater Syria as Roman client kings",
+  "episodes": [
+   71
   ]
  },
  {
@@ -6407,7 +6548,8 @@
   "episodes": [
    9,
    54,
-   59
+   59,
+   71
   ]
  },
  {
@@ -6416,7 +6558,8 @@
   "category": "person",
   "meaning": "A companion who leaked information to Quraysh but was forgiven because he fought at Badr.",
   "episodes": [
-   41
+   41,
+   71
   ]
  },
  {
@@ -6437,6 +6580,15 @@
   "episodes": [
    58,
    64
+  ]
+ },
+ {
+  "translit": "Hawdhah ibn Ali",
+  "arabic": "هوذة بن علي",
+  "category": "person",
+  "meaning": "Ruler of Yamamah and chieftain of Banu Hanifah who demanded succession to the Prophet ﷺ",
+  "episodes": [
+   71
   ]
  },
  {
@@ -6632,7 +6784,8 @@
   "category": "person",
   "meaning": "Heraclius, Emperor of the Byzantine (Roman) Empire (r. 610–641 CE).",
   "episodes": [
-   70
+   70,
+   71
   ]
  },
  {
@@ -6865,7 +7018,8 @@
    22,
    27,
    33,
-   43
+   43,
+   71
   ]
  },
  {
@@ -7178,7 +7332,8 @@
    67,
    68,
    69,
-   70
+   70,
+   71
   ]
  },
  {
@@ -7515,7 +7670,8 @@
   "episodes": [
    33,
    42,
-   56
+   56,
+   71
   ]
  },
  {
@@ -7544,6 +7700,15 @@
   "meaning": "Paradise of Firdaws.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Jayfar",
+  "arabic": "جيفر",
+  "category": "person",
+  "meaning": "Jayfar ibn al-Julanda, one of the two co-ruling Azdi kings of Oman",
+  "episodes": [
+   71
   ]
  },
  {
@@ -7659,7 +7824,8 @@
   "category": "term",
   "meaning": "A poll tax paid by non-Muslim subjects living under an Islamic state in exchange for protection and military exemption.",
   "episodes": [
-   67
+   67,
+   71
   ]
  },
  {
@@ -8218,7 +8384,8 @@
    28,
    31,
    32,
-   60
+   60,
+   71
   ]
  },
  {
@@ -8290,7 +8457,8 @@
    38,
    40,
    41,
-   43
+   43,
+   71
   ]
  },
  {
@@ -8652,7 +8820,8 @@
   "meaning": "Zoroastrians / fire-worshippers of ancient Persia.",
   "episodes": [
    9,
-   33
+   33,
+   71
   ]
  },
  {
@@ -8722,7 +8891,8 @@
    67,
    68,
    69,
-   70
+   70,
+   71
   ]
  },
  {
@@ -8822,7 +8992,8 @@
   "category": "person",
   "meaning": "The Coptic mother of the Prophet's son Ibrahim.",
   "episodes": [
-   13
+   13,
+   71
   ]
  },
  {
@@ -9055,6 +9226,15 @@
   ]
  },
  {
+  "translit": "Mazzaqallahu mulkah",
+  "arabic": "مزق الله ملكه",
+  "category": "phrase",
+  "meaning": "'May Allah tear his kingdom to pieces'",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Mihja'",
   "arabic": "مهجع",
   "category": "person",
@@ -9207,6 +9387,15 @@
   "meaning": "A transgressor; one who exceeds proper bounds.",
   "episodes": [
    17
+  ]
+ },
+ {
+  "translit": "Mu'tah",
+  "arabic": "مؤتة",
+  "category": "place",
+  "meaning": "A town in southern Jordan, site of the martyrdom of al-Harith ibn Umayr and the famous battle",
+  "episodes": [
+   71
   ]
  },
  {
@@ -9910,6 +10099,15 @@
   ]
  },
  {
+  "translit": "Oman",
+  "arabic": "عمان",
+  "category": "place",
+  "meaning": "A coastal region in southeastern Arabia",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Qad zahara al-yawm najmu Ahmad alladhi la yazharu illa bi-khurujih",
   "arabic": "قد ظهر اليوم نجم أحمد الذي لا يظهر إلا بخروجه",
   "category": "phrase",
@@ -10146,7 +10344,8 @@
    67,
    68,
    69,
-   70
+   70,
+   71
   ]
  },
  {
@@ -10445,7 +10644,8 @@
   "episodes": [
    4,
    17,
-   55
+   55,
+   71
   ]
  },
  {
@@ -11068,6 +11268,15 @@
   ]
  },
  {
+  "translit": "salat al-gha'ib",
+  "arabic": "صلاة الغائب",
+  "category": "term",
+  "meaning": "The funeral prayer performed in absentia for a deceased Muslim",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Salat al-Isha",
   "arabic": "صلاة العشاء",
   "category": "term",
@@ -11558,7 +11767,17 @@
    28,
    37,
    38,
-   56
+   56,
+   71
+  ]
+ },
+ {
+  "translit": "Shuja' ibn Wahb al-Asdi",
+  "arabic": "شجاع بن وهب الأسدي",
+  "category": "person",
+  "meaning": "A companion dispatched as an emissary to al-Harith ibn Abi Shamir al-Ghassani",
+  "episodes": [
+   71
   ]
  },
  {
@@ -11568,6 +11787,15 @@
   "meaning": "Gratitude and thankfulness to Allah",
   "episodes": [
    43
+  ]
+ },
+ {
+  "translit": "Shurahbil ibn Amr",
+  "arabic": "شرحبيل بن عمرو",
+  "category": "person",
+  "meaning": "A Ghassanid chieftain who intercepted and murdered the Prophet's ﷺ emissary al-Harith ibn Umayr",
+  "episodes": [
+   71
   ]
  },
  {
@@ -11626,6 +11854,15 @@
   ]
  },
  {
+  "translit": "Sirin al-Qibtiyyah",
+  "arabic": "سيرين القبطية",
+  "category": "person",
+  "meaning": "Sister of Mariyah al-Qibtiyyah, gifted by al-Muqawqis; married to Hassan ibn Thabit",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Subhanahu wa Ta'ala",
   "arabic": "سبحانه وتعالى",
   "category": "phrase",
@@ -11658,7 +11895,8 @@
    53,
    54,
    62,
-   69
+   69,
+   71
   ]
  },
  {
@@ -11696,7 +11934,8 @@
    46,
    50,
    52,
-   67
+   67,
+   71
   ]
  },
  {
@@ -11813,6 +12052,15 @@
   "meaning": "Muslim companion who extracted the secret trade route information from Na'im ibn Mas'ud",
   "episodes": [
    47
+  ]
+ },
+ {
+  "translit": "Sulayt ibn Amr",
+  "arabic": "سليط بن عمرو",
+  "category": "person",
+  "meaning": "A companion sent as an envoy to Hawdhah ibn Ali in al-Yamamah",
+  "episodes": [
+   71
   ]
  },
  {
@@ -14041,6 +14289,15 @@
   ]
  },
  {
+  "translit": "Yamamah",
+  "arabic": "اليمامة",
+  "category": "place",
+  "meaning": "A vast central region in the Arabian Peninsula, home of the Banu Hanifah tribe",
+  "episodes": [
+   71
+  ]
+ },
+ {
   "translit": "Yasir",
   "arabic": "ياسر",
   "category": "person",
@@ -14114,7 +14371,8 @@
    7,
    9,
    11,
-   12
+   12,
+   71
   ]
  },
  {
