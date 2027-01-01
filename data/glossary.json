@@ -50,7 +50,8 @@
   "category": "term",
   "meaning": "The minor pilgrimage to Makkah performed at any time of the year.",
   "episodes": [
-   68
+   68,
+   69
   ]
  },
  {
@@ -393,7 +394,8 @@
   "meaning": "The cousin of the Prophet ﷺ and foremost early Qur'anic exegete to whom Salman narrated his life story.",
   "episodes": [
    33,
-   52
+   52,
+   69
   ]
  },
  {
@@ -693,7 +695,8 @@
   "category": "person",
   "meaning": "'Father of Wisdom', the respectful title by which Quraysh addressed Amr ibn Hisham (Abu Jahl).",
   "episodes": [
-   22
+   22,
+   69
   ]
  },
  {
@@ -805,7 +808,8 @@
    52,
    54,
    61,
-   67
+   67,
+   69
   ]
  },
  {
@@ -906,7 +910,8 @@
    42,
    43,
    44,
-   46
+   46,
+   69
   ]
  },
  {
@@ -1042,7 +1047,8 @@
    55,
    56,
    61,
-   62
+   62,
+   69
   ]
  },
  {
@@ -1223,7 +1229,8 @@
   "category": "term",
   "meaning": "The Islamic call to prayer.",
   "episodes": [
-   36
+   36,
+   69
   ]
  },
  {
@@ -1394,7 +1401,8 @@
    19,
    43,
    51,
-   58
+   58,
+   69
   ]
  },
  {
@@ -1807,7 +1815,8 @@
    65,
    66,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -1907,7 +1916,8 @@
    62,
    63,
    65,
-   68
+   68,
+   69
   ]
  },
  {
@@ -2105,7 +2115,8 @@
    65,
    66,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -2136,6 +2147,15 @@
   "meaning": "Those who have earned Allah's anger (by knowing the truth but rejecting it).",
   "episodes": [
    35
+  ]
+ },
+ {
+  "translit": "al-Marwah",
+  "arabic": "المروة",
+  "category": "place",
+  "meaning": "A hill near the Ka'bah where the ritual of sa'i ends.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -2407,7 +2427,8 @@
    43,
    50,
    60,
-   67
+   67,
+   69
   ]
  },
  {
@@ -2580,7 +2601,8 @@
   "meaning": "A prominent hill near the Ka'bah in Makkah.",
   "episodes": [
    19,
-   20
+   20,
+   69
   ]
  },
  {
@@ -2718,7 +2740,17 @@
    16,
    17,
    18,
-   38
+   38,
+   69
+  ]
+ },
+ {
+  "translit": "al-Walid ibn al-Walid",
+  "arabic": "الوليد بن الوليد",
+  "category": "person",
+  "meaning": "Companion of the Prophet ﷺ and brother of Khalid ibn al-Walid.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -3229,7 +3261,8 @@
   "episodes": [
    26,
    50,
-   55
+   55,
+   69
   ]
  },
  {
@@ -3389,7 +3422,8 @@
    58,
    63,
    65,
-   68
+   68,
+   69
   ]
  },
  {
@@ -3934,6 +3968,15 @@
   ]
  },
  {
+  "translit": "Ayyu fathin hadha",
+  "arabic": "أي فتح هذا",
+  "category": "phrase",
+  "meaning": "Exclamation meaning 'What a victory this is!'.",
+  "episodes": [
+   69
+  ]
+ },
+ {
   "translit": "az-Zubayr ibn al-Awwam",
   "arabic": "الزُّبَيْر بن العَوَّام",
   "category": "person",
@@ -3980,7 +4023,8 @@
    48,
    52,
    53,
-   54
+   54,
+   69
   ]
  },
  {
@@ -4626,7 +4670,8 @@
   "meaning": "By the permission of Allah.",
   "episodes": [
    41,
-   51
+   51,
+   69
   ]
  },
  {
@@ -4702,7 +4747,8 @@
    36,
    37,
    40,
-   41
+   41,
+   69
   ]
  },
  {
@@ -5071,7 +5117,8 @@
    12,
    38,
    39,
-   61
+   61,
+   69
   ]
  },
  {
@@ -5875,7 +5922,8 @@
    5,
    21,
    24,
-   26
+   26,
+   69
   ]
  },
  {
@@ -6386,7 +6434,8 @@
    62,
    63,
    66,
-   67
+   67,
+   69
   ]
  },
  {
@@ -6635,7 +6684,8 @@
    19,
    41,
    51,
-   58
+   58,
+   69
   ]
  },
  {
@@ -6747,7 +6797,8 @@
   "category": "person",
   "meaning": "Pagan commander who temporarily crossed the trench with Amr ibn Abd Wudd.",
   "episodes": [
-   54
+   54,
+   69
   ]
  },
  {
@@ -7001,7 +7052,8 @@
    63,
    66,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -7609,7 +7661,8 @@
    39,
    42,
    61,
-   67
+   67,
+   69
   ]
  },
  {
@@ -7780,7 +7833,8 @@
    13,
    47,
    48,
-   50
+   50,
+   69
   ]
  },
  {
@@ -7849,7 +7903,8 @@
    65,
    66,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -7972,7 +8027,8 @@
    60,
    61,
    62,
-   68
+   68,
+   69
   ]
  },
  {
@@ -8080,7 +8136,8 @@
    55,
    61,
    62,
-   68
+   68,
+   69
   ]
  },
  {
@@ -8528,7 +8585,8 @@
    62,
    63,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -8840,6 +8898,15 @@
   "meaning": "When is the help of Allah coming?",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Maymunah bint al-Harith",
+  "arabic": "ميمونة بنت الحارث",
+  "category": "person",
+  "meaning": "Wife of Prophet Muhammad ﷺ married following 'Umrat al-Qada'.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -9378,6 +9445,15 @@
   "meaning": "The weak, oppressed, and helpless in the land",
   "episodes": [
    43
+  ]
+ },
+ {
+  "translit": "mustahabb",
+  "arabic": "مستحب",
+  "category": "term",
+  "meaning": "Recommended or commendable act in Islamic jurisprudence.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -9922,7 +9998,8 @@
    63,
    66,
    67,
-   68
+   68,
+   69
   ]
  },
  {
@@ -10291,6 +10368,15 @@
   ]
  },
  {
+  "translit": "ramal",
+  "arabic": "رمل",
+  "category": "term",
+  "meaning": "Walking briskly with short steps during the first three circuits of tawaf.",
+  "episodes": [
+   69
+  ]
+ },
+ {
   "translit": "Rasul",
   "arabic": "رسول",
   "category": "term",
@@ -10335,7 +10421,8 @@
    48,
    50,
    53,
-   58
+   58,
+   69
   ]
  },
  {
@@ -10514,7 +10601,8 @@
    55,
    58,
    59,
-   63
+   63,
+   69
   ]
  },
  {
@@ -10524,6 +10612,15 @@
   "meaning": "Companion who led the 200-man cavalry unit.",
   "episodes": [
    57
+  ]
+ },
+ {
+  "translit": "sa'i",
+  "arabic": "سعي",
+  "category": "term",
+  "meaning": "The ritual walking/running seven times between the hills of Safa and Marwah.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -10701,7 +10798,8 @@
    61,
    65,
    66,
-   67
+   67,
+   69
   ]
  },
  {
@@ -11182,7 +11280,8 @@
    45,
    46,
    47,
-   53
+   53,
+   69
   ]
  },
  {
@@ -11391,7 +11490,8 @@
    52,
    53,
    54,
-   62
+   62,
+   69
   ]
  },
  {
@@ -11567,6 +11667,15 @@
    16,
    20,
    21
+  ]
+ },
+ {
+  "translit": "sunnah",
+  "arabic": "سنة",
+  "category": "term",
+  "meaning": "The teachings, practices, and traditions of Prophet Muhammad ﷺ.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -12065,7 +12174,8 @@
    27,
    29,
    61,
-   67
+   67,
+   69
   ]
  },
  {
@@ -12508,7 +12618,8 @@
    50,
    55,
    58,
-   59
+   59,
+   69
   ]
  },
  {
@@ -12649,6 +12760,15 @@
    56,
    61,
    62
+  ]
+ },
+ {
+  "translit": "Umrat al-Qada'",
+  "arabic": "عمرة القضاء",
+  "category": "event",
+  "meaning": "The Compensatory 'Umrah performed by the Muslims in 7 AH following the Hudaybiyyah treaty.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -12855,6 +12975,15 @@
   "episodes": [
    22,
    46
+  ]
+ },
+ {
+  "translit": "Uthman ibn Talhah",
+  "arabic": "عثمان بن طلحة",
+  "category": "person",
+  "meaning": "Key-keeper of the Ka'bah from the Abd al-Dar clan who accepted Islam in 7 AH.",
+  "episodes": [
+   69
   ]
  },
  {
@@ -13226,7 +13355,8 @@
   "category": "term",
   "meaning": "Obligatory according to Islamic law.",
   "episodes": [
-   36
+   36,
+   69
   ]
  },
  {
@@ -13405,7 +13535,8 @@
    51,
    53,
    62,
-   66
+   66,
+   69
   ]
  },
  {
