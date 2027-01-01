@@ -23,7 +23,8 @@
   "category": "term",
   "meaning": "Shame, fault, or social disgrace.",
   "episodes": [
-   19
+   19,
+   70
   ]
  },
  {
@@ -60,7 +61,8 @@
   "category": "event",
   "meaning": "The 'Compensatory Umrah' performed by the Muslims in 7 AH to make up for the aborted pilgrimage of Hudaybiyyah.",
   "episodes": [
-   68
+   68,
+   70
   ]
  },
  {
@@ -1048,7 +1050,8 @@
    56,
    61,
    62,
-   69
+   69,
+   70
   ]
  },
  {
@@ -1318,7 +1321,8 @@
   "episodes": [
    15,
    28,
-   53
+   53,
+   70
   ]
  },
  {
@@ -1386,7 +1390,8 @@
    15,
    23,
    34,
-   51
+   51,
+   70
   ]
  },
  {
@@ -2116,7 +2121,8 @@
    66,
    67,
    68,
-   69
+   69,
+   70
   ]
  },
  {
@@ -2523,7 +2529,8 @@
   "meaning": "Jerusalem",
   "episodes": [
    27,
-   45
+   45,
+   70
   ]
  },
  {
@@ -2964,6 +2971,15 @@
   ]
  },
  {
+  "translit": "Alif Lam Mim",
+  "arabic": "الم",
+  "category": "phrase",
+  "meaning": "Huruf al-Muqatta'at (disjointed letters) opening Surah ar-Rum and other chapters.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Allah a'lam",
   "arabic": "الله أعلم",
   "category": "phrase",
@@ -3215,6 +3231,15 @@
   ]
  },
  {
+  "translit": "Amma ba'd",
+  "arabic": "أما بعد",
+  "category": "phrase",
+  "meaning": "Traditional transitional opening phrase meaning 'As for what follows'.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Ammar ibn Yasir",
   "arabic": "عمار بن ياسر",
   "category": "person",
@@ -3262,7 +3287,8 @@
    26,
    50,
    55,
-   69
+   69,
+   70
   ]
  },
  {
@@ -3509,13 +3535,23 @@
   ]
  },
  {
+  "translit": "ar-Rum",
+  "arabic": "الروم",
+  "category": "term",
+  "meaning": "The Byzantine/Roman Empire or its people.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Arab",
   "arabic": "عربي",
   "category": "term",
   "meaning": "An Arab person or member of the Arab peoples.",
   "episodes": [
    51,
-   58
+   58,
+   70
   ]
  },
  {
@@ -3549,6 +3585,15 @@
   "meaning": "Whose width is as the heavens and the earth.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Arisiyyeen",
+  "arabic": "الأريسيين",
+  "category": "term",
+  "meaning": "Farmers, peasants, or subjects of the Byzantine/Roman Empire.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -3716,7 +3761,8 @@
   "episodes": [
    45,
    46,
-   47
+   47,
+   70
   ]
  },
  {
@@ -3805,6 +3851,15 @@
   "meaning": "Original state or foundation; referring here to the original number of rak'at in prayer.",
   "episodes": [
    36
+  ]
+ },
+ {
+  "translit": "Aslim taslam",
+  "arabic": "أسلم تسلم",
+  "category": "phrase",
+  "meaning": "Prophetic call meaning 'Accept Islam and you will be safe'.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -3939,7 +3994,8 @@
    23,
    37,
    38,
-   43
+   43,
+   70
   ]
  },
  {
@@ -3984,6 +4040,15 @@
   "episodes": [
    41,
    55
+  ]
+ },
+ {
+  "translit": "azim",
+  "arabic": "عظيم",
+  "category": "term",
+  "meaning": "Grand ruler, emperor, or chief dignitary.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -4723,7 +4788,8 @@
    54,
    62,
    63,
-   68
+   68,
+   70
   ]
  },
  {
@@ -4814,6 +4880,15 @@
   "episodes": [
    11,
    31
+  ]
+ },
+ {
+  "translit": "Bismillah ar-Rahman ar-Rahim",
+  "arabic": "بسم الله الرحمن الرحيم",
+  "category": "phrase",
+  "meaning": "In the name of Allah, the Most Gracious, the Most Merciful.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -5218,7 +5293,8 @@
   "meaning": "A handsome companion of the Prophet ﷺ whose form Jibril occasionally took.",
   "episodes": [
    55,
-   66
+   66,
+   70
   ]
  },
  {
@@ -5324,7 +5400,8 @@
    15,
    17,
    28,
-   37
+   37,
+   70
   ]
  },
  {
@@ -5343,6 +5420,15 @@
   "meaning": "So we have believed in it (Quran 72:2).",
   "episodes": [
    26
+  ]
+ },
+ {
+  "translit": "fa-inni ad'uka bi-di'ayatil-islam",
+  "arabic": "فإني أدعوك بدعاية الإسلام",
+  "category": "phrase",
+  "meaning": "I invite you with the call/invitation of Islam.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -5545,6 +5631,15 @@
   "meaning": "A prominent ancestor of the Quraysh, often equated with the tribe's namesake",
   "episodes": [
    7
+  ]
+ },
+ {
+  "translit": "Filastin",
+  "arabic": "فلسطين",
+  "category": "place",
+  "meaning": "Palestine, region in ash-Sham.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -5902,6 +5997,15 @@
   "meaning": "A young boy; specifically refers to the protagonist in the story of the People of the Trench.",
   "episodes": [
    4
+  ]
+ },
+ {
+  "translit": "ghulibat ar-Rum fi adna al-ard",
+  "arabic": "غلبت الروم في أدنى الأرض",
+  "category": "phrase",
+  "meaning": "Qur'anic verse (30:2-3): 'The Romans have been defeated in a nearby land'.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -6435,7 +6539,8 @@
    63,
    66,
    67,
-   69
+   69,
+   70
   ]
  },
  {
@@ -6522,6 +6627,15 @@
   ]
  },
  {
+  "translit": "Hiraql",
+  "arabic": "هرقل",
+  "category": "person",
+  "meaning": "Heraclius, Emperor of the Byzantine (Roman) Empire (r. 610–641 CE).",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Hisham ibn Amr",
   "arabic": "هشام بن عمرو",
   "category": "person",
@@ -6556,6 +6670,15 @@
   "meaning": "Qurayshi warrior who crossed the trench alongside Amr ibn Abd Wudd.",
   "episodes": [
    54
+  ]
+ },
+ {
+  "translit": "Hudaybiyyah",
+  "arabic": "الحديبية",
+  "category": "event",
+  "meaning": "Location and famous peace treaty signed between Muslims and Quraysh in 6 AH.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -6895,7 +7018,8 @@
   "category": "term",
   "meaning": "The Gospel revealed to Prophet Isa.",
   "episodes": [
-   4
+   4,
+   70
   ]
  },
  {
@@ -7053,7 +7177,8 @@
    66,
    67,
    68,
-   69
+   69,
+   70
   ]
  },
  {
@@ -7675,6 +7800,15 @@
   ]
  },
  {
+  "translit": "Kadhaba 'aduwwullah, laysa bi-Muslim, ghalabat-huddunya",
+  "arabic": "كذب عدو الله، ليس بمسلم، غلبته الدنيا",
+  "category": "phrase",
+  "meaning": "Prophetic statement: 'The enemy of Allah lied, he is not a Muslim, the worldly life overcame him'.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "kadu yakununa 'alayhi libada",
   "arabic": "كَادُوا يَكُونُونَ عَلَيْهِ لِبَدًا",
   "category": "phrase",
@@ -7834,7 +7968,8 @@
    47,
    48,
    50,
-   69
+   69,
+   70
   ]
  },
  {
@@ -8586,7 +8721,8 @@
    63,
    67,
    68,
-   69
+   69,
+   70
   ]
  },
  {
@@ -8946,6 +9082,15 @@
   ]
  },
  {
+  "translit": "Min Muhammadin rasulillah ila Hiraqla 'Azimir-Rum",
+  "arabic": "من محمد رسول الله إلى هرقل عظيم الروم",
+  "category": "phrase",
+  "meaning": "From Muhammad the Messenger of Allah to Heraclius, Emperor of Rome.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Mina",
   "arabic": "منى",
   "category": "place",
@@ -9187,7 +9332,8 @@
    44,
    46,
    52,
-   66
+   66,
+   70
   ]
  },
  {
@@ -9999,7 +10145,8 @@
    66,
    67,
    68,
-   69
+   69,
+   70
   ]
  },
  {
@@ -10188,7 +10335,8 @@
   "meaning": "May Allah be pleased with them all",
   "episodes": [
    21,
-   22
+   22,
+   70
   ]
  },
  {
@@ -10685,6 +10833,15 @@
   ]
  },
  {
+  "translit": "Safatir",
+  "arabic": "سفاطر",
+  "category": "person",
+  "meaning": "Senior Christian bishop and religious authority in Rome who secretly accepted Islam and was martyred.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "safih",
   "arabic": "سفيه",
   "category": "term",
@@ -10889,6 +11046,15 @@
   "meaning": "Famed warrior known for being the best on foot.",
   "episodes": [
    57
+  ]
+ },
+ {
+  "translit": "Salamun 'ala man ittaba'al-huda",
+  "arabic": "سلام على من اتبع الهدى",
+  "category": "phrase",
+  "meaning": "Peace be upon him who follows guidance.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -11281,7 +11447,8 @@
    46,
    47,
    53,
-   69
+   69,
+   70
   ]
  },
  {
@@ -12511,7 +12678,8 @@
   "meaning": "Islamic scholars.",
   "episodes": [
    9,
-   30
+   30,
+   70
   ]
  },
  {
@@ -12983,7 +13151,8 @@
   "category": "person",
   "meaning": "Key-keeper of the Ka'bah from the Abd al-Dar clan who accepted Islam in 7 AH.",
   "episodes": [
-   69
+   69,
+   70
   ]
  },
  {
@@ -13061,6 +13230,15 @@
   "meaning": "May Allah send blessings, peace, and grace upon our Prophet Muhammad and upon all his family and companions.",
   "episodes": [
    38
+  ]
+ },
+ {
+  "translit": "Wa sallallahu wa sallama wa baraka 'ala nabiyyina Muhammadin wa 'ala alihi wa sahbihi ajma'in",
+  "arabic": "وَصَلَّى اللَّهُ وَسَلَّمَ وَبَارَكَ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ",
+  "category": "phrase",
+  "meaning": "May Allah's blessings, peace, and grace be upon our Prophet Muhammad and upon all his family and companions.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -13173,12 +13351,30 @@
   ]
  },
  {
+  "translit": "wa-hum min ba'di ghalabihim sayaghlibun fi bid'i sinin",
+  "arabic": "وهم من بعد غلبهم سيغلبون في بضع سنين",
+  "category": "phrase",
+  "meaning": "Qur'anic verse (30:3-4): 'And they, after their defeat, will overcome within a few years'.",
+  "episodes": [
+   70
+  ]
+ },
+ {
   "translit": "Wa-in shi'ta ja'ahum ma yatlubun",
   "arabic": "وَإِنْ شِئْتَ جَاءَهُمْ مَا يَطْلُبُونَ",
   "category": "phrase",
   "meaning": "And if you wish, what they ask for will come to them",
   "episodes": [
    21
+  ]
+ },
+ {
+  "translit": "Wa-in tawallayta fa-inna 'alayka ithmal-arisiyyeen",
+  "arabic": "وإن توليت فإن عليك إثم الأريسيين",
+  "category": "phrase",
+  "meaning": "And if you turn away, upon you will be the sin of the subjects/peasants.",
+  "episodes": [
+   70
   ]
  },
  {
@@ -13536,7 +13732,8 @@
    53,
    62,
    66,
-   69
+   69,
+   70
   ]
  },
  {
@@ -13927,6 +14124,15 @@
   "meaning": "'They turn away' (Qur'an 54:2).",
   "episodes": [
    28
+  ]
+ },
+ {
+  "translit": "Yu'tikallahu ajraka marratayn",
+  "arabic": "يؤتك الله أجرك مرتين",
+  "category": "phrase",
+  "meaning": "Allah will grant you your reward twice.",
+  "episodes": [
+   70
   ]
  },
  {
