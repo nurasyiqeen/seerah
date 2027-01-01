@@ -1504,5 +1504,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "How many companions accompanied [[Rasulullah|رسول الله]] for [[Umrat al-Qada'|عمرة القضاء]] in 7 AH?",
+   "a": "A total of 2,000 companions joined the Prophet ﷺ, including the 1,400 who attended the original treaty.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did the Prophet ﷺ station 200 armed men outside the borders of [[Makkah|مكة]]?",
+   "a": "They kept weapons stationed outside the city under a rotating guard to ensure defense against potential betrayal without violating the treaty terms.",
+   "chapter": 0
+  },
+  {
+   "q": "What false rumor did [[Abu Sufyan|أبو سفيان]] spread regarding the Muslims entering [[Makkah|مكة]]?",
+   "a": "He spread a rumor that the Muslims were weak and afflicted with yellow fever.",
+   "chapter": 1
+  },
+  {
+   "q": "How did the Prophet ﷺ counter the rumor of Muslim weakness during tawaf?",
+   "a": "He instructed his companions to expose their right shoulders (idtiba') and execute ramal during the first three circuits.",
+   "chapter": 1
+  },
+  {
+   "q": "Who climbed atop the [[Ka'bah|كعبة]] to call the [[adhan|أذان]] after the [[Quraysh|قريش]] refused entry?",
+   "a": "[[Bilal|بلال]] ibn Rabah climbed to the roof and called the [[adhan|أذان]], which deeply unsettled the leaders.",
+   "chapter": 2
+  },
+  {
+   "q": "What lesson did the speaker draw from the Prophet's reaction to [[Ikrimah ibn Abi Jahl|عكرمة بن أبي جهل]]?",
+   "a": "The Prophet ﷺ demonstrated that one must maintain superior moral character ([[akhlaq|أخلاق]]) and restrain followers from verbal abuse even under provocation.",
+   "chapter": 2
+  },
+  {
+   "q": "Which three key figures traveled together to [[al-Madinah|المدينة]] to accept Islam after [[Umrat al-Qada'|عمرة القضاء]]?",
+   "a": "[[Khalid ibn al-Walid|خالد بن الوليد]], [[Amr ibn al-As|عمرو بن العاص]], and [[Uthman ibn Talhah|عثمان بن طلحة]].",
+   "chapter": 3
+  }
+ ]
 }

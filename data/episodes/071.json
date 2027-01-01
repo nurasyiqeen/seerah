@@ -1716,5 +1716,37 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (95% of lines)"
+ "timing_source": "youtube-captions (95% of lines)",
+ "review": [
+  {
+   "q": "Who was sent to deliver the letter to [[al-Harith ibn Abi Shamir al-Ghassani|الحارث بن أبي شمر الغساني]]?",
+   "a": "[[Shuja' ibn Wahb al-Asdi|شجاع بن وهب الأسدي]] was sent to deliver the letter.",
+   "chapter": 0
+  },
+  {
+   "q": "What event was directly precipitated by the murder of [[al-Harith ibn Umayr al-Azdi|الحارث بن عمير الأزدي]]?",
+   "a": "It directly precipitated the military campaign known as the Battle of [[Mu'tah|مؤتة]].",
+   "chapter": 0
+  },
+  {
+   "q": "How did [[al-Muqawqis|المقوقس]] test [[Hatib ibn Abi Balta'ah|حاطب بن أبي بلتعة]] during their dialogue?",
+   "a": "He asked why the Prophet ﷺ did not invoke divine destruction upon the [[Quraysh|قريش]] when they expelled him.",
+   "chapter": 1
+  },
+  {
+   "q": "What lesson does the speaker draw from the fate of [[Kisra|كسرى]]?",
+   "a": "Arrogance leads to ruin, as seen when [[Kisra|كسرى]] tore the letter and suffered the destruction of his empire.",
+   "chapter": 3
+  },
+  {
+   "q": "Why did [[Hawdhah ibn Ali|هوذة بن علي]] refuse to accept Islam outright?",
+   "a": "He demanded that he be appointed successor to the Prophet ﷺ as a condition of his conversion.",
+   "chapter": 4
+  },
+  {
+   "q": "What strategic approach did [[Amr ibn al-As|عمرو بن العاص]] use when arriving in [[Oman|عمان]]?",
+   "a": "He surveyed the populace and leaders first, approaching the gentler brother [[Abd|عبد]] before his co-ruling brother [[Jayfar|جيفر]].",
+   "chapter": 5
+  }
+ ]
 }

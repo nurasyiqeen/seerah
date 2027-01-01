@@ -1160,29 +1160,51 @@
  {
   "n": 69,
   "id": "9ON7ysLygCY",
-  "title": "Umrah Al-Qadha",
-  "duration": 1481,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Umrat al-Qada' and the Conversion of Key Quraysh Leaders",
+  "duration": 1480,
+  "overview": "This episode details the events surrounding 'Umrat al-Qada' (the Compensatory 'Umrah) in the seventh year after Hijrah, performed by Prophet Muhammad ﷺ and 2,000 companions under the terms of the Treaty of al-Hudaybiyyah. The Prophet ﷺ demonstrated strategic foresight by bringing weapons stored outside Makkah, disproved false rumors of illness through rituals of strength during tawaf, and exhibited noble character during tense encounters with Quraysh leaders. Shortly after the pilgrimage, three prominent VIPs of Quraysh—Khalid ibn al-Walid, 'Amr ibn al-As, and 'Uthman ibn Talhah—embraced Islam alongside the majority of the Banu Khuza'ah tribe.",
+  "chapters": [
+   "Preparations and Precautionary Measures for 'Umrat al-Qada'",
+   "Evacuation of Makkah and Countering the Quraysh Rumor",
+   "Rites of 'Umrah, Bilal's Adhan, and Departure Demands",
+   "The Historic Conversion of Khalid, 'Amr, and 'Uthman ibn Talhah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 70,
   "id": "vSj0I5Zchmw",
-  "title": "The Prophet ﷺ Invites Heraclius to Islam",
-  "duration": 2085,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Letter to Heraclius and the Interrogation of Abu Sufyan",
+  "duration": 2084,
+  "overview": "Following the Treaty of Hudaybiyyah and the conquest of mind and hearts, the Prophet ﷺ initiated international diplomatic outreach by sending letters to world emperors inviting them to Islam. This episode focuses on the letter sent to Heraclius, the Roman Emperor, and Heraclius's detailed interrogation of Abu Sufyan regarding the Prophet's ﷺ character and message. Though Heraclius recognized the truth of prophethood, he ultimately prioritized his throne and worldly kingdom over embracing Islam.",
+  "chapters": [
+   "Diplomatic Outreach and the Roman-Persian Context",
+   "Heraclius's Dream and the Search for Makkan Traders",
+   "Heraclius Interrogates Abu Sufyan",
+   "Heraclius's Analysis and Abu Sufyan's Realization",
+   "The Letter of the Prophet ﷺ and Safatir's Conversion",
+   "Heraclius Chooses worldly Rule Over Faith"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 71,
   "id": "UvoW_we-qeo",
-  "title": "The Messenger ﷺ Sends Letters to Kings and Rulers",
-  "duration": 2030,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "Letters to the Rulers: Ghassanids, Egypt, Abyssinia, Persia, Bahrain, Yamamah, and Oman",
+  "duration": 2029,
+  "overview": "Following the Treaty of al-Hudaybiyyah, the Prophet Muhammad ﷺ sent emissaries and formal letters to various regional monarchs and provincial leaders across Arabia and neighboring empires inviting them to Islam. While some rulers, like the Negus of Abyssinia, the governor of Yemen, the kings of Oman, and the ruler of Bahrain accepted the message, others responded with arrogance or political calculations, such as Kisra of Persia who tore the letter, al-Harith al-Ghassani who threatened war, and Hawdhah of Yamamah who demanded succession. These diplomatic missions established Islam as a universal call and directly paved the way for the faith's spread beyond the borders of the Arabian Peninsula.",
+  "chapters": [
+   "The Letter to al-Harith al-Ghassani and the Martyrdom of al-Harith ibn Umayr",
+   "The Letter to al-Muqawqis of Egypt and the Arrival of Mariyah",
+   "The Letter to al-Najashi of Abyssinia",
+   "The Letter to Kisra and the Conversion of Yemen",
+   "The Letters to al-Mundhir of Bahrain and Hawdhah of Yamamah",
+   "The Strategic Mission of Amr ibn al-As to the Kings of Oman"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 72,

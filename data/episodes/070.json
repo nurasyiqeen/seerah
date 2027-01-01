@@ -1864,5 +1864,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (94% of lines)"
+ "timing_source": "youtube-captions (94% of lines)",
+ "review": [
+  {
+   "q": "Which prominent figures embraced Islam in the 8th year of the Hijrah prior to the international letters?",
+   "a": "[[Khalid ibn al-Walid|خالد بن الوليد]], [[Amr ibn al-As|عمرو بن العاص]], and [[Uthman ibn Talhah|عثمان بن طلحة]].",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Heraclius|هرقل]] travel on foot from Constantinople to Jerusalem ([[al-Quds|القدس]])?",
+   "a": "To fulfill a vow he made prior to his victory over the Persian Empire.",
+   "chapter": 1
+  },
+  {
+   "q": "Where did [[Heraclius|هرقل]] find [[Abu Sufyan|أبو سفيان]] and his trade delegation during their expedition?",
+   "a": "In [[ash-Sham|الشام]] taking advantage of the peace established by the Treaty of [[Hudaybiyyah|الحديبية]].",
+   "chapter": 2
+  },
+  {
+   "q": "Why did [[Abu Sufyan|أبو سفيان]] answer [[Heraclius|هرقل]]'s questions truthfully during the interrogation?",
+   "a": "Out of social honor and fear of [['ayb|عيب]], knowing his companions could report any lies back to [[Makkah|مكة]].",
+   "chapter": 2
+  },
+  {
+   "q": "What did [[Heraclius|هرقل]] declare he would do if he could reach the Prophet ﷺ?",
+   "a": "He expressed that he would wash the Prophet's ﷺ feet.",
+   "chapter": 3
+  },
+  {
+   "q": "Who was [[Safatir|سفاطر]] and how did he react to the Prophet's letter?",
+   "a": "He was the premier Christian scholar in Rome who openly embraced Islam after examining the letter.",
+   "chapter": 4
+  },
+  {
+   "q": "Why did [[Heraclius|هرقل]] ultimately choose not to publicly accept Islam?",
+   "a": "He feared losing his throne and life after Roman elites violently revolted against the idea.",
+   "chapter": 5
+  },
+  {
+   "q": "What lesson does the speaker draw from [[Heraclius|هرقل]]'s final choice regarding his kingdom and faith?",
+   "a": "Knowledge of the truth is useless without the courage to submit to it, and worldly status often blocks guidance.",
+   "chapter": 5
+  }
+ ]
 }
