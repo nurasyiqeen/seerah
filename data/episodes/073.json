@@ -1528,5 +1528,47 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "youtube-captions (97% of lines)"
+ "timing_source": "youtube-captions (97% of lines)",
+ "review": [
+  {
+   "q": "Who was appointed by the Prophet ﷺ to command the 300 soldiers in the [[Battle of Dhat as-Salasil|غزوة ذات السلاسل]] against [[Quda'ah|قضاعة]]?",
+   "a": "[[Amr ibn al-As|عمرو بن العاص]] was appointed as the commander of the expedition.",
+   "chapter": 0
+  },
+  {
+   "q": "Why did [[Abu Ubaydah al-Jarrah|أبو عبيدة الجراح]] willingly yield leadership of the prayer and army to [[Amr ibn al-As|عمرو بن العاص]]?",
+   "a": "He deferred to Amr to preserve unity and avoid conflict in accordance with the instructions of the Prophet ﷺ.",
+   "chapter": 1
+  },
+  {
+   "q": "What unusual method did [[Amr ibn al-As|عمرو بن العاص]] use for purification before leading the [[Salat al-Fajr|صلاة الفجر]] during [[Battle of Dhat as-Salasil|غزوة ذات السلاسل]]?",
+   "a": "He performed [[tayammum|تيمم]] instead of [[ghusl|غسل]] due to the extreme freezing cold.",
+   "chapter": 2
+  },
+  {
+   "q": "How did the Prophet ﷺ react to [[Amr ibn al-As|عمرو بن العاص]]'s military decisions upon returning to [[al-Madinah|المدينة]]?",
+   "a": "The Prophet ﷺ accepted his reasoning, was amused by the explanation of [[tayammum|تيمم]], and validated his strategy.",
+   "chapter": 3
+  },
+  {
+   "q": "What caused the expedition of [[Sariyyat al-Khabat|سرية الخبط]] to be named after fallen tree leaves?",
+   "a": "The army ran out of rations and suffered extreme hunger, forcing them to eat [[al-khabat|الخبط]] (fallen leaves from trees).",
+   "chapter": 4
+  },
+  {
+   "q": "Who bought five camels on credit using his father's name to help feed the starving army during [[Sariyyat al-Khabat|سرية الخبط]]?",
+   "a": "[[Qays ibn Sa'd ibn Ubadah|قيس بن سعد بن عبادة]] bought the camels to feed the troops.",
+   "chapter": 4
+  },
+  {
+   "q": "What unexpected provision did the 300 soldiers discover by the Red Sea coast during [[Sariyyat al-Khabat|سرية الخبط]]?",
+   "a": "They discovered an enormous beached whale that provided them with meat for 18 days.",
+   "chapter": 5
+  },
+  {
+   "q": "What lesson does the speaker draw from [[Abu Ubaydah al-Jarrah|أبو عبيدة الجراح]] deferring command to [[Amr ibn al-As|عمرو بن العاص]]?",
+   "a": "It highlights the importance of prioritizing unity over authority to obey the instructions of the Prophet ﷺ.",
+   "chapter": 1
+  }
+ ]
 }

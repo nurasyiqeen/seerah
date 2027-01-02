@@ -1913,5 +1913,42 @@
   }
  ],
  "timing": "gemini-retime",
- "timing_source": "gemini"
+ "timing_source": "gemini",
+ "review": [
+  {
+   "q": "What specific act by [[Shurahbil ibn Amr al-Ghassani|شرحبيل بن عمرو الغساني]] triggered the Prophet's ﷺ decision to mobilize for jihad?",
+   "a": "He murdered the Prophet's ﷺ ambassador, [[al-Harith ibn Umayr al-Azdi|الحارث بن عمير الأزدي]], which was a severe violation of diplomatic norms.",
+   "chapter": 0
+  },
+  {
+   "q": "Who were the three sequential commanders appointed by the Prophet ﷺ for the army dispatched in [[Jumada al-Ula|جمادى الأولى]]?",
+   "a": "The commanders were [[Zayd ibn Harithah|زيد بن حارثة]], [[Ja'far ibn Abi Talib|جعفر بن أبي طالب]], and [[Abdullah ibn Rawahah|عبد الله بن رواحة]].",
+   "chapter": 1
+  },
+  {
+   "q": "What was the total size of the Byzantine-Ghassanid coalition force faced by the Muslims at [[Mu'tah|مؤتة]]?",
+   "a": "The Muslims faced 200,000 troops, consisting of 100,000 Ghassanids and 100,000 Roman soldiers under [[Hiraql|هرقل]].",
+   "chapter": 2
+  },
+  {
+   "q": "How did the Prophet ﷺ honor [[Ja'far ibn Abi Talib|جعفر بن أبي طالب]] after his martyrdom in the battle?",
+   "a": "He was given the title [[Ja'far at-Tayyar|جعفر الطيار]] and was granted wings of rubies in [[Jannah|جنة]] to replace the arms he lost while holding the flag.",
+   "chapter": 3
+  },
+  {
+   "q": "What strategic tactics did [[Khalid ibn al-Walid|خالد بن الوليد]] employ to facilitate a safe withdrawal from the battlefield?",
+   "a": "He swapped the positions of the front and back sections and the left and right flanks, while using dust clouds and loud [[takbir|تكبير]] to simulate reinforcements.",
+   "chapter": 4
+  },
+  {
+   "q": "How did the Prophet ﷺ respond when the returning soldiers were incorrectly labeled as [[furrar|فرار]]?",
+   "a": "He defended them by calling them [[kurrar|كرار]], affirming that their strategic withdrawal was a valid military maneuver rather than an act of cowardice.",
+   "chapter": 5
+  },
+  {
+   "q": "What lesson does the speaker draw regarding the importance of numerical superiority in battle?",
+   "a": "Victory depends on [[iman|إيمان]], [[taqwa|تقوى]], and [[tawakkul|توكل]] in Allah rather than on numbers or military equipment.",
+   "chapter": 2
+  }
+ ]
 }

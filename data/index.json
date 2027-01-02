@@ -1209,20 +1209,36 @@
  {
   "n": 72,
   "id": "BqGzDsHh_C8",
-  "title": "The Battle of Mu’tah",
-  "duration": 2179,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Battle of Mu'tah and the Military Genius of Khalid ibn al-Walid",
+  "duration": 2178,
+  "overview": "This episode details the causes, leadership, and events of the Battle of Mu'tah in 8 AH, where 3,000 Muslims faced a massive Byzantine-allied force of 200,000. It recounts the heroic martyrdom of the three appointed commanders—Zayd ibn Harithah, Ja'far ibn Abi Talib, and Abdullah ibn Rawahah—and explains how Khalid ibn al-Walid used strategic psychological warfare to execute a successful retreat.",
+  "chapters": [
+   "Causes of the Conflict",
+   "Mobilization and the Sequential Command",
+   "Facing the Byzantine-Ghassanid Coalition",
+   "The Sixth Day and the Three Martyrs",
+   "Khalid ibn al-Walid's Strategic Withdrawal",
+   "The Return to Madinah"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 73,
   "id": "WEZkgNlWqmM",
-  "title": "The Expeditions of Dhat As-Salaasil and Al-Khabat",
-  "duration": 1470,
-  "overview": "",
-  "chapters": [],
-  "ready": false
+  "title": "The Expeditions of Dhat as-Salasil and Sariyyat al-Khabat",
+  "duration": 1469,
+  "overview": "This episode covers two significant military expeditions in the eighth year of the Hijrah: the Battle of Dhat as-Salasil and Sariyyat al-Khabat. In Dhat as-Salasil, Amr ibn al-As demonstrated brilliant strategic leadership and tactical flexibility, leading to a decisive victory over the tribe of Quda'ah with zero Muslim casualties. In Sariyyat al-Khabat, Abu Ubaydah al-Jarrah led 300 companions through severe famine, during which Allah miraculously sustained them with a giant beached whale by the Red Sea coast.",
+  "chapters": [
+   "The Threat of Quda'ah and the Prelude to Dhat as-Salasil",
+   "Reinforcements and the Leadership of Amr ibn al-As",
+   "Tactical Decisions and Victory at Dhat as-Salasil",
+   "The Prophet's ﷺ Vindication of Amr's Strategy",
+   "Sariyyat al-Khabat: The Expedition of the Tree Leaves",
+   "The Miracle of the Beached Whale"
+  ],
+  "ready": true,
+  "synced": true
  },
  {
   "n": 74,
