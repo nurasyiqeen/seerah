@@ -839,7 +839,8 @@
    54,
    61,
    67,
-   69
+   69,
+   73
   ]
  },
  {
@@ -1119,7 +1120,8 @@
   "category": "person",
   "meaning": "Eminent companion who killed his disbelieving father in battle.",
   "episodes": [
-   41
+   41,
+   73
   ]
  },
  {
@@ -1664,7 +1666,8 @@
    5,
    12,
    38,
-   39
+   39,
+   73
   ]
  },
  {
@@ -1861,7 +1864,8 @@
    68,
    69,
    71,
-   72
+   72,
+   73
   ]
  },
  {
@@ -2104,6 +2108,15 @@
   ]
  },
  {
+  "translit": "al-khabat",
+  "arabic": "الخبط",
+  "category": "term",
+  "meaning": "Leaves fallen from trees used as food during hardship",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "al-Khamis",
   "arabic": "الخميس",
   "category": "term",
@@ -2186,7 +2199,8 @@
    69,
    70,
    71,
-   72
+   72,
+   73
   ]
  },
  {
@@ -3286,6 +3300,15 @@
   ]
  },
  {
+  "translit": "amir",
+  "arabic": "أمير",
+  "category": "term",
+  "meaning": "Commander, leader, or governor",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "Amir ibn al-Akwa'",
   "arabic": "عامر بن الأكوع",
   "category": "person",
@@ -3381,7 +3404,8 @@
    55,
    69,
    70,
-   71
+   71,
+   73
   ]
  },
  {
@@ -3875,7 +3899,8 @@
    47,
    70,
    71,
-   72
+   72,
+   73
   ]
  },
  {
@@ -4090,7 +4115,8 @@
    55,
    56,
    58,
-   59
+   59,
+   73
   ]
  },
  {
@@ -4811,6 +4837,24 @@
   ]
  },
  {
+  "translit": "Battle of Dhat as-Salasil",
+  "arabic": "غزوة ذات السلاسل",
+  "category": "event",
+  "meaning": "Expedition led by Amr ibn al-As against the tribe of Quda'ah in 8 AH",
+  "episodes": [
+   73
+  ]
+ },
+ {
+  "translit": "Battle of Mu'tah",
+  "arabic": "معركة مؤتة",
+  "category": "event",
+  "meaning": "The battle fought in 8 AH between Muslims and the Byzantine-backed Ghassanids",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "Battle of Uhud",
   "arabic": "غَزْوَة أُحُد",
   "category": "event",
@@ -4917,7 +4961,8 @@
    63,
    68,
    70,
-   71
+   71,
+   73
   ]
  },
  {
@@ -5694,7 +5739,8 @@
   "category": "event",
   "meaning": "Conquest or victory; specifically referring to Fath Makkah (Conquest of Makkah).",
   "episodes": [
-   62
+   62,
+   73
   ]
  },
  {
@@ -5943,7 +5989,8 @@
   "category": "tribe",
   "meaning": "An Arab Christian tribal confederation that ruled Greater Syria as Roman client kings",
   "episodes": [
-   71
+   71,
+   73
   ]
  },
  {
@@ -6194,7 +6241,8 @@
   "category": "term",
   "meaning": "Full ritual purification of the body.",
   "episodes": [
-   20
+   20,
+   73
   ]
  },
  {
@@ -6732,7 +6780,8 @@
    67,
    69,
    70,
-   72
+   72,
+   73
   ]
  },
  {
@@ -7375,7 +7424,8 @@
    68,
    69,
    70,
-   71
+   71,
+   73
   ]
  },
  {
@@ -7715,6 +7765,15 @@
   ]
  },
  {
+  "translit": "janabah",
+  "arabic": "جنابة",
+  "category": "term",
+  "meaning": "State of major ritual impurity requiring ghusl",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "janazah",
   "arabic": "جَنَازَة",
   "category": "term",
@@ -7904,6 +7963,24 @@
   ]
  },
  {
+  "translit": "Juhaynah",
+  "arabic": "جهينة",
+  "category": "tribe",
+  "meaning": "A branch tribe of Quda'ah located near the Red Sea coast",
+  "episodes": [
+   73
+  ]
+ },
+ {
+  "translit": "Jumada al-Akhirah",
+  "arabic": "جمادى الآخرة",
+  "category": "term",
+  "meaning": "The sixth month of the Islamic lunar calendar",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "Jumada al-Ula",
   "arabic": "جُمَادَى الأُولَى",
   "category": "term",
@@ -7911,7 +7988,8 @@
   "episodes": [
    38,
    39,
-   72
+   72,
+   73
   ]
  },
  {
@@ -8193,7 +8271,8 @@
    50,
    69,
    70,
-   72
+   72,
+   73
   ]
  },
  {
@@ -8295,7 +8374,8 @@
    54,
    55,
    59,
-   63
+   63,
+   73
   ]
  },
  {
@@ -8497,7 +8577,8 @@
    61,
    62,
    68,
-   69
+   69,
+   73
   ]
  },
  {
@@ -8969,7 +9050,8 @@
    68,
    69,
    70,
-   71
+   71,
+   73
   ]
  },
  {
@@ -10267,6 +10349,15 @@
   ]
  },
  {
+  "translit": "Qays ibn Sa'd ibn Ubadah",
+  "arabic": "قيس بن سعد بن عبادة",
+  "category": "person",
+  "meaning": "Generous companion and son of the leader of Khazraj",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "Qaysar",
   "arabic": "قيصر",
   "category": "term",
@@ -10315,6 +10406,15 @@
   "meaning": "Companion who observed the Quraysh fleeing Badr and later accepted Islam.",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Quda'ah",
+  "arabic": "قضاعة",
+  "category": "tribe",
+  "meaning": "Large Northern Arab tribal confederation near ash-Sham",
+  "episodes": [
+   73
   ]
  },
  {
@@ -10549,6 +10649,15 @@
   ]
  },
  {
+  "translit": "radiyallahu 'anh",
+  "arabic": "رَضِيَ اللَّهُ عَنْهُ",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with him",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "radiyallahu 'anha",
   "arabic": "رَضِيَ اللهُ عَنْهَا",
   "category": "phrase",
@@ -10592,7 +10701,8 @@
    50,
    55,
    62,
-   63
+   63,
+   73
   ]
  },
  {
@@ -10603,6 +10713,15 @@
   "episodes": [
    50,
    62
+  ]
+ },
+ {
+  "translit": "radiyallahu 'anhum",
+  "arabic": "رضي الله عنهم",
+  "category": "phrase",
+  "meaning": "May Allah be pleased with them",
+  "episodes": [
+   73
   ]
  },
  {
@@ -10622,7 +10741,8 @@
   "category": "phrase",
   "meaning": "May Allah be pleased with them both.",
   "episodes": [
-   16
+   16,
+   73
   ]
  },
  {
@@ -10752,7 +10872,8 @@
   "episodes": [
    5,
    12,
-   39
+   39,
+   73
   ]
  },
  {
@@ -10848,7 +10969,8 @@
    50,
    53,
    58,
-   69
+   69,
+   73
   ]
  },
  {
@@ -11028,7 +11150,8 @@
    58,
    59,
    63,
-   69
+   69,
+   73
   ]
  },
  {
@@ -11244,7 +11367,8 @@
    66,
    67,
    69,
-   72
+   72,
+   73
   ]
  },
  {
@@ -11314,7 +11438,8 @@
    51,
    52,
    54,
-   55
+   55,
+   73
   ]
  },
  {
@@ -11361,7 +11486,8 @@
   "category": "term",
   "meaning": "The dawn prayer.",
   "episodes": [
-   72
+   72,
+   73
   ]
  },
  {
@@ -11428,6 +11554,15 @@
   "episodes": [
    20,
    21
+  ]
+ },
+ {
+  "translit": "sallallahu 'alayhi wa sallam",
+  "arabic": "ﷺ",
+  "category": "phrase",
+  "meaning": "May Allah's blessings and peace be upon him",
+  "episodes": [
+   73
   ]
  },
  {
@@ -11510,7 +11645,17 @@
    41,
    47,
    50,
-   68
+   68,
+   73
+  ]
+ },
+ {
+  "translit": "Sariyyat al-Khabat",
+  "arabic": "سرية الخبط",
+  "category": "event",
+  "meaning": "Expedition to Juhaynah under Abu Ubaydah where Muslims ate tree leaves and a giant whale",
+  "episodes": [
+   73
   ]
  },
  {
@@ -11624,7 +11769,8 @@
   "meaning": "The eighth month of the Islamic calendar",
   "episodes": [
    39,
-   53
+   53,
+   73
   ]
  },
  {
@@ -12799,6 +12945,15 @@
   ]
  },
  {
+  "translit": "tayammum",
+  "arabic": "تيمم",
+  "category": "term",
+  "meaning": "Dry ablution using clean earth when water is unavailable or harmful",
+  "episodes": [
+   73
+  ]
+ },
+ {
   "translit": "Tayma",
   "arabic": "تيماء",
   "category": "place",
@@ -13083,7 +13238,8 @@
   "category": "person",
   "meaning": "Umar ibn al-Khattab, a senior companion and the second Caliph of Islam.",
   "episodes": [
-   52
+   52,
+   73
   ]
  },
  {
@@ -13110,7 +13266,8 @@
    64,
    65,
    67,
-   68
+   68,
+   73
   ]
  },
  {
@@ -13633,7 +13790,8 @@
   "category": "phrase",
   "meaning": "May Allah's blessings, peace, and grace be upon our Prophet Muhammad and upon all his family and companions.",
   "episodes": [
-   70
+   70,
+   73
   ]
  },
  {
@@ -14128,7 +14286,8 @@
    62,
    66,
    69,
-   70
+   70,
+   73
   ]
  },
  {
@@ -14168,7 +14327,8 @@
    12,
    13,
    31,
-   62
+   62,
+   73
   ]
  },
  {
@@ -14196,6 +14356,15 @@
   "meaning": "O Abu al-Bukhtari!",
   "episodes": [
    41
+  ]
+ },
+ {
+  "translit": "Ya Aba Ubaydah",
+  "arabic": "يا أبا عبيدة",
+  "category": "phrase",
+  "meaning": "O Abu Ubaydah",
+  "episodes": [
+   73
   ]
  },
  {
