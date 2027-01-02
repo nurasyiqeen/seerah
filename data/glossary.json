@@ -260,6 +260,15 @@
   ]
  },
  {
+  "translit": "Aba al-Qasim",
+  "arabic": "أبا القاسم",
+  "category": "phrase",
+  "meaning": "The kunya (honorific title) of the Prophet Muhammad ﷺ, meaning 'Father of al-Qasim'.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "ababil",
   "arabic": "أَبَابِيل",
   "category": "other",
@@ -513,7 +522,8 @@
   "meaning": "An An-sari companion and poet.",
   "episodes": [
    41,
-   42
+   42,
+   72
   ]
  },
  {
@@ -1850,7 +1860,8 @@
    67,
    68,
    69,
-   71
+   71,
+   72
   ]
  },
  {
@@ -1881,7 +1892,8 @@
   "category": "person",
   "meaning": "Ruler of the Ghassanid Arabs in Syria under Byzantine Roman authority",
   "episodes": [
-   71
+   71,
+   72
   ]
  },
  {
@@ -1926,7 +1938,8 @@
   "category": "person",
   "meaning": "A companion sent to the ruler of Busra whose murder at Mu'tah triggered the Battle of Mu'tah",
   "episodes": [
-   71
+   71,
+   72
   ]
  },
  {
@@ -2033,7 +2046,8 @@
    38,
    51,
    67,
-   71
+   71,
+   72
   ]
  },
  {
@@ -2171,7 +2185,8 @@
    68,
    69,
    70,
-   71
+   71,
+   72
   ]
  },
  {
@@ -3859,7 +3874,8 @@
    46,
    47,
    70,
-   71
+   71,
+   72
   ]
  },
  {
@@ -4136,7 +4152,8 @@
   "meaning": "A brave young companion known for his skill with the sword.",
   "episodes": [
    41,
-   55
+   55,
+   72
   ]
  },
  {
@@ -4187,7 +4204,8 @@
    52,
    53,
    54,
-   69
+   69,
+   72
   ]
  },
  {
@@ -4371,7 +4389,8 @@
    39,
    40,
    46,
-   55
+   55,
+   72
   ]
  },
  {
@@ -5064,7 +5083,8 @@
   "meaning": "A historical city in southern Syria (Sham) seen in Aminah's vision during pregnancy.",
   "episodes": [
    9,
-   71
+   71,
+   72
   ]
  },
  {
@@ -5114,7 +5134,8 @@
    51,
    56,
    62,
-   71
+   71,
+   72
   ]
  },
  {
@@ -5833,6 +5854,15 @@
   ]
  },
  {
+  "translit": "furrar",
+  "arabic": "فرار",
+  "category": "term",
+  "meaning": "Those who flee from the battlefield.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "fusha",
   "arabic": "فصحى",
   "category": "term",
@@ -5896,6 +5926,15 @@
    58,
    66,
    68
+  ]
+ },
+ {
+  "translit": "Ghasasinah",
+  "arabic": "غساسنة",
+  "category": "tribe",
+  "meaning": "The Ghassanids, an Arab tribe that ruled ash-Sham as vassals of the Roman Empire.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -6692,7 +6731,8 @@
    66,
    67,
    69,
-   70
+   70,
+   72
   ]
  },
  {
@@ -6785,7 +6825,8 @@
   "meaning": "Heraclius, Emperor of the Byzantine (Roman) Empire (r. 610–641 CE).",
   "episodes": [
    70,
-   71
+   71,
+   72
   ]
  },
  {
@@ -7145,7 +7186,8 @@
    41,
    43,
    53,
-   54
+   54,
+   72
   ]
  },
  {
@@ -7556,6 +7598,15 @@
   ]
  },
  {
+  "translit": "Ja'far at-Tayyar",
+  "arabic": "جعفر الطيار",
+  "category": "person",
+  "meaning": "A title for Ja'far ibn Abi Talib meaning 'Ja'far the Flyer' because of his status in Paradise.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "Ja'far ibn Abi Talib",
   "arabic": "جعفر بن أبي طالب",
   "category": "person",
@@ -7563,7 +7614,8 @@
   "episodes": [
    26,
    43,
-   67
+   67,
+   72
   ]
  },
  {
@@ -7690,7 +7742,8 @@
    35,
    41,
    55,
-   61
+   61,
+   72
   ]
  },
  {
@@ -7801,7 +7854,8 @@
   "episodes": [
    37,
    38,
-   39
+   39,
+   72
   ]
  },
  {
@@ -7815,7 +7869,8 @@
    16,
    17,
    20,
-   26
+   26,
+   72
   ]
  },
  {
@@ -7855,7 +7910,8 @@
   "meaning": "The fifth month of the Islamic lunar calendar.",
   "episodes": [
    38,
-   39
+   39,
+   72
   ]
  },
  {
@@ -7864,7 +7920,8 @@
   "category": "term",
   "meaning": "Friday, or the congregational midday Friday prayer and assembly.",
   "episodes": [
-   34
+   34,
+   72
   ]
  },
  {
@@ -8135,7 +8192,8 @@
    48,
    50,
    69,
-   70
+   70,
+   72
   ]
  },
  {
@@ -8458,7 +8516,8 @@
    40,
    41,
    43,
-   71
+   71,
+   72
   ]
  },
  {
@@ -8478,6 +8537,15 @@
   "episodes": [
    13,
    16
+  ]
+ },
+ {
+  "translit": "kurrar",
+  "arabic": "كرار",
+  "category": "term",
+  "meaning": "Those who attack repeatedly; brave warriors who do not flee.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -8684,6 +8752,15 @@
   "meaning": "What news do you bring?",
   "episodes": [
    67
+  ]
+ },
+ {
+  "translit": "Ma'an",
+  "arabic": "معان",
+  "category": "place",
+  "meaning": "A city in modern-day Jordan where the Muslim army held a council of war.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -9395,7 +9472,8 @@
   "category": "place",
   "meaning": "A town in southern Jordan, site of the martyrdom of al-Harith ibn Umayr and the famous battle",
   "episodes": [
-   71
+   71,
+   72
   ]
  },
  {
@@ -11051,6 +11129,15 @@
   ]
  },
  {
+  "translit": "Safihah Yamaniyyah",
+  "arabic": "صفاحة يمانية",
+  "category": "other",
+  "meaning": "A wide Yemeni sword known for its durability.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "Safiyyah bint Abd al-Muttalib",
   "arabic": "صفية بنت عبد المطلب",
   "category": "person",
@@ -11156,7 +11243,8 @@
    65,
    66,
    67,
-   69
+   69,
+   72
   ]
  },
  {
@@ -11265,6 +11353,15 @@
   "episodes": [
    39,
    54
+  ]
+ },
+ {
+  "translit": "Salat al-Fajr",
+  "arabic": "صلاة الفجر",
+  "category": "term",
+  "meaning": "The dawn prayer.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -11435,6 +11532,15 @@
   ]
  },
  {
+  "translit": "Sayfullah",
+  "arabic": "سيف الله",
+  "category": "phrase",
+  "meaning": "The Sword of Allah, a title given to Khalid ibn al-Walid.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "sayyid",
   "arabic": "سيد",
   "category": "term",
@@ -11498,7 +11604,8 @@
    55,
    62,
    66,
-   67
+   67,
+   72
   ]
  },
  {
@@ -11772,6 +11879,15 @@
   ]
  },
  {
+  "translit": "shuhada'",
+  "arabic": "شهداء",
+  "category": "term",
+  "meaning": "Martyrs.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "Shuja' ibn Wahb al-Asdi",
   "arabic": "شجاع بن وهب الأسدي",
   "category": "person",
@@ -11796,6 +11912,15 @@
   "meaning": "A Ghassanid chieftain who intercepted and murdered the Prophet's ﷺ emissary al-Harith ibn Umayr",
   "episodes": [
    71
+  ]
+ },
+ {
+  "translit": "Shurahbil ibn Amr al-Ghassani",
+  "arabic": "شرحبيل بن عمرو الغساني",
+  "category": "person",
+  "meaning": "The Ghassanid leader who murdered the Prophet's ambassador, triggering the Battle of Mu'tah.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -12487,7 +12612,8 @@
    22,
    52,
    64,
-   65
+   65,
+   72
   ]
  },
  {
@@ -12546,7 +12672,8 @@
    7,
    21,
    58,
-   66
+   66,
+   72
   ]
  },
  {
@@ -12618,7 +12745,8 @@
   "meaning": "Complete reliance upon Allah.",
   "episodes": [
    37,
-   47
+   47,
+   72
   ]
  },
  {
@@ -12666,7 +12794,8 @@
    37,
    55,
    65,
-   66
+   66,
+   72
   ]
  },
  {
@@ -12679,12 +12808,30 @@
   ]
  },
  {
+  "translit": "tazkiyah",
+  "arabic": "تزكية",
+  "category": "term",
+  "meaning": "Purification or commendation/praise.",
+  "episodes": [
+   72
+  ]
+ },
+ {
   "translit": "thabat",
   "arabic": "ثَبَات",
   "category": "term",
   "meaning": "Firmness, steadfastness, and perseverance on the truth.",
   "episodes": [
    22
+  ]
+ },
+ {
+  "translit": "Thabit ibn Aqram",
+  "arabic": "ثابت بن أقرم",
+  "category": "person",
+  "meaning": "A veteran of Badr who motivated the Muslims at Mu'tah and handed the flag to Khalid ibn al-Walid.",
+  "episodes": [
+   72
   ]
  },
  {
@@ -14520,7 +14667,8 @@
   "episodes": [
    35,
    44,
-   50
+   50,
+   72
   ]
  },
  {
